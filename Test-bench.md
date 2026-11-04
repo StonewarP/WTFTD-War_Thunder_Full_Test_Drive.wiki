@@ -1,4 +1,3 @@
-# Test bench
 
 **Where:** In flight → **Test bench**, or the button in an aircraft's or helicopter's panel. **Windows only.**
 

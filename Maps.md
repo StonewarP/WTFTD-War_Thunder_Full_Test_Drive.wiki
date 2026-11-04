@@ -1,4 +1,3 @@
-# Maps
 
 **Where:** Maps → **Maps** and Maps → **My maps**.
 

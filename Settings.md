@@ -1,4 +1,3 @@
-# Settings
 
 **Where:** the gear at the top right. Change what you need, then **Save**.
 

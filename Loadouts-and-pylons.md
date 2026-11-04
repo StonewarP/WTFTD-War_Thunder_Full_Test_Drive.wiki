@@ -1,4 +1,3 @@
-# Loadouts and pylons
 
 **Where:** vehicle panel → **Loadout** (step 1).
 

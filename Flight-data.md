@@ -1,4 +1,3 @@
-# Flight data
 
 **Where:** In flight → **Flight data**. **Windows only.**
 

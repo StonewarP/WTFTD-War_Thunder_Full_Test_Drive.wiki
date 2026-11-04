@@ -1,4 +1,3 @@
-# Scenario editor
 
 **Where:** Maps → a map → **Edit on the map**.
 

@@ -1,4 +1,3 @@
-# Battle
 
 **Where:** In flight → **Battle**.
 

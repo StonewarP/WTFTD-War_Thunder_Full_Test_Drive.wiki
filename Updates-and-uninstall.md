@@ -1,4 +1,3 @@
-# Updates and uninstall
 
 ## Game data updates
 

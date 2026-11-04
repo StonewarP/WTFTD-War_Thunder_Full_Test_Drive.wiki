@@ -1,4 +1,3 @@
-# FAQ and troubleshooting
 
 ## FAQ
 

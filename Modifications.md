@@ -1,4 +1,3 @@
-# Modifications
 
 **Where:** vehicle panel → **Modifications** (step 3). Shown only with [custom vehicles](Custom-vehicles) on (the
 default; otherwise the panel says *Enable custom vehicles in Settings to modify stats*).

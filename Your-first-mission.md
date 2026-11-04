@@ -1,4 +1,3 @@
-# Your first mission
 
 A mission is **a vehicle + a map**. Pick them in any order: they meet in the **bottom bar**, which creates the mission.
 

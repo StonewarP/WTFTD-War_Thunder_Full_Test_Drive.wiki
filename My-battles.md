@@ -1,4 +1,3 @@
-# My battles
 
 **Where:** In flight → **My battles**, or your name in the top bar.
 

@@ -1,4 +1,3 @@
-# Fighter HUD
 
 **Where:** In flight → My overlay → **HUD**. **Windows only. Off until you turn it on.**
 

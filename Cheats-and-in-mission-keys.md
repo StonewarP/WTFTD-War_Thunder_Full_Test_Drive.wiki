@@ -1,4 +1,3 @@
-# Cheats and in-mission keys
 
 **Where:** vehicle panel → **Cheats** (step 4). The step's summary says how many are active.
 

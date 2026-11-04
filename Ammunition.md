@@ -1,4 +1,3 @@
-# Ammunition
 
 **Where:** vehicle panel → **Ammunition** (step 2).
 

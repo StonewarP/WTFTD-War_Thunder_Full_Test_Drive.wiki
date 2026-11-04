@@ -1,4 +1,3 @@
-# Ground battle maps
 
 **Where:** Maps → **Ground battle maps** (beta).
 

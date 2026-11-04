@@ -1,4 +1,3 @@
-# My missions
 
 **Where:** My missions → **My missions**. The menu's counter shows how many you have.
 

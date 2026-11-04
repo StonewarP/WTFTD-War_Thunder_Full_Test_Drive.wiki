@@ -1,4 +1,3 @@
-# Custom sights
 
 **Where:** vehicle panel → **Ammunition** → **Custom sight**. Ground vehicles only.
 

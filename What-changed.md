@@ -1,4 +1,3 @@
-# What changed
 
 **Where:** Vehicles → **What changed**, and the update banner's **See what changed (n)**.
 

@@ -1,4 +1,3 @@
-# 3D views
 
 **Where:** the cube button of a vehicle (**View in 3D**), **View in 3D** on a weapon in the Weapons tab or on a skin, and
 the **2D / 3D** switch of the [Scenario editor](Scenario-editor). **Prototype.**

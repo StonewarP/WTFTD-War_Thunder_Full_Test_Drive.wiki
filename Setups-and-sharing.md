@@ -1,4 +1,3 @@
-# Setups and sharing
 
 **Where:** the vehicle panel (Save, Share), Vehicles → **My vehicles**, Maps → **My maps**, **My missions**, and the
 **Import** button of those tabs.

@@ -1,4 +1,3 @@
-# Custom vehicles
 
 **Where:** [Settings](Settings) → **Custom vehicles**. **On by default.**
 

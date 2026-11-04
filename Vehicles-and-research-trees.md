@@ -1,4 +1,3 @@
-# Vehicles and research trees
 
 **Where:** Vehicles → Vehicles.
 

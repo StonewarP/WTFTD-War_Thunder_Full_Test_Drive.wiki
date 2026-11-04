@@ -1,4 +1,3 @@
-# Install and first launch
 
 ## What you need
 

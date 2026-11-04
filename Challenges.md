@@ -1,4 +1,3 @@
-# Challenges
 
 **Where:** My missions → **Challenges**.
 

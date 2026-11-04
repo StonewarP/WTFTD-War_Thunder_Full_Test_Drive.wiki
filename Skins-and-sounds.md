@@ -1,4 +1,3 @@
-# Skins and sounds
 
 **Where:** Vehicles → **Skins and sounds** (tabs **Skins** and **Sounds**), and the skins block in each vehicle's panel.
 

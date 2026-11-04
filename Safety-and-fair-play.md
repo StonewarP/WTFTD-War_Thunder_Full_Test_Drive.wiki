@@ -1,4 +1,3 @@
-# Safety and fair play
 
 What WTFTD reads, writes and sends, and the line it keeps with the game. The full detail is in
 [SECURITY.md](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/SECURITY.md).

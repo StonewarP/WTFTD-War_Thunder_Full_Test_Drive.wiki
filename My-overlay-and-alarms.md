@@ -1,4 +1,3 @@
-# My overlay and alarms
 
 **Where:** In flight → **My overlay**. **Windows only. Off until you turn it on.**
 

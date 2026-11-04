@@ -1,4 +1,3 @@
-# Weapons
 
 **Where:** Weapons → **Weapons**.
 

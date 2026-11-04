@@ -1,4 +1,3 @@
-# Minimap
 
 **Where:** In flight → My overlay → **Minimap**. **Windows only. Off until you turn it on.**
 

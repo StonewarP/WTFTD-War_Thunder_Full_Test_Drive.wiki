@@ -1,4 +1,3 @@
-# My weapons
 
 **Where:** Weapons → **My weapons**, and **Modify** on a row of the Weapons tab.
 

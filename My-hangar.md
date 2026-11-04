@@ -1,4 +1,3 @@
-# My hangar
 
 **Where:** Vehicles → **My hangar**, and the tick (**Mark as owned**) on a vehicle's card, in the tree and in its panel.
 
