@@ -8,10 +8,10 @@ pick them in any order.
 
 ## What's in the Maps tab
 
-- **Test drive maps**: 100+ official Test Drive / Test Flight scenarios with their targets — firing range, Fulda, naval
-  range, airfields, heli ranges, carriers, seaplane bases… — plus the **hangar maps** (regular, winter, Halloween, Lunar
+- **Test drive maps**: 100+ official Test Drive / Test Flight scenarios with their targets - firing range, Fulda, naval
+  range, airfields, heli ranges, carriers, seaplane bases… - plus the **hangar maps** (regular, winter, Halloween, Lunar
   New Year, anniversary).
-- **All the game's other maps** (beta): the game's 131 other maps as a **bare map** — you alone, no targets — for each
+- **All the game's other maps** (beta): the game's 131 other maps as a **bare map** - you alone, no targets - for each
   kind of vehicle the map suits, placed where the game's own missions (battles, training…) put that kind of vehicle.
   Aircraft start in the air. Add units with **Edit on the map**.
 - **Ground battle maps** (beta): the game's Domination layouts, see [Ground battle maps](Ground-battle-maps).

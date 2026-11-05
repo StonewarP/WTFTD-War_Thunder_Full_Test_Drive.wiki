@@ -1,8 +1,8 @@
 
 **Where:** In flight → **My overlay**. **Windows only. Off until you turn it on.**
 
-While you play, a small click-through window over the game shows the lines you write — speed against the limit,
-altitude, fuel, any value the game sends — and WTFTD beeps before your aircraft breaks. It works in aircraft and
+While you play, a small click-through window over the game shows the lines you write - speed against the limit,
+altitude, fuel, any value the game sends - and WTFTD beeps before your aircraft breaks. It works in aircraft and
 helicopters, and has overlays of its own for tanks and ships. The same window carries the [Fighter HUD](Fighter-HUD) and
 the [Minimap](Minimap).
 
@@ -53,8 +53,8 @@ Up to four **text blocks** at different places of the screen, each at its own si
 ### Look
 
 **Font**, **Text size**, **Opacity**, **Bold**, **Italic**, **Line spacing**, an **Outline** in the colour you choose (or,
-without one, a soft dark halo so light text reads on a light sky), and **Colours** for the text, the alert, and — for the
-whole overlay or a line — names, values and units. **Limits shown as** *Speeds*, *Percentages* or *Both*.
+without one, a soft dark halo so light text reads on a light sky), and **Colours** for the text, the alert, and - for the
+whole overlay or a line - names, values and units. **Limits shown as** *Speeds*, *Percentages* or *Both*.
 
 ### HUD and Minimap
 
@@ -93,8 +93,8 @@ see; **Delete this overlay** removes it. The right one loads by itself when the 
 
 ## How it works underneath
 
-WTFTD reads the game's local page on your PC, `127.0.0.1:8111` — `/state` (speeds, engines, fuel…) and `/indicators`
-(instruments) — several times a second, and draws a separate, click-through window over the game. Nothing is injected
+WTFTD reads the game's local page on your PC, `127.0.0.1:8111` - `/state` (speeds, engines, fuel…) and `/indicators`
+(instruments) - several times a second, and draws a separate, click-through window over the game. Nothing is injected
 into the game, and nothing touches it.
 
 To know the limits, it must know the aircraft: first from the mission WTFTD generated, then from the game's `/indicators`,

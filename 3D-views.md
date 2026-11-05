@@ -2,12 +2,12 @@
 **Where:** the cube button of a vehicle (**View in 3D**), **View in 3D** on a weapon in the Weapons tab or on a skin, and
 the **2D / 3D** switch of the [Scenario editor](Scenario-editor). **Prototype.**
 
-See a vehicle's or a weapon's model with its textures and paint, and a level as a 3D map — read from your own game files.
+See a vehicle's or a weapon's model with its textures and paint, and a level as a 3D map - read from your own game files.
 
 ## Vehicles and weapons
 
 - **Drag** to turn, **wheel** to zoom.
-- A weapon has its **Position** — *Stowed*, *Deployed* or *In its container* when the game has them — and its **Parts**
+- A weapon has its **Position** - *Stowed*, *Deployed* or *In its container* when the game has them - and its **Parts**
   (body, engine / booster, fins, caps), which can be left out one by one.
 - A vehicle can show one of your skins ([Skins and sounds](Skins-and-sounds)).
 - The model shows at once, and its textures join it (*Textures n/total*).

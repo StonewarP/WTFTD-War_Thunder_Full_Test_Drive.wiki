@@ -43,8 +43,8 @@ opens in Flight data with its report and Tacview file.
 ## How it works underneath
 
 WTFTD writes a user mission: an air start at the right height and speed, clear weather, an open map, nobody else, with the
-test in its description. While you fly it, the app only reads the game's local data on `127.0.0.1:8111` — your own
-aircraft's values — and records them. When you leave, it checks every stretch of the recording against the test's rules.
+test in its description. While you fly it, the app only reads the game's local data on `127.0.0.1:8111` - your own
+aircraft's values - and records them. When you leave, it checks every stretch of the recording against the test's rules.
 **It presses no key and sends no input of any kind.** Results are kept in `user/bench.json`.
 
 ## Limits

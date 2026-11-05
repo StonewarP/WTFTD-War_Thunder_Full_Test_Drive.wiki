@@ -7,7 +7,7 @@ Shells, belts and countermeasures, with the game's own icons, and the penetratio
 
 ## Tanks and ground vehicles
 
-- **4 shell slots** (Slot 1–4), each with a shell type and a number of **Rounds**, and the total against the vehicle's
+- **4 shell slots** (Slot 1-4), each with a shell type and a number of **Rounds**, and the total against the vehicle's
   capacity (`used / cap rounds`). **Fill** and **Split evenly** share the rounds out. *Over capacity* warns that the game
   may clamp it.
 - **Show ammo not normally available** adds shells the vehicle doesn't normally get.

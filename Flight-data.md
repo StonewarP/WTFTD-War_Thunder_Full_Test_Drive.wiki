@@ -6,7 +6,7 @@ for Tacview, and a cockpit window for a second screen. It works in aircraft and 
 
 ## Live curves
 
-Fly with this tab open: the curves start by themselves. Pick the values under the chart — speed, altitude, G, turn time,
+Fly with this tab open: the curves start by themselves. Pick the values under the chart - speed, altitude, G, turn time,
 fuel use… the same values as [My overlay](My-overlay-and-alarms#lines). Each value gets its own strip on a shared time
 axis, with the value under the mouse. **Live** follows the flight, **All** shows all of it.
 
@@ -25,7 +25,7 @@ Logs also keep your place on the map (the game's own map marker: position and he
 
 ## Flight report
 
-With a recorded log picked: **Flight report** — flight time, top speed (IAS), top Mach, highest altitude, best climb
+With a recorded log picked: **Flight report** - flight time, top speed (IAS), top Mach, highest altitude, best climb
 rate, highest G, best turn rate, best **sustained turn** (level under 2 m/s of climb, speed steady under 0.5 m/s² of
 acceleration, over 1.5 G, for 3 s or more), time to climb to 1,000 … 11,000 m, and fuel used. Hover a value for the speed
 and altitude it happened at. Times to climb count from the start of the log.

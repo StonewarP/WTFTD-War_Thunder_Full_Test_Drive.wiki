@@ -11,8 +11,8 @@ here.
 
 ## How to use it
 
-- Battles are listed newest first, with totals on top — **Battles** (won, lost, left), **Win rate**, **Kills per death**,
-  **Time played** — and a summary **By vehicle**, for what the filters show.
+- Battles are listed newest first, with totals on top - **Battles** (won, lost, left), **Win rate**, **Kills per death**,
+  **Time played** - and a summary **By vehicle**, for what the filters show.
 - Filter by **game mode**, **vehicle**, **map**, dates (**From**, **To**) and **result**.
 - A vehicle opens its panel; a map opens that map.
 - **Test drives and missions**: a switch shows them too (hidden by default), including finished [Challenges](Challenges).

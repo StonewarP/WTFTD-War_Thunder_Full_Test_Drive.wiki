@@ -43,7 +43,7 @@ checked as what it should be (side, count, route speed, BR, pylon counts…) and
 ## Limits
 
 - An imported vehicle or map must exist in your game data: *This vehicle isn't in your game data* means your data is
-  older (or newer) than your friend's — update it in [Settings](Settings).
+  older (or newer) than your friend's - update it in [Settings](Settings).
 - Missions created with a very old WTFTD may have no saved setup to share.
 - Only import shares from people you trust, and keep WTFTD up to date: version 0.22.1 fixed a problem where a shared
   map or mission could run a script in the app.

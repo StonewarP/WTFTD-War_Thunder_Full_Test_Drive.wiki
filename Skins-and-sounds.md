@@ -22,8 +22,8 @@ folder** shows `UserSkins`.
 1. **Install from a .zip** holding a sound bank (`.bank`). It lands in the game's `sound/mod` folder.
 2. Turn on **Use sound mods** (off by default). They load at the next game start.
 
-**Use sound mods** adds one line to the game's `config.blk`, `enable_mod:b=yes` in its `sound` block — the game's own way
-— and no other byte. A copy of the file stays in `user/config.blk.bak`, and turning the switch off puts the file back. It
+**Use sound mods** adds one line to the game's `config.blk`, `enable_mod:b=yes` in its `sound` block - the game's own way -
+and no other byte. A copy of the file stays in `user/config.blk.bak`, and turning the switch off puts the file back. It
 is refused while the game runs, because the game may write `config.blk` back as it exits: close it first. If the line is
 already there, written by you, WTFTD leaves it alone.
 

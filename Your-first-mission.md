@@ -8,13 +8,13 @@ A mission is **a vehicle + a map**. Pick them in any order: they meet in the **b
 1. **Pick a vehicle.** In **Vehicles**, find it in the grid or the research tree (or type its name in the search box,
    Ctrl K) and click it. Its **vehicle panel** opens.
 2. **Set it up** in the panel. Its steps start closed; open the ones you need:
-   1. **Loadout** — an official preset or your own pylon by pylon ([Loadouts and pylons](Loadouts-and-pylons)).
-   2. **Ammunition** — shells, belts, flares / chaff ([Ammunition](Ammunition)).
-   3. **Modifications** — engine, mass, reload, shells… (only with [custom vehicles](Custom-vehicles) on)
+   1. **Loadout** - an official preset or your own pylon by pylon ([Loadouts and pylons](Loadouts-and-pylons)).
+   2. **Ammunition** - shells, belts, flares / chaff ([Ammunition](Ammunition)).
+   3. **Modifications** - engine, mass, reload, shells… (only with [custom vehicles](Custom-vehicles) on)
       ([Modifications](Modifications)).
-   4. **Cheats** — invulnerable, unlimited ammo, targets come back… ([Cheats and in-mission keys](Cheats-and-in-mission-keys)).
-   5. **Fuel** — aircraft and helicopters only: the share of the tanks filled at spawn.
-   6. **Advanced** — *All modifications* unlocked or *Stock*.
+   4. **Cheats** - invulnerable, unlimited ammo, targets come back… ([Cheats and in-mission keys](Cheats-and-in-mission-keys)).
+   5. **Fuel** - aircraft and helicopters only: the share of the tanks filled at spawn.
+   6. **Advanced** - *All modifications* unlocked or *Stock*.
 3. Click **Select vehicle** at the bottom of the panel: the vehicle goes into the bottom bar.
 4. **Pick a map.** In **Maps**, click a map, then **Choose** one of its variants (scenarios). The maps that suit your
    vehicle come first. **Edit on the map** opens the [Scenario editor](Scenario-editor) if you want to move, add or

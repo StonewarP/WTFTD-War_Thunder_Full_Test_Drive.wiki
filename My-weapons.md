@@ -14,11 +14,11 @@ charge… on your pylons and on AI aircraft. Single-player missions only, with [
 
 1. In **Weapons**, click **Modify** on a missile, bomb, rocket or torpedo.
 2. Give it a **Name** (by default `<weapon> (custom)`).
-3. **Simple** tab: **Explosive**, **Nuclear charge** (kilotons, like the game's nuclear bombs — it works on missiles
+3. **Simple** tab: **Explosive**, **Nuclear charge** (kilotons, like the game's nuclear bombs - it works on missiles
    too; 0 = none), **Motor thrust**, **Burn time**, **Top speed**, **Max G**, **Range**, **Weight**, each next to the game's
    value (*Game: …*). **Quick settings**: *All ×2*, *All ×10*, *Absurd*, *Nuclear 20 kt*, *As in the game*. The explosion
    shown follows the new charge.
-4. **Advanced** tab: every value of the weapon's file — guidance, seeker, autopilot, fuse, damage, penetration… — block by
+4. **Advanced** tab: every value of the weapon's file - guidance, seeker, autopilot, fuse, damage, penetration… - block by
    block, searchable (**Search a value**, **Changed only**), each explained on hover. A value changed here wins over the
    Simple tab.
 5. Save: it goes into My weapons.

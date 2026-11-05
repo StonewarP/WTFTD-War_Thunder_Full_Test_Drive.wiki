@@ -25,12 +25,12 @@ None of this is endorsed by Gaijin.
 ## What WTFTD changes in the game folder
 
 - `UserMissions`: the missions you create.
-- With [custom vehicles](Custom-vehicles) on: **new files only**, under `content/pkg_local` and `content/pkg_user` — never a
+- With [custom vehicles](Custom-vehicles) on: **new files only**, under `content/pkg_local` and `content/pkg_user` - never a
   path that replaces a game file. Each one is listed in `user/cdk_manifest.json`, and **Settings → Remove custom vehicle
   files** deletes them. Do it before playing online if you want a clean install.
 - Only when you ask: `UserSkins` and `sound/mod`, for the [skins and sound mods](Skins-and-sounds) you install, each file
   listed in `user/mods_manifest.json`.
-- **The only game setting WTFTD ever changes** is one line of `config.blk` — `enable_mod:b=yes` in its `sound` block — and
+- **The only game setting WTFTD ever changes** is one line of `config.blk` - `enable_mod:b=yes` in its `sound` block - and
   only when you turn on **Use sound mods**. A backup stays in `user/config.blk.bak`, it's refused while the game runs, and
   turning it off or uninstalling puts the file back.
 - [Custom sights](Custom-sights): a copy of your sight in `UserSights`; the game's settings files are never changed.

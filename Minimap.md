@@ -36,8 +36,8 @@ mark has a dark edge.
 
 ## How it works underneath
 
-WTFTD reads the game's local map data on your PC — `/map_info.json`, `/map_obj.json` and `/map.img` on `127.0.0.1:8111`
-— 4 times a second. It keeps your aircraft and the objects that never move (airfields, capture zones, bombing and
+WTFTD reads the game's local map data on your PC - `/map_info.json`, `/map_obj.json` and `/map.img` on `127.0.0.1:8111` -
+4 times a second. It keeps your aircraft and the objects that never move (airfields, capture zones, bombing and
 defending points), and, only if you turned them on, allied aircraft and allied AI units. Your aircraft glides smoothly
 between readings. Windows draws the minimap (GDI+): it turns the map and reads it as the game sends it, JPEG or PNG.
 

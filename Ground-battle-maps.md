@@ -1,7 +1,7 @@
 
 **Where:** Maps → **Ground battle maps** (beta).
 
-The game's **Domination** layouts — 79 layouts on 55 maps — as a solo sandbox, from either side's spawn. Learn a map's
+The game's **Domination** layouts - 79 layouts on 55 maps - as a solo sandbox, from either side's spawn. Learn a map's
 lines of sight, try a position, or bring targets of your own.
 
 ![Maps → Ground battle maps](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/ground-battle-maps.png)

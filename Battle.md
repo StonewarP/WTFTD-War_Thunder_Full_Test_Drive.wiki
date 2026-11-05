@@ -1,7 +1,7 @@
 
 **Where:** In flight → **Battle**.
 
-The game's **chat** and **battle log**, live, in their own tab — handy on a second screen.
+The game's **chat** and **battle log**, live, in their own tab - handy on a second screen.
 
 ## How to use it
 

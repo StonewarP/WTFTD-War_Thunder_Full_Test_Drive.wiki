@@ -1,6 +1,6 @@
-# WTFTD — War Thunder Full Test Drive
+# WTFTD - War Thunder Full Test Drive
 
-WTFTD lets you test drive **any** War Thunder vehicle — ground vehicles, aircraft, helicopters, boats and ships — with the
+WTFTD lets you test drive **any** War Thunder vehicle - ground vehicles, aircraft, helicopters, boats and ships - with the
 loadout, ammunition, map, targets and conditions you choose, even vehicles you don't own. You can hang any weapon of the
 game on any pylon, or make your own weapons.
 

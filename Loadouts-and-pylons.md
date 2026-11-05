@@ -1,7 +1,7 @@
 
 **Where:** vehicle panel → **Loadout** (step 1).
 
-Pick one of the game's official presets, or fill each pylon yourself with any weapon of the game — including nuclear
+Pick one of the game's official presets, or fill each pylon yourself with any weapon of the game - including nuclear
 bombs, the missiles of ground vehicles and ships, guns, and [your own weapons](My-weapons).
 
 ![Pylon editor: your own weapons next to the game's](https://raw.githubusercontent.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/main/docs/screenshots/03-pylons.png)

@@ -37,7 +37,7 @@ Open **Stats & weapons** in the filters:
 - **min / max** on any stat (pick a vehicle type to filter by all its stats), and sort by it: fastest, best turning,
   best armored…
 - **Weapon or ammo carried**: type a name (`AIM-9L`, `DM53`, `B61`), or **Choose weapons…** to open the **weapon
-  picker**: pick weapons by their game icon (missiles, bombs, rockets, nuclear, guns, shells — or a shell type like
+  picker**: pick weapons by their game icon (missiles, bombs, rockets, nuclear, guns, shells - or a shell type like
   *Any APFSDS*), with how many vehicles carry each. Vehicles must carry **all** the picked weapons.
 
 | Carrying the AIM-9L, fastest first | Weapon picker |
@@ -92,7 +92,7 @@ empty mass, read from the flight model. The same limits drive the alarms of [My 
 Everything comes from the game database WTFTD built on your PC (see [Install and first launch](Install-and-first-launch)).
 Aircraft and armor stats come from the game's own stat cards; others are computed from the vehicle files (tank top speed
 from the gearbox). Armor-piercing penetration is the shell's own table when its file has one, else computed with the
-formulas the game uses (DeMarre, Lanz-Odermatt) — see [Ammunition](Ammunition). Pictures are fetched from the War Thunder
+formulas the game uses (DeMarre, Lanz-Odermatt) - see [Ammunition](Ammunition). Pictures are fetched from the War Thunder
 wiki and encyclopedia as you browse.
 
 ## Limits
