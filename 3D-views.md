@@ -12,6 +12,8 @@ See a vehicle's or a weapon's model with its textures and paint, and a level as 
 - A vehicle can show one of your skins ([Skins and sounds](Skins-and-sounds)).
 - The model shows at once, and its textures join it (*Textures n/total*).
 
+![The 3D view of the F-14B](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/3d-view.png)
+
 ## The real map in 3D
 
 In the scenario editor, the 2D / 3D switch shows the relief of the whole level, air maps included, the ground in its real

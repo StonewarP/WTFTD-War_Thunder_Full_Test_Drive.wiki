@@ -55,6 +55,8 @@ Special cases:
 
 To only clean the game folder before playing online, **Settings → Remove custom vehicle files** is enough.
 
+![Settings → Uninstall WTFTD…](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/uninstall.png)
+
 ## Limits
 
 - Uninstalling with the packaged app (exe and macOS app) is still on the

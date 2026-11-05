@@ -32,6 +32,8 @@ single-player, so each of you plays it on your own PC.
 
 Share codes are also what a bug report needs: the **Feedback** button adds your setup's code for you.
 
+![The Share window of a vehicle](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/share.png)
+
 ## How it works underneath
 
 Saved setups, map variants and missions are JSON files in your `user` folder (for example `user/variants.json` for My

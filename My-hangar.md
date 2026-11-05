@@ -16,6 +16,8 @@ own, so you mark it yourself; it stays on your PC.
 - [Custom vehicles](Custom-vehicles) settings list what you own first and warn about a host you haven't marked.
 - [What changed](What-changed)'s *my vehicles* filter includes them.
 
+![My hangar: the table of what you own, by nation and rank](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-hangar-owned.png)
+
 ## Lineups
 
 1. Give a new lineup a name, a nation and a game mode, and **Create** it.

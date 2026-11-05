@@ -3,6 +3,8 @@
 
 Shells, belts and countermeasures, with the game's own icons, and the penetration of every shell by distance.
 
+![The Ammunition step of a T-72A, with penetration by distance](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/ammunition.png)
+
 ## Tanks and ground vehicles
 
 - **4 shell slots** (Slot 1–4), each with a shell type and a number of **Rounds**, and the total against the vehicle's

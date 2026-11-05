@@ -4,6 +4,8 @@
 Scored missions for the vehicle you picked: a goal in the game's objectives, a timer, a real win or failure, three
 difficulties, no cheats. Your best times come back into the tab.
 
+![The Challenges tab](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/challenges.png)
+
 ## The challenges
 
 | Challenge | For | Goal |

@@ -15,6 +15,10 @@
 | **Feedback** | **Report a bug** and **Suggest an idea** open GitHub's forms. |
 | **Support WTFTD** | The Ko-fi page. WTFTD is free. |
 
+| | |
+|---|---|
+| ![Settings: language, theme, game folder, Oodle runtime, game data](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/settings.png) | ![Settings: custom vehicles, uninstall, feedback](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/settings-custom-vehicles.png) |
+
 ## How it works underneath
 
 Your settings are kept in `user/settings.json`, inside `%LOCALAPPDATA%\WTFTD` (Windows) or

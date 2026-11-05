@@ -30,6 +30,8 @@ rate, highest G, best turn rate, best **sustained turn** (level under 2 m/s of c
 acceleration, over 1.5 G, for 3 s or more), time to climb to 1,000 … 11,000 m, and fuel used. Hover a value for the speed
 and altitude it happened at. Times to climb count from the start of the log.
 
+![A recorded log with its flight report and curves](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/flight-data-report.png)
+
 ## Export for Tacview
 
 With a recorded log picked: **Export for Tacview** writes your flight as a Tacview `.txt.acmi` file, your own aircraft only.

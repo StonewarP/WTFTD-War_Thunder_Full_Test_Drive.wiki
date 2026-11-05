@@ -17,6 +17,8 @@ War Thunder only opens a user mission if you own its vehicle. Custom vehicles ge
   default, aircraft and helicopters get a new aircraft file of their own and need no host.
 - **Remove custom vehicle files**: deletes every file WTFTD wrote into the game (shows how many there are).
 
+![Settings → Custom vehicles: the switch, the host vehicles and the aircraft method](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/settings-custom-vehicles.png)
+
 ## How it works
 
 - The mission uses `unit_class:t="userVehicles/<host>"`, where `<host>` is a vehicle you own. The game then loads

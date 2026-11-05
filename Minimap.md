@@ -5,6 +5,10 @@ The game's own map in the overlay: bigger than the game's and zoomable around yo
 never moves (airfields, capture zones, bases) and the distance and heading to your nearest airfield. Allies only if you
 ask. **Never an enemy.**
 
+![The minimap's sample](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/minimap-sample.png)
+
+*The minimap's sample drawn by WTFTD's own code over a tactical map: your aircraft and its trail (yellow), an allied aircraft (blue), the airfields, a zone and the way to the nearest airfield. In flight the picture is the game's own map, Windows draws it, and each mark has a dark edge.*
+
 ## Turn it on
 
 1. Turn on My overlay ([My overlay and alarms](My-overlay-and-alarms)).
@@ -27,6 +31,8 @@ ask. **Never an enemy.**
 
 Airfields show as runways, drawn at least a tenth of the minimap long, with `AF … km …°` leading to your nearest one. Each
 mark has a dark edge.
+
+![The Minimap tab of My overlay](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-minimap-tab.png)
 
 ## How it works underneath
 

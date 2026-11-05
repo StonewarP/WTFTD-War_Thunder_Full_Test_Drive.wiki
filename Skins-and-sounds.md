@@ -15,6 +15,8 @@ Skins are listed by vehicle, here and in each vehicle's panel. **View in 3D** sh
 or `.dds` ([3D views](3D-views)). What you installed by hand shows as *Added by hand* and is never touched. **Open the
 folder** shows `UserSkins`.
 
+![Skins and sounds: the skins installed, by vehicle](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/skins.png)
+
 ## Sound mods
 
 1. **Install from a .zip** holding a sound bank (`.bank`). It lands in the game's `sound/mod` folder.

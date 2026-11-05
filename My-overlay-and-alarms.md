@@ -6,6 +6,8 @@ altitude, fuel, any value the game sends — and WTFTD beeps before your aircraf
 helicopters, and has overlays of its own for tanks and ships. The same window carries the [Fighter HUD](Fighter-HUD) and
 the [Minimap](Minimap).
 
+![My overlay: the picture of your screen with the lines placed on it, and the overlay itself](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay.png)
+
 ## Turn it on
 
 1. In flight → My overlay → **Turn on the overlay and alarms**.
@@ -69,6 +71,8 @@ See [Fighter HUD](Fighter-HUD) and [Minimap](Minimap).
 - **Glow around the screen during an alarm**: a soft glow, its **colour** (the alert colour until you pick one), **size**
   (% of the screen), and **Make the glow flash** with its cycle. Clicks go through it and it never takes the focus.
 - *Gear and flaps % even when retracted* (the alarms still only follow them out).
+
+![The Alarms tab: airframe, gear and flaps alarms, sounds and the glow](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-alarms-tab.png)
 
 ### Behaviour
 

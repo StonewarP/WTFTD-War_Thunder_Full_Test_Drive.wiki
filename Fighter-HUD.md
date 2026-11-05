@@ -5,6 +5,12 @@ A fighter's head-up display over the game, drawn from your own aircraft's number
 with the bank, the flight path marker, speed and altitude, vertical speed, G, Mach, angle of attack, throttle and fuel.
 Inspired by real HUDs, not a copy of one.
 
+| American / NATO | Russian | Chinese |
+|---|---|---|
+| ![HUD, American / NATO style](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/hud-nato.png) | ![HUD, Russian style](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/hud-russian.png) | ![HUD, Chinese style](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/hud-chinese.png) |
+
+*The three styles drawn by WTFTD's own code with the app's sample values, over a plain sky: not a game screenshot.*
+
 ## Turn it on
 
 1. Turn on My overlay (**Turn on the overlay and alarms**, see [My overlay and alarms](My-overlay-and-alarms)).
@@ -26,6 +32,8 @@ A speed alarm lights the HUD's speed.
 
 The **Cockpit window** of [Flight data](Flight-data) has a **HUD** button that fills it with the same HUD, for a second
 screen.
+
+![The HUD tab of My overlay](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-hud-tab.png)
 
 ## How it works underneath
 

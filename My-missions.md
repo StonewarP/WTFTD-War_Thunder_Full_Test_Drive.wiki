@@ -3,6 +3,8 @@
 
 Your vehicle + map pairs, ready to create again, and the mission files WTFTD created in the game.
 
+![My missions: saved missions and the missions created in the game](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-missions.png)
+
 ## What's in it
 
 - **Saved missions**: vehicle + map pairs you saved with the save button of the bottom bar (*Save this mission (vehicle +

@@ -6,6 +6,8 @@ Change a vehicle's numbers, swap its parts, or give it another weapon. Each valu
 **Back to stock** resets one, **Reset all modifications** resets them all, and the step's summary says how many you
 changed.
 
+![The Modifications step of an F-14B: flight model, sensors, engine, avionics](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/modifications.png)
+
 ## What you can change
 
 | Group | Values |

@@ -5,6 +5,8 @@ Hard numbers on an aircraft or helicopter, measured in the game instead of read 
 test; WTFTD reads the results from the game and keeps only the valid stretches. It sends nothing to the game: you do the
 flying.
 
+![The Test bench page](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/test-bench.png)
+
 ## The tests
 
 | Test | What it measures | What you do |
