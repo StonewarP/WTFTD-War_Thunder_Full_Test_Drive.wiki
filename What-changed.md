@@ -45,6 +45,11 @@ The datamine follows the dev server while one is open, and nothing in it says de
 it's the dev server's version, or a patch you haven't installed yet; when it's behind, no dev server is open and the page
 says so. The dev client itself installs with its own launcher in a folder of its own, not in your game's.
 
+If the game WTFTD reads is a dev server client (its folder has Gaijin's `matchingdevmode` file, or `curCircuit "dev"` in its
+`config.blk`, read only), the **Data** button says *your game · dev server*, a patch built from it is marked *dev client*,
+and the page doesn't offer to download what your game already is. Going back to the live game afterwards is marked
+*went back*.
+
 ## How it works underneath
 
 Each time the game data is rebuilt for a new game version, WTFTD compares the old database with the new one on your PC and
