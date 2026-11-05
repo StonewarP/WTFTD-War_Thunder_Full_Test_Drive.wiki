@@ -33,17 +33,24 @@ only where better is really known.
 - A vehicle opens its panel, a weapon its row in the Weapons tab, a map its map.
 - The sub-tab counts what you haven't seen, and a vehicle's panel says when it changed in the latest patch.
 
-## The dev server
+## Your game beside the datamine, and the dev server
 
-With your installed game as the data source, **Compare with the dev server** sets your game beside the next update while
-Gaijin tests it. WTFTD downloads the community datamine (about 1 GB the first time, Git as for the datamine source) and
-builds its newest version apart, in a few minutes. It then shows in **Game version** as *Dev server 2.60.0.33 ↔ your game
-2.59.0.98*, with the same tabs. **Update** follows the datamine when it moves, **Remove** frees the space (the datamine copy
-too, unless your game data comes from it).
+WTFTD can keep two databases: your installed game's and the community datamine's. With your game as the data source,
+**Compare with the datamine** downloads the datamine (about 1 GB the first time, Git as for the datamine source) and builds
+its newest version apart, in a few minutes; with the datamine as the source, **Read my game too** reads your game's files
+apart. The pair then shows in **Game version**, always your game on the left, with the same tabs. **Update** follows its
+source when it moves, **Remove** frees the space.
 
-The datamine follows the dev server while one is open, and nothing in it says dev or live: when it's ahead of your game,
-it's the dev server's version, or a patch you haven't installed yet; when it's behind, no dev server is open and the page
-says so. The dev client itself installs with its own launcher in a folder of its own, not in your game's.
+With both kept, the **Data** button at the top switches between them at once (see [Settings](Settings)).
+
+The datamine follows the newest version there is, and nothing in it says dev or live:
+
+- a whole version ahead of your game (2.60 against 2.59): it's the dev server's, while one is open. The entry is *Dev server
+  2.60.0.33 ↔ your game 2.59.0.98*;
+- a patch ahead (2.59.0.99 against 2.59.0.98): a live patch you haven't installed yet, *Datamine … ↔ your game …*;
+- behind: no dev server is open, or the datamine hasn't caught up yet; the page says so.
+
+The dev client itself installs with its own launcher in a folder of its own, not in your game's.
 
 If the game WTFTD reads is a dev server client (its folder has Gaijin's `matchingdevmode` file, or `curCircuit "dev"` in its
 `config.blk`, read only), the **Data** button says *your game · dev server*, a patch built from it is marked *dev client*,
