@@ -20,7 +20,7 @@ A mission is **a vehicle + a map**. Pick them in any order: they meet in the **b
    vehicle come first. **Edit on the map** opens the [Scenario editor](Scenario-editor) if you want to move, add or
    remove targets, or change where you start.
 5. Click **Create mission** in the bottom bar. A message says *Mission created* with the file name and its title in the game.
-6. Click **Launch War Thunder** (top bar), then in the game open **Single missions → User missions** and pick the
+6. Click the game's pill at the top (red *Game closed* ▶: a click launches War Thunder; green *Game running* once it is), then in the game open **Single missions → User missions** and pick the
    mission by its title.
 
 ## The bottom bar
