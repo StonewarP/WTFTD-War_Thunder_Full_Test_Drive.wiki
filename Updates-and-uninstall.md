@@ -7,7 +7,10 @@ WTFTD builds its game database on your PC, from your installed game or from the 
 - **Automatic**: every 3 hours and at start-up, WTFTD checks the version of its source and rebuilds after a patch
   (*Updating game data …*, then *Game data updated to …* with the number of new vehicles and a **Reload** button). Turn it
   off in [Settings](Settings) → Game data.
-- **By hand**: Settings → **Update game data**.
+- **By hand**: Settings → **Update game data**. With the automatic update off, WTFTD still looks at your installed game
+  at start-up and every 3 hours (a local read, nothing on the network) and a banner says *The game was patched*, with
+  **Update now**; with the datamine as the source, nothing is checked without the automatic update.
+- When WTFTD itself needs more from the game files (after one of its updates), the banner says its data needs rebuilding.
 - Each update for a new game version also fills [What changed](What-changed).
 
 If the game is updating or a file is damaged, the update stops with a message and the data you have keeps working.

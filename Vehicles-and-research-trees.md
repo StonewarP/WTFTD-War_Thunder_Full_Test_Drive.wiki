@@ -15,7 +15,7 @@ research trees, with filters, stats, sorting, a weapon picker and a side-by-side
 - **Grid** or **Tree** view (top of the list). In the tree, pick a nation; folders of vehicles open on a click;
   *Premium & special* vehicles sit apart.
 - **Categories**: All, Ground, Aircraft, Helicopters, Boats, Ships.
-- **Filters**: Nations, Rank, Battle rating with its **BR mode** (AB / RB / SB), **Type** (light / medium / heavy tank,
+- **Filters**: Nations, Rank, Battle rating (up to the highest BR in the game data) with its **BR mode** (AB / RB / SB), **Type** (light / medium / heavy tank,
   tank destroyer, SPAA, fighter, bomber, attacker, helicopter, drone, destroyer… with the game's own names),
   *Premium & event only*, *Favorites only*, *Owned only* (see [My hangar](My-hangar)), and *Show non-playable units*
   (AI, removed and unreleased units found in the game files: they may not load or behave oddly). **Reset filters**

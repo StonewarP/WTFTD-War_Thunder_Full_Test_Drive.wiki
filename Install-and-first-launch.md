@@ -72,6 +72,10 @@ WTFTD runs a small local server on `127.0.0.1:8777` and shows its page in an Edg
 the window to quit. On Windows the window reopens where you closed it (its screen, its size, maximized or not), and in
 [Settings](Settings) → **App window** it can start minimized, go to the notification area and close with the game.
 
+Starting WTFTD again while it runs brings its window to the front (back from the notification area too) instead of a
+second copy; started while it's closing, the new one waits a few seconds for it to finish. On macOS a second start opens
+its page in your browser.
+
 ## Run from source
 
 Needs Python 3.10+ and no extra package (standard library only). Reading the installed game instead of the datamine,
