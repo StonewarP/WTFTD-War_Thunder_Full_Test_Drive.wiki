@@ -15,9 +15,9 @@
 | **Feedback** | **Report a bug** and **Suggest an idea** open GitHub's forms. |
 | **Support WTFTD** | The Ko-fi page. WTFTD is free. |
 
-| | |
-|---|---|
-| ![Settings: language, theme, game folder, Oodle runtime, game data](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/settings.png) | ![Settings: custom vehicles, uninstall, feedback](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/settings-custom-vehicles.png) |
+| | | |
+|---|---|---|
+| ![Settings: language, theme, game folder, Oodle runtime, game data](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/settings.png) | ![Settings: game data updates and the app window](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/settings-app-window.png) | ![Settings: custom vehicles, uninstall, feedback](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/settings-custom-vehicles.png) |
 
 ## How it works underneath
 

@@ -12,6 +12,8 @@ Use a sight of your own with the vehicle you test.
 4. In the game, **once** for that vehicle, pick `wtftd` in its sight settings: **Options → Main parameters → Ground
    vehicle battle settings → Sight settings → Reticle**.
 
+![Custom sight, at the bottom of the Ammunition step](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/custom-sight.png)
+
 ## How it works underneath
 
 WTFTD copies the sight as `wtftd.blk` into the game's `UserSights` folder for the vehicle the game loads: the custom

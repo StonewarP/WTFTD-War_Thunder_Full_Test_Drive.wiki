@@ -45,16 +45,22 @@ alarm*, *Hide when a value is N/A*, **Show only if** a condition, and **Alert if
 `G > 9`, `AoA > 20`). Conditions combine with **AND** / **OR**. A line's own alert turns it to the alert colour, beeps and
 lights the glow.
 
+![The Lines tab: each line, when it shows, its alert, size and colour](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-lines-tab.png)
+
 ### Blocks
 
 Up to four **text blocks** at different places of the screen, each at its own size, with **Columns**, a **Frame** and a
 **Background** (its colour and opacity, truly see-through).
+
+![The Text blocks tab](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-blocks-tab.png)
 
 ### Look
 
 **Font**, **Text size**, **Opacity**, **Bold**, **Italic**, **Line spacing**, an **Outline** in the colour you choose (or,
 without one, a soft dark halo so light text reads on a light sky), and **Colours** for the text, the alert, and - for the
 whole overlay or a line - names, values and units. **Limits shown as** *Speeds*, *Percentages* or *Both*.
+
+![The Look tab: font, size, colours, outline, opacity](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-look-tab.png)
 
 ### HUD and Minimap
 
@@ -82,6 +88,8 @@ See [Fighter HUD](Fighter-HUD) and [Minimap](Minimap).
 - **Keys**: **Show / hide key**, **Key to hold to hide the overlay**, **Key to mute the alarms**, **Record key** (starts
   and stops a [Flight data](Flight-data) recording; `REC` shows while it records). Click the field, then press a key; Esc removes it. Keys work with the game in front.
 - **Timing**: *Read the game every* and *Curves and logs every* (ms).
+
+![The Behaviour tab: display, keys and timing](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-behaviour-tab.png)
 
 ## Overlays per aircraft or type
 

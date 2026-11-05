@@ -4,6 +4,10 @@
 Your own battle history, read from the replays the game saves on your PC: date, map, game mode, vehicle, result, time
 played, kills, deaths, assists, score, damage, AI vehicles destroyed.
 
+![My battles: totals, a summary by vehicle and the list of battles](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-battles.png)
+
+*Made-up battles for this picture: your own page shows what your replays say.*
+
 ## Before you start
 
 In the game, turn on **Options → Replays and Spectator Mode → Autosave Replays**: each battle is then saved, and listed
