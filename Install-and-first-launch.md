@@ -72,6 +72,11 @@ WTFTD runs a small local server on `127.0.0.1:8777` and shows its page in an Edg
 the window to quit. On Windows the window reopens where you closed it (its screen, its size, maximized or not), and in
 [Settings](Settings) → **App window** it can start minimized, go to the notification area and close with the game.
 
+With Steam on Windows, WTFTD can open with War Thunder: [Settings](Settings) gives the line to paste in Steam (War
+Thunder, Properties, General, Launch options). Steam then starts WTFTD with the game's command line; WTFTD starts the game,
+opens (or brings forward the one running) and waits for the game to close, so Steam still counts your play time. WTFTD
+never edits Steam's files: empty the field in Steam to stop.
+
 Starting WTFTD again while it runs brings its window to the front (back from the notification area too) instead of a
 second copy; started while it's closing, the new one waits a few seconds for it to finish. On macOS a second start opens
 its page in your browser.
