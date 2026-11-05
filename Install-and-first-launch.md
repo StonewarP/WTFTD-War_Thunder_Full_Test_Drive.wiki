@@ -50,7 +50,7 @@ It also lets you pick the app's language (by default the one of your Windows), a
 | Choice | What happens |
 |---|---|
 | **Read my installed game** | No download. WTFTD unpacks the game's own files on your PC (≈650 MB on disk, about 3 minutes). Always your game's exact version, works offline. Needs the game on this PC (the packaged apps have the Python 3.14 it needs). |
-| **Download the community datamine** | ≈1 GB from the community [War Thunder datamine](https://github.com/gszabi99/War-Thunder-Datamine) on GitHub with Git (2-5 minutes). Works without the game. It's community data, not Gaijin's: it can be ahead of or behind your game. If Git isn't installed, the official portable MinGit (git-for-windows, ≈40 MB) is fetched on Windows; on macOS WTFTD uses Homebrew's Git or Apple's, and offers to install Apple's Command Line Tools if there is none. |
+| **Download the community datamine** | ≈1 GB from the community [War Thunder datamine](https://github.com/gszabi99/War-Thunder-Datamine) on GitHub with Git (2-5 minutes). Works without the game. It's community data, not Gaijin's: it can be ahead of or behind your game. While a dev server is open it follows the dev server: its vehicles and BRs are then the next update's, and a banner says so. If Git isn't installed, the official portable MinGit (git-for-windows, ≈40 MB) is fetched on Windows; on macOS WTFTD uses Homebrew's Git or Apple's, and offers to install Apple's Command Line Tools if there is none. |
 
 Click **Accept and read the game files** or **Accept and download**, keep the window open, and WTFTD builds its database
 (a progress bar shows each step and the time left). No game data is shipped with WTFTD: it is always built on your PC.

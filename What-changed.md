@@ -33,12 +33,27 @@ only where better is really known.
 - A vehicle opens its panel, a weapon its row in the Weapons tab, a map its map.
 - The sub-tab counts what you haven't seen, and a vehicle's panel says when it changed in the latest patch.
 
+## The dev server
+
+With your installed game as the data source, **Compare with the dev server** sets your game beside the next update while
+Gaijin tests it. WTFTD downloads the community datamine (about 1 GB the first time, Git as for the datamine source) and
+builds its newest version apart, in a few minutes. It then shows in **Game version** as *Dev server 2.60.0.33 ↔ your game
+2.59.0.98*, with the same tabs. **Update** follows the datamine when it moves, **Remove** frees the space (the datamine copy
+too, unless your game data comes from it).
+
+The datamine follows the dev server while one is open, and nothing in it says dev or live: when it's ahead of your game,
+it's the dev server's version, or a patch you haven't installed yet; when it's behind, no dev server is open and the page
+says so. The dev client itself installs with its own launcher in a folder of its own, not in your game's.
+
 ## How it works underneath
 
 Each time the game data is rebuilt for a new game version, WTFTD compares the old database with the new one on your PC and
 keeps the result, because old versions can't be rebuilt later. For the weapons it also keeps every value of their files
 in `data/weapon_values.json` (about 3 MB; how they look and sound left out), to compare them at the next patch. The last 30 patches are kept in `user/patches.json`, so a
 rebuild or removing the cache leaves them; Uninstall's *Your settings and library* removes them.
+
+The dev server's data is built by WTFTD in a process of its own, into `.cache/dev`: your game data, its files and the patch
+history are never touched by it, and its comparison isn't kept in the history.
 
 ## Limits
 
