@@ -29,13 +29,18 @@ A mission is **a vehicle + a map**. Pick them in any order: they meet in the **b
 |---|---|
 | **Vehicle** | The selected vehicle. Click it to open its panel, × to remove it. |
 | **Map** | The chosen map variant (or your saved one from [My maps](Maps#my-maps)). *Not made for this vehicle* warns about a map that doesn't suit it. |
-| Gear (**Mission**) | The mission's own settings: mission type, title, file name and description. |
+| Gear (**Mission**) | The mission's own settings: mission type, difficulty, title, file name and description. |
 | Save (**Save this mission (vehicle + map)**) | Keeps the pair in [My missions](My-missions), to create it again later. |
 | **Create mission** | Writes the mission file into the game's `UserMissions` folder. |
 
 The **Mission** window:
 
 - **Mission type**: *Single mission (recommended)* or *Test flight (original)*.
+- **Difficulty**: *Chosen in the game at launch* (the game asks, as before), or Arcade, Realistic or Simulator. Once one
+  is picked, the settings of the game's *Custom* difficulty window show, filled with the game's preset for the kind of
+  vehicle (aircraft, tank or ship). Change any of them on its own: Realistic with the lead marker, for example. ● marks a
+  setting changed from the preset, **Reset** brings the preset back. Each difficulty keeps its own changes, and a mission
+  saved in [My missions](My-missions) keeps them too.
 - **Mission title (shown in game)** and **File name**: automatic until you change them. A custom title only applies to the
   vehicle and map it was written for.
 - **Description**: shown under the mission in the game's list (what to test, what to do…).
@@ -47,6 +52,10 @@ and its setup in it, applies the map's settings and your editor changes, and wri
 `War Thunder/UserMissions/`. With [custom vehicles](Custom-vehicles) on (the default), it also writes the extra files that
 let the game load a vehicle you don't own, with your modifications and pylons. **Preview .blk** in the vehicle panel shows
 the mission file before you create it.
+
+A difficulty picked in the **Mission** window goes into the mission as the game's custom difficulty, with each setting:
+the game then starts it without asking. The presets and the settings' names come from the game files, so they follow
+the game's updates and language.
 
 Opening vehicle panels just browses: each vehicle keeps its own setup, and the mission uses the **selected** vehicle's
 setup.
@@ -60,3 +69,6 @@ setup.
   creating another one with the same type of vehicle.
 - A few scenarios pick their spawn or enemies from your vehicle's nation (Mozdok heli / UCAV, Denmark hydrobase): the
   editor shows their default branch.
+- Difficulty: the game's web interface setting isn't offered (WTFTD's in-flight tools need it). The lead marker's
+  distance isn't a difficulty setting, a mission can't change it. Checked in game with an aircraft in a single mission;
+  tanks, ships and the *Test flight* type aren't checked yet.
