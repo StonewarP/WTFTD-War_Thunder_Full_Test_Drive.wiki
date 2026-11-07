@@ -14,7 +14,8 @@ Your library keeps what you set up, and anything in it can be sent to a friend a
 | **My missions** | Saved vehicle + map pairs, and the mission files created in the game. | The save button of the bottom bar ([My missions](My-missions)). |
 
 In **My vehicles**, **Choose** puts a setup in the bottom bar without opening it; **Open** opens it in the vehicle panel. My maps has the same two buttons.
-The vehicle filters of the Vehicles tab also filter My vehicles. A saved vehicle can also become an AI unit in the
+The vehicle filters of the Vehicles tab also filter My vehicles: the tab counts every saved vehicle, and a line under
+the list gives how many the filters hide. A saved vehicle can also become an AI unit in the
 [Scenario editor](Scenario-editor), its loadout included.
 
 A setup belongs to the vehicle, not to the map: **Save to My vehicles** keeps the vehicle's own setup for any map. The

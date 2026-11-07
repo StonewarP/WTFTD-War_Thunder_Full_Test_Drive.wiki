@@ -20,12 +20,28 @@ Needs [custom vehicles](Custom-vehicles) (on by default) and a vehicle with weap
 
 1. Turn on **Custom loadout (pylon by pylon)**: a *Custom* row appears.
 2. Click a row to copy that preset into your custom loadout, as a starting point.
-3. Click a pylon of the *Custom* row and choose what it carries. **Filter weapons…** and the weapon categories (air-to-air IR and
-   radar, surface-to-air, air-to-ground, anti-tank, rockets, bombs, guided bombs, nuclear, torpedoes, drop tanks,
-   targeting pods…) narrow the list.
+3. Click a pylon of the *Custom* row and choose what it carries: the list opens right under the *Custom* row and stays in
+   view when the pylons scroll sideways. **Filter weapons…** and the weapon categories (air-to-air IR and radar,
+   surface-to-air, air-to-ground, anti-tank, rockets, bombs, guided bombs, nuclear, torpedoes, drop tanks, targeting
+   pods…) narrow the list.
 4. **My weapons** in that list holds your own modified weapons ([My weapons](My-weapons)).
+5. Or **drag** a weapon from any row onto a pylon of the *Custom* row to copy it there. Hold **Ctrl** while dropping to
+   swap two pylons of the *Custom* row. A weapon that isn't an option of the pylon it lands on goes there as a
+   non-standard weapon; an option holding several weapons (a tank with bombs) only goes where the same weapons are offered.
 
 The panel's summary then says *Custom (n pylons)*.
+
+### Several custom loadouts
+
+Above the pylon grid:
+
+- **Save** keeps the *Custom* row under a name; **New** adds another one, starting as a copy of the *Custom* row.
+- **Rename** and the bin act on the loadout being edited. *modified* shows until its changes are saved.
+- Saved loadouts are rows of the grid, under the *Custom* row. Click one to load it into the *Custom* row (unsaved
+  changes there come back with *Undo*), or drag its pylons onto the *Custom* row.
+
+They are kept in `user/loadouts.json`, apart from [My vehicles](Setups-and-sharing). A mission always uses the *Custom*
+row.
 
 ### Non-standard weapons
 

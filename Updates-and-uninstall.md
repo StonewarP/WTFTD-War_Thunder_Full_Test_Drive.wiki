@@ -11,6 +11,7 @@ WTFTD builds its game database on your PC, from your installed game or from the 
   at start-up and every 3 hours (a local read, nothing on the network) and a banner says *The game was patched*, with
   **Update now**; with the datamine as the source, nothing is checked without the automatic update.
 - When WTFTD itself needs more from the game files (after one of its updates), the banner says its data needs rebuilding.
+  Once rebuilt, the page reloads on its own, or offers **Reload** while a vehicle panel is open.
 - Each update for a new game version also fills [What changed](What-changed).
 
 If the game is updating or a file is damaged, the update stops with a message and the data you have keeps working.

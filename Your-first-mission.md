@@ -15,6 +15,10 @@ A mission is **a vehicle + a map**. Pick them in any order: they meet in the **b
    4. **Cheats** - invulnerable, unlimited ammo, targets come back… ([Cheats and in-mission keys](Cheats-and-in-mission-keys)).
    5. **Fuel** - aircraft and helicopters only: the share of the tanks filled at spawn.
    6. **Advanced** - *All modifications* unlocked or *Stock*.
+
+   The **full screen** button, next to *Close*, spreads the panel over the window with every step open: the vehicle on
+   the left, the loadout in the middle (all the pylons without scrolling sideways), the other steps on the right. Esc,
+   the same button or another tab brings back the side panel; the choice is kept for the next vehicle.
 3. Click **Select vehicle** at the bottom of the panel: the vehicle goes into the bottom bar.
 4. **Pick a map.** In **Maps**, click a map, then **Choose** one of its variants (scenarios). The maps that suit your
    vehicle come first. **Edit on the map** opens the [Scenario editor](Scenario-editor) if you want to move, add or
