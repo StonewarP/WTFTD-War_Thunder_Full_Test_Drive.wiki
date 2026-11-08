@@ -27,14 +27,15 @@ it, and resize it by the grip in its corner. Sample values show here; in flight 
 ### Lines
 
 Write what you like. Values go between braces: click one to add it to the line you're editing. `{mach:3}` sets the
-decimals, and any field the game sends works under its own name, like `{RPM 2}`. The values are grouped:
+decimals, `{turn_pct:bar}` draws a % as a gauge of ten blocks (`██████░░░░`, full from 100 %), and any field the game sends works under its own name, like `{RPM 2}`. The values are grouped:
 
 - **Vehicle**: *Vehicle name* (what you're in, in your language; a custom vehicle shows its real vehicle's name).
 - **Speed**: IAS, TAS, Mach, max speed, max Mach, *km/h left*, airframe %, swept wing note.
 - **Gear, flaps, airbrake**: gear %, gear max speed, gear limit %, flaps %, flaps max speed, flaps limit %, airbrake %.
 - **Flight**: altitude, climb rate, AoA, critical AoA (and negative), AoA % of critical, AoS, G, max G, G limit (and
   negative), G load % of limit, roll rate, heading, pitch, bank, horizontal speed, acceleration, specific excess power,
-  turn time, turn rate, turn radius.
+  turn time, reference turn time (the game's card: the aircraft's best turn, with WEP while a throttle is past 100 %;
+  given for most aircraft), turn % of the reference, turn rate, turn radius.
 - **Engine and fuel**: throttle, RPM, thrust, power, oil temp, fuel, fuel capacity, fuel %, total thrust, thrust/weight,
   mass (no weapons), fuel use, fuel time left, range left.
 - **My stats**: kills per death, win rate, battles, kills, deaths (from [My battles](My-battles)), and kills, deaths and
@@ -163,6 +164,8 @@ Your stats in a line count only the battle log lines that name you.
 - WEP left is counted from the spawn while a throttle is past 100 % (the game sends no such reading); take-off rockets
   show on the aircraft's sheet only, the game doesn't say when they burn.
 - Gear and flaps past their breaking speed count as torn off, and their alarm stays quiet until the next spawn.
-- Fuel use is an average over a short time; turn time assumes a level turn.
+- Fuel use is an average over a short time; turn time assumes a level turn. The reference turn time is the game's card,
+  a sustained turn at about 1,000 m: a hard turn bleeding speed can go past 100 %, and several modern jets share the same
+  figure (18.8 s, 18.3 s with WEP).
 - With **Unbreakable airframe**, the overlay says so and doesn't beep.
 - An engine shot out, then gliding to the ground: no engine left to fall to 0, so no crash detection.
