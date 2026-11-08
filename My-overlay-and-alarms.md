@@ -59,7 +59,9 @@ condition.
 Each alarm also has its **Pitch** and **Length**, or a sound file (**Choose a file…**: mp3, wav, ogg and what else your
 browser reads, kept as a short .wav, 15 s at most), **Test**, its **Colour** (the overlay's alert colour until you pick
 one; with several alarms on, the line takes the colour of the last one in its list: orange at the first threshold, red
-at the next), the parts that **Flash** (name, value, unit), **Repeat every (ms)** (when its beeps don't close in; empty:
+at the next), the parts that **Flash** (name, value, unit) and their **Flash cycle, ms** (empty: with its beeps, lit
+as long as each one sounds, so the flashes close in with them and stay lit when the sound is continuous; an alarm that
+doesn't beep flashes every 500 ms; the glow flashes on the same clock), **Repeat every (ms)** (when its beeps don't close in; empty:
 300 ms), **Only after (ms)** (it must last that long before it turns the line red and beeps), its **Glow
 around the screen** (in its colour, **Glow size** in % of the screen, **Make the glow flash**; with several alarms on,
 the last one's; clicks go through it and it never takes the focus), and **Remove**.
@@ -87,7 +89,7 @@ lines (**Lines shown**) of **the game chat** or **the battle log**, as the game 
 
 **Font**, **Text size**, **Opacity**, **Bold**, **Italic**, **Line spacing**, an **Outline** in the colour you choose (or,
 without one, a soft dark halo so light text reads on a light sky), and **Colours** for the text, the alert, and - for the
-whole overlay or a line - names, values and units, the **Flash cycle** of what flashes.
+whole overlay or a line - names, values and units.
 
 ![The Look tab: font, size, colours, outline, opacity](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-look-tab.png)
 
@@ -101,7 +103,8 @@ See [Fighter HUD](Fighter-HUD) and [Minimap](Minimap).
 - *Gear and flaps % even when retracted* (the alarms still only follow them out).
 
 An overlay saved before 0.27 moves over once: each line gets the alarm it turned red with, as it was set in the old
-Alarms tab, every alarm the overlay's glow if it was on and its repeat if it wasn't 300 ms, and G load and angle of attack get lines of their own, shown
+Alarms tab, every alarm the overlay's glow if it was on, its repeat if it wasn't 300 ms and its flash cycle if it
+wasn't 500 ms, and G load and angle of attack get lines of their own, shown
 during their alarm.
 
 ### Behaviour
