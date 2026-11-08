@@ -42,12 +42,14 @@ decimals, `{turn_pct:bar}` draws a % as a gauge of ten blocks (`█████�
   kills per death of the battle under way.
 
 Each line has: **Shows** (*Always*, *Gear down*, *Flaps out*, *Airbrake out*, *During an alarm*, *During its alarm*,
-*While recording*), **Limit shown as** (a line following one of the aircraft's limits: its value against the limit,
-*640 / 700 km/h*, in % of it, *91 %*, or both; it rewrites what follows the line's name), **Size**, **Colour**, its
-alarms, and **Options**: *Hide when a value is N/A* and **Show only if** a
+*While recording*), **Size**, **Colour**, **Show** (a line showing a value with a limit or a reference: speed, Mach,
+gear, flaps, G, angle of attack, turn, fuel. *Value* against the limit, *640 / 700 km/h*; its *%*, *91 %*; a *Gauge*,
+`█████████░`; or the value with one of them. It rewrites what follows the line's name), its alarms, and **Options**: *Hide when a value is N/A* and **Show only if** a
 condition.
 
-**Its alarms** show under it, up to six, each added from **Add an alarm**:
+**Its alarms** show under it, up to six, each added from **Add an alarm**. Each one folds into a single line that
+says what it does (*red 85 % · beep 93 % · continuous 100 %*), with **Test** (its sound), **Try**, **Edit** and its bin;
+**Edit** opens it in three groups, **When it goes off**, **Sound** and **Look**:
 
 - **Airframe**, **Gear**, **Flaps**, **G load** or **Angle of attack**: one of the aircraft's limits, in % of it.
   **Red from** and **Beeps from** (93 % for the airframe, 90 % for the others; *Red from* lower and the line turns red
