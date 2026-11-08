@@ -60,7 +60,7 @@ Each alarm also has its **Pitch** and **Length**, or a sound file (**Choose a fi
 browser reads, kept as a short .wav, 15 s at most), **Test**, its **Colour** (the overlay's alert colour until you pick
 one; with several alarms on, the line takes the colour of the last one in its list: orange at the first threshold, red
 at the next), the parts that **Flash** (name, value, unit), **Repeat every (ms)** (when its beeps don't close in; empty:
-the one in Sounds), **Only after (ms)** (it must last that long before it turns the line red and beeps), its **Glow
+300 ms), **Only after (ms)** (it must last that long before it turns the line red and beeps), its **Glow
 around the screen** (in its colour, **Glow size** in % of the screen, **Make the glow flash**; with several alarms on,
 the last one's; clicks go through it and it never takes the focus), and **Remove**.
 The same alarm on two lines (IAS and Mach both on the airframe) beeps once.
@@ -69,7 +69,9 @@ The same alarm on two lines (IAS and Mach both on the airframe) beeps once.
 goes from quiet to past its break. Move it: the overlay shows on your screen as it would be at that value, the line's
 speed, Mach number, G, angle of attack or fuel following it, red and flashing, its glow, and it beeps as in flight,
 closing in, after its delay (a sound file of yours at its own length). Only that alarm reacts; the other lines
-keep the sample values. **Stop** ends it, and so does leaving the page; a trial left alone a minute stops by itself.
+keep the sample values. In flight, the value moves in your flight, on your aircraft's own limits, the other lines
+showing your flight; an alarm of the flight that comes on wins over the trial. **Stop** ends it, and so does leaving
+the page; a trial left alone a minute stops by itself.
 
 ![The Lines tab: each line, when it shows, its alert, size and colour](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-lines-tab.png)
 
@@ -95,12 +97,11 @@ See [Fighter HUD](Fighter-HUD) and [Minimap](Minimap).
 
 ### Sounds
 
-- **Sounds**: **Volume**, **Repeat every (ms)** (an alarm whose beeps don't close in, unless it has its own), **Sound
-  output** (Windows default or another), *Beep only when the game is in front*, *No beeps with the engines stopped*.
+- **Sounds**: **Volume**, **Sound output** (Windows default or another), *Beep only when the game is in front*, *No beeps with the engines stopped*.
 - *Gear and flaps % even when retracted* (the alarms still only follow them out).
 
 An overlay saved before 0.27 moves over once: each line gets the alarm it turned red with, as it was set in the old
-Alarms tab, every alarm the overlay's glow if it was on, and G load and angle of attack get lines of their own, shown
+Alarms tab, every alarm the overlay's glow if it was on and its repeat if it wasn't 300 ms, and G load and angle of attack get lines of their own, shown
 during their alarm.
 
 ### Behaviour
