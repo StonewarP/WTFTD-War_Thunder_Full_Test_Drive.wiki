@@ -51,7 +51,8 @@ condition.
 - **Airframe**, **Gear**, **Flaps**, **G load** or **Angle of attack**: one of the aircraft's limits, in % of it.
   **Red from** and **Beeps from** (93 % for the airframe, 90 % for the others; *Red from* lower and the line turns red
   before it beeps, empty: with the beep). *Beeps closer up to the break* (on by default): at *Beeps from* the beeps are
-  apart by the **Gap at the threshold** (700 ms), then closer and closer, one continuous sound at 100 %.
+  apart by the **Gap at the threshold** (700 ms), then closer and closer, one continuous sound from **Continuous at (% of
+  limit)**, 100 % at first: a sound held without a gap (your sound file looped), until the value drops back.
 - **On a value**: an **Alert if** condition on any value (`fuel % < 15`, `G > 9`, `AoA > 20`; conditions combine with
   **AND** / **OR**), **Red from** a value of its own, **Continuous at** the value where its beeps have come closer and
   closer from the gap to one continuous sound (empty: they repeat).
