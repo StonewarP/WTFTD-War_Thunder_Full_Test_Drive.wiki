@@ -40,10 +40,19 @@ decimals, and any field the game sends works under its own name, like `{RPM 2}`.
   kills per death of the battle under way.
 
 Each line has: **Shows** (*Always*, *Gear down*, *Flaps out*, *Airbrake out*, *During an alarm*, *While recording*),
-**Alert colour with** (which alarm turns it to the alert colour), **Size**, **Colour**, and **Options**: *Flash with its
-alarm*, *Hide when a value is N/A*, **Show only if** a condition, and **Alert if** a condition of its own (`fuel % < 15`,
-`G > 9`, `AoA > 20`). Conditions combine with **AND** / **OR**. A line's own alert turns it to the alert colour, beeps and
-lights the glow.
+**Alert colour with** (which alarm turns it to the alert colour), **Size**, **Colour**, its alarms, and **Options**:
+*Flash with its alarm*, *Hide when a value is N/A* and **Show only if** a condition.
+
+Its alarms show under each line:
+
+- A line that turns red with **Airframe**, **Gear** or **Flaps** shows that alarm's thresholds: **Red from** and **Beeps
+  from** (% of the limit), *Beeps closer up to the break* and its **Gap at the threshold**. They are the alarm's own, the
+  same as in the Alarms tab: a change in one place shows in the other.
+- **Add an alarm**, up to four per line, each different: its **Alert if** condition on any value (`fuel % < 15`, `G > 9`,
+  `AoA > 20`; conditions combine with **AND** / **OR**), its pitch, length or sound file and **Test**, **Red from** (the
+  value the line turns red from, before the beep; empty: with the beep) and **Continuous at** (the value where its beeps
+  have come closer and closer from the **Gap at the threshold** to one continuous sound; empty: they repeat as set in
+  Sounds). A line's alarm turns it to the alert colour, beeps and lights the glow; **Remove** deletes it.
 
 ![The Lines tab: each line, when it shows, its alert, size and colour](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-lines-tab.png)
 
@@ -68,11 +77,15 @@ See [Fighter HUD](Fighter-HUD) and [Minimap](Minimap).
 
 ### Alarms
 
-- **Airframe**, **Gear** and **Flaps**: each on or off, **At (% of limit)** (93 %, 90 %, 90 % by default; an example shows
-  the speed it means), **Pitch (Hz)**, **Length (ms)**, **Repeat every (ms)**, and **Test**.
+- **Airframe**, **Gear** and **Flaps**: each on or off, **Red from** and **Beeps from** (% of limit; 93 %, 90 %, 90 % by
+  default for both: set *Red from* lower and the line turns red before it beeps; an example shows the speeds they mean),
+  **Pitch (Hz)**, **Length (ms)** and **Test**.
+- *Beeps closer up to the break* (on by default): at *Beeps from* the beeps are apart by the **Gap at the threshold**
+  (700 ms), then closer and closer as the speed nears the limit, one continuous sound at 100 %. Off, they repeat every
+  **Repeat every (ms)** (Sounds).
 - **Sound**: the beep, or **Choose a file…** (mp3, wav, ogg and what else your browser reads, kept as a short .wav, 15 s at
   most) for each alarm and alert.
-- **Sounds**: **Volume**, **Sound output** (Windows default or another), *Beep only when the game is in front*, *No beeps
+- **Sounds**: **Volume**, **Repeat every (ms)**, **Sound output** (Windows default or another), *Beep only when the game is in front*, *No beeps
   with the engines stopped*.
 - **Glow around the screen during an alarm**: a soft glow, its **colour** (the alert colour until you pick one), **size**
   (% of the screen), and **Make the glow flash** with its cycle. Clicks go through it and it never takes the focus.
