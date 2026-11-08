@@ -46,7 +46,9 @@ condition.
 
 **Its alarms** show under it, up to six, each added from **Add an alarm**:
 
-- **Airframe**, **Gear**, **Flaps**, **G load** or **Angle of attack**: one of the aircraft's limits, in % of it.
+- **Airframe**, **Gear**, **Flaps**, **G load** or **Angle of attack**: one of the aircraft's limits, in % of it. The
+  line's first such alarm also sets how the line shows it, **Limit shown as**: its value against the limit (*640 / 700
+  km/h*), in % of it (*91 %*) or both; it rewrites what follows the line's name.
   **Red from** and **Beeps from** (93 % for the airframe, 90 % for the others; *Red from* lower and the line turns red
   before it beeps, empty: with the beep). *Beeps closer up to the break* (on by default): at *Beeps from* the beeps are
   apart by the **Gap at the threshold** (700 ms), then closer and closer, one continuous sound at 100 %.
