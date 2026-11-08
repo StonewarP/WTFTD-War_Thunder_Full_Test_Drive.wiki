@@ -59,9 +59,10 @@ condition.
 Each alarm also has its **Pitch** and **Length**, or a sound file (**Choose a file…**: mp3, wav, ogg and what else your
 browser reads, kept as a short .wav, 15 s at most), **Test**, its **Colour** (the overlay's alert colour until you pick
 one; with several alarms on, the line takes the colour of the last one in its list: orange at the first threshold, red
-at the next), the parts that **Flash** (name, value, unit) and their **Flash cycle, ms** (empty: with its beeps, lit
-as long as each one sounds, so the flashes close in with them and stay lit when the sound is continuous; an alarm that
-doesn't beep flashes every 500 ms; the glow flashes on the same clock), **Repeat every (ms)** (when its beeps don't close in; empty:
+at the next), the parts that **Flash** (name, value, unit) and their **Flash cycle, ms** (empty: with its beeps, in the
+alarm's colour from each beep for half the beat at least, so the flashes close in with them and stay steady when the
+sound is continuous; an alarm that doesn't beep flashes every 500 ms; the glow flashes on the same clock). A flashing
+part is never hidden: out of its turn it takes the line's own colour, so its value stays readable, **Repeat every (ms)** (when its beeps don't close in; empty:
 300 ms), **Only after (ms)** (it must last that long before it turns the line red and beeps), its **Glow
 around the screen** (in its colour, **Glow size** in % of the screen, **Make the glow flash**; with several alarms on,
 the last one's; clicks go through it and it never takes the focus), and **Remove**.
