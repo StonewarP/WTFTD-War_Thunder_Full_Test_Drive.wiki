@@ -63,6 +63,11 @@ around the screen** (in its colour, **Glow size** in % of the screen, **Make the
 the last one's; clicks go through it and it never takes the focus), and **Remove**.
 The same alarm on two lines (IAS and Mach both on the airframe) beeps once.
 
+**Try** (next to *Test*) checks an alarm without flying: a slider of the value it follows (its limit's %, or its value)
+goes from quiet to past its break. Move it: the overlay shows on your screen as it would be at that value, the line red
+and flashing, its glow, and it beeps as in flight, closing in, after its delay. Only that alarm reacts; the other lines
+keep the sample values. **Stop** ends it, and so does leaving the page; a trial left alone a minute stops by itself.
+
 ![The Lines tab: each line, when it shows, its alert, size and colour](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-lines-tab.png)
 
 ### Blocks
