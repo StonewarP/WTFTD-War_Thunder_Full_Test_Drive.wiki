@@ -41,14 +41,14 @@ decimals, and any field the game sends works under its own name, like `{RPM 2}`.
   kills per death of the battle under way.
 
 Each line has: **Shows** (*Always*, *Gear down*, *Flaps out*, *Airbrake out*, *During an alarm*, *During its alarm*,
-*While recording*), **Size**, **Colour**, its alarms, and **Options**: *Hide when a value is N/A* and **Show only if** a
+*While recording*), **Limit shown as** (a line following one of the aircraft's limits: its value against the limit,
+*640 / 700 km/h*, in % of it, *91 %*, or both; it rewrites what follows the line's name), **Size**, **Colour**, its
+alarms, and **Options**: *Hide when a value is N/A* and **Show only if** a
 condition.
 
 **Its alarms** show under it, up to six, each added from **Add an alarm**:
 
-- **Airframe**, **Gear**, **Flaps**, **G load** or **Angle of attack**: one of the aircraft's limits, in % of it. The
-  line's first such alarm also sets how the line shows it, **Limit shown as**: its value against the limit (*640 / 700
-  km/h*), in % of it (*91 %*) or both; it rewrites what follows the line's name.
+- **Airframe**, **Gear**, **Flaps**, **G load** or **Angle of attack**: one of the aircraft's limits, in % of it.
   **Red from** and **Beeps from** (93 % for the airframe, 90 % for the others; *Red from* lower and the line turns red
   before it beeps, empty: with the beep). *Beeps closer up to the break* (on by default): at *Beeps from* the beeps are
   apart by the **Gap at the threshold** (700 ms), then closer and closer, one continuous sound at 100 %.
@@ -66,8 +66,9 @@ the last one's; clicks go through it and it never takes the focus), and **Remove
 The same alarm on two lines (IAS and Mach both on the airframe) beeps once.
 
 **Try** (next to *Test*) checks an alarm without flying: a slider of the value it follows (its limit's %, or its value)
-goes from quiet to past its break. Move it: the overlay shows on your screen as it would be at that value, the line red
-and flashing, its glow, and it beeps as in flight, closing in, after its delay. Only that alarm reacts; the other lines
+goes from quiet to past its break. Move it: the overlay shows on your screen as it would be at that value, the line's
+speed, Mach number, G, angle of attack or fuel following it, red and flashing, its glow, and it beeps as in flight,
+closing in, after its delay (a sound file of yours at its own length). Only that alarm reacts; the other lines
 keep the sample values. **Stop** ends it, and so does leaving the page; a trial left alone a minute stops by itself.
 
 ![The Lines tab: each line, when it shows, its alert, size and colour](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-lines-tab.png)
@@ -84,8 +85,7 @@ lines (**Lines shown**) of **the game chat** or **the battle log**, as the game 
 
 **Font**, **Text size**, **Opacity**, **Bold**, **Italic**, **Line spacing**, an **Outline** in the colour you choose (or,
 without one, a soft dark halo so light text reads on a light sky), and **Colours** for the text, the alert, and - for the
-whole overlay or a line - names, values and units, the **Flash cycle** of what flashes. **Limits shown as** *Speeds*,
-*Percentages* or *Both*.
+whole overlay or a line - names, values and units, the **Flash cycle** of what flashes.
 
 ![The Look tab: font, size, colours, outline, opacity](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-look-tab.png)
 
