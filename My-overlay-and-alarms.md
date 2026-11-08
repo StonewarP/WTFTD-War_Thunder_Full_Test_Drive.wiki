@@ -32,34 +32,42 @@ decimals, and any field the game sends works under its own name, like `{RPM 2}`.
 - **Vehicle**: *Vehicle name* (what you're in, in your language; a custom vehicle shows its real vehicle's name).
 - **Speed**: IAS, TAS, Mach, max speed, max Mach, *km/h left*, airframe %, swept wing note.
 - **Gear, flaps, airbrake**: gear %, gear max speed, gear limit %, flaps %, flaps max speed, flaps limit %, airbrake %.
-- **Flight**: altitude, climb rate, AoA, AoS, G, max G, roll rate, heading, pitch, bank, horizontal speed, acceleration,
-  specific excess power, turn time, turn rate, turn radius.
+- **Flight**: altitude, climb rate, AoA, critical AoA (and negative), AoA % of critical, AoS, G, max G, G limit (and
+  negative), G load % of limit, roll rate, heading, pitch, bank, horizontal speed, acceleration, specific excess power,
+  turn time, turn rate, turn radius.
 - **Engine and fuel**: throttle, RPM, thrust, power, oil temp, fuel, fuel capacity, fuel %, total thrust, thrust/weight,
   mass (no weapons), fuel use, fuel time left, range left.
 - **My stats**: kills per death, win rate, battles, kills, deaths (from [My battles](My-battles)), and kills, deaths and
   kills per death of the battle under way.
 
-Each line has: **Shows** (*Always*, *Gear down*, *Flaps out*, *Airbrake out*, *During an alarm*, *While recording*),
-**Alert colour with** (which alarm turns it to the alert colour), **Size**, **Colour**, its alarms, and **Options**:
-*Flash with its alarm*, *Hide when a value is N/A* and **Show only if** a condition.
+Each line has: **Shows** (*Always*, *Gear down*, *Flaps out*, *Airbrake out*, *During an alarm*, *During its alarm*,
+*While recording*), **Size**, **Colour**, its alarms, and **Options**: *Hide when a value is N/A* and **Show only if** a
+condition.
 
-Its alarms show under each line:
+**Its alarms** show under it, up to six, each added from **Add an alarm**:
 
-- A line that turns red with **Airframe**, **Gear** or **Flaps** shows that alarm's thresholds: **Red from** and **Beeps
-  from** (% of the limit), *Beeps closer up to the break* and its **Gap at the threshold**. They are the alarm's own, the
-  same as in the Alarms tab: a change in one place shows in the other.
-- **Add an alarm**, up to four per line, each different: its **Alert if** condition on any value (`fuel % < 15`, `G > 9`,
-  `AoA > 20`; conditions combine with **AND** / **OR**), its pitch, length or sound file and **Test**, **Red from** (the
-  value the line turns red from, before the beep; empty: with the beep) and **Continuous at** (the value where its beeps
-  have come closer and closer from the **Gap at the threshold** to one continuous sound; empty: they repeat as set in
-  Sounds). A line's alarm turns it to the alert colour, beeps and lights the glow; **Remove** deletes it.
+- **Airframe**, **Gear**, **Flaps**, **G load** or **Angle of attack**: one of the aircraft's limits, in % of it.
+  **Red from** and **Beeps from** (93 % for the airframe, 90 % for the others; *Red from* lower and the line turns red
+  before it beeps, empty: with the beep). *Beeps closer up to the break* (on by default): at *Beeps from* the beeps are
+  apart by the **Gap at the threshold** (700 ms), then closer and closer, one continuous sound at 100 %.
+- **On a value**: an **Alert if** condition on any value (`fuel % < 15`, `G > 9`, `AoA > 20`; conditions combine with
+  **AND** / **OR**), **Red from** a value of its own, **Continuous at** the value where its beeps have come closer and
+  closer from the gap to one continuous sound (empty: they repeat).
+
+Each alarm also has its **Pitch** and **Length**, or a sound file (**Choose a file…**: mp3, wav, ogg and what else your
+browser reads, kept as a short .wav, 15 s at most), **Test**, its **Colour** (the overlay's alert colour until you pick
+one; with several alarms on, the line takes the colour of the last one in its list: orange at the first threshold, red
+at the next), the parts that **Flash** (name, value, unit), **Repeat every (ms)** (when its beeps don't close in; empty:
+the one in Sounds), **Only after (ms)** (it must last that long before it turns the line red and beeps), and **Remove**.
+The same alarm on two lines (IAS and Mach both on the airframe) beeps once.
 
 ![The Lines tab: each line, when it shows, its alert, size and colour](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-lines-tab.png)
 
 ### Blocks
 
-Up to four **text blocks** at different places of the screen, each at its own size, with **Columns**, a **Frame** and a
-**Background** (its colour and opacity, truly see-through).
+Up to four **text blocks** at different places of the screen, each at its own size, with a **Title**, **Columns**, a
+**Frame** and a **Background** (its colour and opacity, truly see-through). A block **Shows** its lines, or the last
+lines (**Lines shown**) of **the game chat** or **the battle log**, as the game sends them.
 
 ![The Text blocks tab](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-blocks-tab.png)
 
@@ -75,23 +83,16 @@ whole overlay or a line - names, values and units. **Limits shown as** *Speeds*,
 
 See [Fighter HUD](Fighter-HUD) and [Minimap](Minimap).
 
-### Alarms
+### Sounds
 
-- **Airframe**, **Gear** and **Flaps**: each on or off, **Red from** and **Beeps from** (% of limit; 93 %, 90 %, 90 % by
-  default for both: set *Red from* lower and the line turns red before it beeps; an example shows the speeds they mean),
-  **Pitch (Hz)**, **Length (ms)** and **Test**.
-- *Beeps closer up to the break* (on by default): at *Beeps from* the beeps are apart by the **Gap at the threshold**
-  (700 ms), then closer and closer as the speed nears the limit, one continuous sound at 100 %. Off, they repeat every
-  **Repeat every (ms)** (Sounds).
-- **Sound**: the beep, or **Choose a file…** (mp3, wav, ogg and what else your browser reads, kept as a short .wav, 15 s at
-  most) for each alarm and alert.
-- **Sounds**: **Volume**, **Repeat every (ms)**, **Sound output** (Windows default or another), *Beep only when the game is in front*, *No beeps
-  with the engines stopped*.
+- **Sounds**: **Volume**, **Repeat every (ms)** (an alarm whose beeps don't close in, unless it has its own), **Sound
+  output** (Windows default or another), *Beep only when the game is in front*, *No beeps with the engines stopped*.
 - **Glow around the screen during an alarm**: a soft glow, its **colour** (the alert colour until you pick one), **size**
   (% of the screen), and **Make the glow flash** with its cycle. Clicks go through it and it never takes the focus.
 - *Gear and flaps % even when retracted* (the alarms still only follow them out).
 
-![The Alarms tab: airframe, gear and flaps alarms, sounds and the glow](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-alarms-tab.png)
+An overlay saved before 0.27 moves over once: each line gets the alarm it turned red with, as it was set in the old
+Alarms tab, and G load and angle of attack get lines of their own, shown during their alarm.
 
 ### Behaviour
 
@@ -99,7 +100,11 @@ See [Fighter HUD](Fighter-HUD) and [Minimap](Minimap).
 - **Hide the overlay after a crash** (the beeps always stop).
 - **Hide the overlay while the aircraft is unknown**.
 - **Keys**: **Show / hide key**, **Key to hold to hide the overlay**, **Key to mute the alarms**, **Record key** (starts
-  and stops a [Flight data](Flight-data) recording; `REC` shows while it records). Click the field, then press a key; Esc removes it. Keys work with the game in front.
+  and stops a [Flight data](Flight-data) recording; `REC` shows while it records), **Key to hold for the aircraft's
+  sheet** (its speed limits, gear, flaps, G and AoA limits at this mass, WEP time, take-off rockets, mass, in place of
+  the lines), **Key for the next overlay** (goes through your overlays, the one for all aircraft first, until the next
+  spawn). Click the field, then press a key, a mouse button (middle or side) or a joystick button; Esc removes it. Keys
+  work with the game in front.
 - **Timing**: *Read the game every* and *Curves and logs every* (ms).
 
 ![The Behaviour tab: display, keys and timing](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-behaviour-tab.png)
@@ -137,7 +142,12 @@ Your stats in a line count only the battle log lines that name you.
   tested. Tanks and ships aren't checked in game yet. See the
   [in-game checklist](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/docs/ingame-checklist.md).
 - Variable-sweep wings show the swept-back limit: the game doesn't send the wing position.
-- Thrust/weight reads a little high when loaded: the game doesn't tell the weapons' mass.
+- Thrust/weight reads a little high when loaded, and the G limit too: the game doesn't tell the weapons' mass. The G
+  limit is the wings' load at the mass flown, as the flight model gives it; the angle of attack is the game's own,
+  against the wing's critical angle: both are estimates, not checked in game yet.
+- WEP left is counted from the spawn while a throttle is past 100 % (the game sends no such reading); take-off rockets
+  show on the aircraft's sheet only, the game doesn't say when they burn.
+- Gear and flaps past their breaking speed count as torn off, and their alarm stays quiet until the next spawn.
 - Fuel use is an average over a short time; turn time assumes a level turn.
 - With **Unbreakable airframe**, the overlay says so and doesn't beep.
 - An engine shot out, then gliding to the ground: no engine left to fall to 0, so no crash detection.
