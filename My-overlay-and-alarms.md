@@ -27,7 +27,7 @@ it, and resize it by the grip in its corner. Sample values show here; in flight 
 ### Lines
 
 Write what you like. Values go between braces: click one to add it to the line you're editing. `{mach:3}` sets the
-decimals, `{turn_pct:bar}` draws a % as a gauge of ten blocks (`██████░░░░`, full from 100 %), and any field the game sends works under its own name, like `{RPM 2}`. The values are grouped:
+decimals, `{turn_pct:bar}` draws a % as a gauge of ten blocks (`██████░░░░`, full from 100 %; `{turn_pct:bar20/5}`: 20 blocks of 5 % each), and any field the game sends works under its own name, like `{RPM 2}`. The values are grouped:
 
 - **Vehicle**: *Vehicle name* (what you're in, in your language; a custom vehicle shows its real vehicle's name).
 - **Speed**: IAS, TAS, Mach, max speed, max Mach, *km/h left*, airframe %, swept wing note.
@@ -44,7 +44,8 @@ decimals, `{turn_pct:bar}` draws a % as a gauge of ten blocks (`█████�
 Each line has: **Shows** (*Always*, *Gear down*, *Flaps out*, *Airbrake out*, *During an alarm*, *During its alarm*,
 *While recording*), **Size**, **Colour**, **Show** (a line showing a value with a limit or a reference: speed, Mach,
 gear, flaps, G, angle of attack, turn, fuel. *Value* against the limit, *640 / 700 km/h*; its *%*, *91 %*; a *Gauge*,
-`█████████░`; or the value with one of them. It rewrites what follows the line's name), its alarms, and **Options**: *Hide when a value is N/A* and **Show only if** a
+`█████████░`, its **Blocks** (1 to 40) and **Step** (% each block is worth; changing the blocks keeps it full at 100 %
+until a step is set); or the value with one of them. It rewrites what follows the line's name), its alarms, and **Options**: *Hide when a value is N/A* and **Show only if** a
 condition.
 
 **Its alarms** show under it, up to six, each added from **Add an alarm**. Each one folds into a single line that
