@@ -58,7 +58,9 @@ Each alarm also has its **Pitch** and **Length**, or a sound file (**Choose a fi
 browser reads, kept as a short .wav, 15 s at most), **Test**, its **Colour** (the overlay's alert colour until you pick
 one; with several alarms on, the line takes the colour of the last one in its list: orange at the first threshold, red
 at the next), the parts that **Flash** (name, value, unit), **Repeat every (ms)** (when its beeps don't close in; empty:
-the one in Sounds), **Only after (ms)** (it must last that long before it turns the line red and beeps), and **Remove**.
+the one in Sounds), **Only after (ms)** (it must last that long before it turns the line red and beeps), its **Glow
+around the screen** (in its colour, **Glow size** in % of the screen, **Make the glow flash**; with several alarms on,
+the last one's; clicks go through it and it never takes the focus), and **Remove**.
 The same alarm on two lines (IAS and Mach both on the airframe) beeps once.
 
 ![The Lines tab: each line, when it shows, its alert, size and colour](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-lines-tab.png)
@@ -75,7 +77,8 @@ lines (**Lines shown**) of **the game chat** or **the battle log**, as the game 
 
 **Font**, **Text size**, **Opacity**, **Bold**, **Italic**, **Line spacing**, an **Outline** in the colour you choose (or,
 without one, a soft dark halo so light text reads on a light sky), and **Colours** for the text, the alert, and - for the
-whole overlay or a line - names, values and units. **Limits shown as** *Speeds*, *Percentages* or *Both*.
+whole overlay or a line - names, values and units, the **Flash cycle** of what flashes. **Limits shown as** *Speeds*,
+*Percentages* or *Both*.
 
 ![The Look tab: font, size, colours, outline, opacity](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-look-tab.png)
 
@@ -87,12 +90,11 @@ See [Fighter HUD](Fighter-HUD) and [Minimap](Minimap).
 
 - **Sounds**: **Volume**, **Repeat every (ms)** (an alarm whose beeps don't close in, unless it has its own), **Sound
   output** (Windows default or another), *Beep only when the game is in front*, *No beeps with the engines stopped*.
-- **Glow around the screen during an alarm**: a soft glow, its **colour** (the alert colour until you pick one), **size**
-  (% of the screen), and **Make the glow flash** with its cycle. Clicks go through it and it never takes the focus.
 - *Gear and flaps % even when retracted* (the alarms still only follow them out).
 
 An overlay saved before 0.27 moves over once: each line gets the alarm it turned red with, as it was set in the old
-Alarms tab, and G load and angle of attack get lines of their own, shown during their alarm.
+Alarms tab, every alarm the overlay's glow if it was on, and G load and angle of attack get lines of their own, shown
+during their alarm.
 
 ### Behaviour
 
