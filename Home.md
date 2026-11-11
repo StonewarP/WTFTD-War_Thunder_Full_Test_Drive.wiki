@@ -17,9 +17,10 @@ lists what is still open.
 
 ## Install in 3 steps
 
-1. **Download** `WTFTD-<version>.exe` (Windows 10/11) or `WTFTD-<version>.zip` (macOS, Apple silicon) from the
+1. **Download** `WTFTD-<version>.exe` (Windows 10/11), `WTFTD-<version>.zip` (macOS, Apple silicon) or
+   `WTFTD-<version>-linux.tar.gz` (Linux, x86-64) from the
    [Releases page](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/releases).
-2. **Open it.** Nothing to install: the app opens in its own window and finds your game by itself (Steam or standalone).
+2. **Open it** (on Linux, unpack it and run `./WTFTD`). Nothing to install: the app opens in its own window and finds your game by itself (Steam or standalone).
    The apps aren't code-signed: on Windows click **More info → Run anyway**; on macOS allow it in
    **System Settings → Privacy & Security → Open Anyway**.
 3. **Choose where the game data comes from** on the welcome screen (*Read my installed game* or *Download the community
@@ -40,7 +41,7 @@ The top menu has five entries, each with its own sub-tabs:
 | **My missions** | My missions · Challenges |
 | **In flight** | My overlay · Flight data · Battle · My battles · Test bench |
 
-My overlay, Flight data and Test bench are Windows only. The top bar also has the search box (Ctrl K), **Launch War
+My overlay, Flight data and Test bench are Windows only (hidden on macOS and Linux). The top bar also has the search box (Ctrl K), **Launch War
 Thunder**, **Feedback**, the Ko-fi heart, the light / dark theme switch and **Settings** (the gear).
 
 ## Every page

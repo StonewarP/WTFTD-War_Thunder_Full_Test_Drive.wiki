@@ -16,7 +16,7 @@ No: user missions are single-player, and custom battles use Gaijin's servers and
 friends the setup instead (**Share** → a code or a `.wtftd` file): they import it and play the same mission on their PC.
 
 **Why does Windows / macOS / my antivirus warn me about the app?**
-The apps aren't code-signed yet. On Windows: **More info → Run anyway**. On macOS: **System Settings → Privacy & Security →
+The apps aren't code-signed yet (Linux doesn't ask). On Windows: **More info → Run anyway**. On macOS: **System Settings → Privacy & Security →
 Open Anyway**. Apps packaged with PyInstaller are sometimes flagged by mistake by antivirus software. Each release lists the
 SHA-256 of its files, and you can [run from source](Install-and-first-launch#run-from-source).
 
@@ -31,7 +31,8 @@ Only one line of `config.blk`, and only if you turn on **Use sound mods** ([Skin
 No: no account, no telemetry. It sends nothing.
 
 **Where are my files?**
-`%LOCALAPPDATA%\WTFTD` (Windows) or `~/Library/Application Support/WTFTD` (macOS). Missions: `UserMissions` in the game
+`%LOCALAPPDATA%\WTFTD` (Windows), `~/Library/Application Support/WTFTD` (macOS) or `~/.local/share/WTFTD` (Linux).
+Missions: `UserMissions` in the game
 folder (**Open UserMissions** in My missions shows it). See [Install and first launch](Install-and-first-launch#where-your-files-are).
 
 **How do I uninstall?**
@@ -60,6 +61,7 @@ The packaged app writes what it does to a log file, **rewritten at each start** 
 
 - Windows: `%LOCALAPPDATA%\WTFTD\.cache\wtftd.log`
 - macOS: `~/Library/Application Support/WTFTD/.cache/wtftd.log`
+- Linux: the terminal you started `./WTFTD` from.
 - From source: the console, or `.cache/wtftd.log` in the source folder when started with `start.bat`.
 
 It lists, for instance, each aircraft recognition of the overlay (`Alarms: …`) and the steps of a game data update.

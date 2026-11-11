@@ -22,8 +22,8 @@
 
 ## How it works underneath
 
-Your settings are kept in `user/settings.json`, inside `%LOCALAPPDATA%\WTFTD` (Windows) or
-`~/Library/Application Support/WTFTD` (macOS). Changing the data source rebuilds the database and keeps your setups,
+Your settings are kept in `user/settings.json`, inside `%LOCALAPPDATA%\WTFTD` (Windows),
+`~/Library/Application Support/WTFTD` (macOS) or `~/.local/share/WTFTD` (Linux). Changing the data source rebuilds the database and keeps your setups,
 missions and settings.
 
 ## Limits

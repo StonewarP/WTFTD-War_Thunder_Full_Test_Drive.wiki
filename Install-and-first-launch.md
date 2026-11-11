@@ -1,12 +1,12 @@
 
 ## What you need
 
-- **Windows 10/11**, or **macOS** on Apple silicon (on an Intel Mac, [run from source](#run-from-source)). macOS support
-  is newer and less tested than Windows.
+- **Windows 10/11**, **macOS** on Apple silicon (on an Intel Mac, [run from source](#run-from-source)) or **Linux**
+  (x86-64). macOS and Linux support are newer and less tested than Windows.
 - **War Thunder** installed on the same PC (Steam or the standalone launcher) to play the missions. The app itself can
   browse vehicles and weapons without the game if you pick the datamine as data source.
-- **Edge or Chrome** (on macOS: Chrome, Edge, Brave or Chromium) for the app window. Without one, WTFTD opens in your
-  default browser.
+- **Edge or Chrome** (on macOS and Linux: Chrome, Edge, Brave or Chromium) for the app window. Without one (Firefox
+  alone, for instance), WTFTD opens in your default browser.
 
 ## Download
 
@@ -15,13 +15,17 @@ Get the latest version from the
 
 - Windows: `WTFTD-<version>.exe`. Double-click it: there is nothing to install.
 - macOS: `WTFTD-<version>.zip`. Unzip it, move `WTFTD.app` to *Applications* and open it.
+- Linux: `WTFTD-<version>-linux.tar.gz`. Unpack it where you like and run `./WTFTD` (from a terminal: its messages
+  show there). It's one file that carries its own Python.
+  Checked on Ubuntu 24.04 with Chromium; Ubuntu's own Chromium (a Snap) wasn't tried: if no window opens, start
+  `./WTFTD --browser`.
 
 The apps are **not code-signed**, so your system warns you the first time:
 
 - **Windows SmartScreen** shows *Windows protected your PC*: click **More info → Run anyway**.
 - **macOS Gatekeeper** blocks it: open **System Settings → Privacy & Security** and click **Open Anyway** next to WTFTD.
 
-Both apps are built by GitHub Actions from the released source code, and each release lists their **SHA-256**. To check
+All the apps are built by GitHub Actions from the released source code, and each release lists their **SHA-256**. To check
 your download:
 
 ```powershell
@@ -32,6 +36,10 @@ Get-FileHash WTFTD-<version>.exe
 shasum -a 256 WTFTD-<version>.zip
 ```
 
+```bash
+sha256sum WTFTD-<version>-linux.tar.gz
+```
+
 Apps packaged with PyInstaller are sometimes flagged by mistake by antivirus software. If in doubt, compare the
 SHA-256 or [run WTFTD from source](#run-from-source).
 
@@ -40,7 +48,7 @@ SHA-256 or [run WTFTD from source](#run-from-source).
 Nothing starts before you accept. The welcome screen says:
 
 - **where WTFTD keeps its files**: its own folder (`%LOCALAPPDATA%\WTFTD` on Windows,
-  `~/Library/Application Support/WTFTD` on macOS), and in the game folder only the missions you create
+  `~/Library/Application Support/WTFTD` on macOS, `~/.local/share/WTFTD` on Linux), and in the game folder only the missions you create
   (`UserMissions`) and, for [custom vehicles](Custom-vehicles), new files in `content/pkg_local` and `content/pkg_user`;
 - **what it downloads and from where**;
 - that **Settings → Uninstall WTFTD** removes all of it.
@@ -61,7 +69,7 @@ You can change the source at any time in [Settings](Settings) → **Game data**.
 
 | What | Where |
 |---|---|
-| Settings, library (My vehicles, My maps, My weapons, My missions), flight logs, game database, cache | `%LOCALAPPDATA%\WTFTD` (Windows) or `~/Library/Application Support/WTFTD` (macOS) |
+| Settings, library (My vehicles, My maps, My weapons, My missions), flight logs, game database, cache | `%LOCALAPPDATA%\WTFTD` (Windows), `~/Library/Application Support/WTFTD` (macOS) or `~/.local/share/WTFTD` (Linux, `$XDG_DATA_HOME/WTFTD` when set) |
 | Missions you create | `UserMissions` in the game folder (on macOS inside `WarThunderLauncher.app/Contents/WarThunder.app/Contents/Resources/game`). **Open UserMissions** in the app shows it. |
 | Custom vehicle files | New files under `content/pkg_local` and `content/pkg_user` in the game folder, listed in `user/cdk_manifest.json` |
 | The app's log | `%LOCALAPPDATA%\WTFTD\.cache\wtftd.log` (see [FAQ and troubleshooting](FAQ-and-troubleshooting)) |
@@ -78,8 +86,12 @@ opens (or brings forward the one running) and waits for the game to close, so St
 never edits Steam's files: empty the field in Steam to stop.
 
 Starting WTFTD again while it runs brings its window to the front (back from the notification area too) instead of a
-second copy; started while it's closing, the new one waits a few seconds for it to finish. On macOS a second start opens
-its page in your browser.
+second copy; started while it's closing, the new one waits a few seconds for it to finish. On macOS and Linux a second
+start opens its page in your browser.
+
+On Linux WTFTD finds the game installed by Steam (also the Flatpak or Snap Steam, and every Steam library) or by
+Gaijin's launcher in `~/WarThunder`; elsewhere, set its folder in [Settings](Settings). **Launch War Thunder** goes
+through Steam, or runs the launcher of a standalone install.
 
 ## Run from source
 
@@ -92,10 +104,10 @@ cd WTFTD-War_Thunder_Full_Test_Drive
 python -m wtftd
 ```
 
-Or double-click `start.bat` (Windows) / `start.command` (macOS). `python -m wtftd --browser` uses your default browser
+Or double-click `start.bat` (Windows) / `start.command` (macOS); on Linux, `python3 -m wtftd`. `python -m wtftd --browser` uses your default browser
 instead of an app window. Running from source, the files live in the source folder instead of `%LOCALAPPDATA%\WTFTD`.
 
-To build the exe yourself, run `build_exe.bat` on Windows; for the macOS app, `./build_app.sh` on a Mac. Both need a
-full Python 3.14+. See [CONTRIBUTING.md](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/CONTRIBUTING.md).
+To build the exe yourself, run `build_exe.bat` on Windows; for the macOS app, `./build_app.sh` on a Mac; for Linux,
+`./build_linux.sh`. All need a full Python 3.14+. See [CONTRIBUTING.md](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/CONTRIBUTING.md).
 
 Next: [Your first mission](Your-first-mission).

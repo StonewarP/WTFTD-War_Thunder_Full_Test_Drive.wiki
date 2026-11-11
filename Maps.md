@@ -50,7 +50,8 @@ An edited variant can be **saved** under a name (**Save…**), then chosen again
 
 The scenarios and their maps come from the game database WTFTD built from the game files. The tactical map pictures are
 read from the game's texture packs (`content/base/res/*.dxp.bin`), which are Oodle-compressed: WTFTD uses the official
-Oodle runtime (`oo2core_<n>_win64.dll` on Windows, `liboo2core*.dylib` on macOS, version 6+) that many other games ship
+Oodle runtime (`oo2core_<n>_win64.dll` on Windows, `liboo2core*.dylib` on macOS, `liboo2corelinux64.so.<n>` on Linux,
+version 6+) that many other games ship
 (Battlefield, Call of Duty, Cyberpunk…). It finds one in your Steam / Epic / game folders, or you set it in
 [Settings](Settings). Without one, a scenario's map is captured from the game's local page (`localhost:8111`) the first
 time you play it with WTFTD open. Maps show as a small copy, each decoded once.
@@ -60,7 +61,8 @@ Saved variants are kept in `user/variants.json`.
 ## Limits
 
 - *Map not installed*: the game doesn't have that level's files on this PC.
-- On macOS few games ship an Oodle runtime, so map backgrounds usually come from the capture described above.
+- On macOS and Linux few games ship an Oodle runtime (the Windows games run by Proton carry the Windows one, which Linux
+  can't load), so map backgrounds usually come from the capture described above.
 - Bare maps are beta. Ground, air and naval starts were checked in game.
 - A few scenarios pick their spawn or enemies from your vehicle's nation (Mozdok heli / UCAV, Denmark hydrobase): the
   editor shows their default branch.
