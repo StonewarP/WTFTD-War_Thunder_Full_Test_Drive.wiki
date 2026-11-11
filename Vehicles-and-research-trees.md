@@ -29,8 +29,8 @@ research trees, with filters, stats, sorting, a weapon picker and a side-by-side
 Open **Stats & weapons** in the filters:
 
 - **Stats** on each card: top / reverse speed, power-to-weight, engine power, mass, turret / hull armor (front / side /
-  rear), turret traverse, main gun caliber, best AP and HEAT penetration, reload; for aircraft turn time, roll rate,
-  climb rate, top speed altitude, ceiling, thrust-to-weight, wing loading; for ships displacement; crew; research and
+  rear), turret traverse, vertical aiming, main gun caliber, best AP and HEAT penetration, reload; for aircraft turn time, roll rate,
+  climb rate, top speed altitude, ceiling, thrust-to-weight, wing loading; for ships displacement and engine power; crew; research and
   purchase cost; repair cost and rewards (see [Economy](#economy)).
 - **Upgrades: Stock / All upgrades** switches every stat. Stock values come from the modules' penalties; for aircraft
   (speed, climb, turn) they are estimated from the modules' effects.
@@ -62,8 +62,27 @@ Below come the setup steps (Loadout, Ammunition, Modifications, Cheats, Fuel, Ad
 ## Compare up to 5 vehicles
 
 The **Add to comparison** button (next to the favorite star, on a card or in the panel) adds a vehicle; **Compare (n)**
-opens the table: BR, every stat with the best value highlighted, guns with their caliber, shell types, pylon weapons,
-economy, and measured rows from the [Test bench](Test-bench).
+opens the table, in sections. A bar marks the rows where the vehicles differ, and the best value is highlighted; the
+vehicle columns all have the same width.
+
+- **Battle rating**; **Performance**: every stat, gears, and the measured rows of the [Test bench](Test-bench);
+  **Flight model**: airframe and Mach limits, gear limit, critical angle of attack, empty mass, fuel, engines.
+- **Firepower**: caliber, penetration, reload, traverse and vertical aiming, main gun ammunition, depression /
+  elevation, stabilizer, autoloader, guns with their count and rounds, shell types, pylon weapons, maximum weapon load,
+  fire directors (ships).
+- **Protection**: armor, active protection (sector, shots), smoke grenades, engine smoke screens.
+- **Optics and night vision**: gunner and commander sight zoom, night vision of each seat (thermal or infrared, and its
+  generation), rangefinder (laser or optical), automatic target tracker.
+- **Radar**: search radar, detection range, scan zone, look-down (head-on, all aspects), track while scan and its
+  targets, surface search, tracking radar and its range, modes (IFF, BVR and close combat lock, helmet sight lock,
+  semi-active missiles, command guidance, target type ID, datalink), frequency bands, IRST, passive receiver (ESM).
+- **Warning and countermeasures**: radar warning receiver with its range, bands and warnings (lock, launch, threat
+  types), missile and laser warning, countermeasure charges, automatic countermeasures.
+- **Avionics** (aircraft): sights and designators (CCIP, CCRP, helmet sight...), weapon guidance.
+- **Crew** with its seats, and **Economy**.
+
+**Stock / All upgrades** applies here too: a rangefinder, a thermal sight or smoke grenades that come with a module are
+left out of a stock vehicle.
 
 ![Vehicle comparison](https://raw.githubusercontent.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/main/docs/screenshots/10-compare.png)
 
@@ -95,9 +114,15 @@ from the gearbox). Armor-piercing penetration is the shell's own table when its 
 formulas the game uses (DeMarre, Lanz-Odermatt) - see [Ammunition](Ammunition). Pictures are fetched from the War Thunder
 wiki and encyclopedia as you browse.
 
+The comparison's radars, warning receivers, optics and protection are summed up the way the game's own X-ray card does
+(its interface scripts): a radar's range is the longest of its transmitters, its scan zone the widest of its patterns,
+look-down and track while scan come from its signals and modes. A module that brings a sensor, a sight or smoke counts
+with all upgrades only.
+
 ## Limits
 
 - Computed stats are estimates: tank top speed from the gearbox is within about ±10 %.
 - Stock aircraft performance is estimated from the modules' effects.
 - Research path: modules, crew training and rank requirements are not counted.
 - Non-playable units may not load or behave oddly in a mission.
+- Comparison: the sensors of a pod on a pylon (targeting, ECM) are left out, ship armor is not compared.
