@@ -41,7 +41,7 @@ The top menu has five entries, each with its own sub-tabs:
 | **My missions** | My missions · Challenges |
 | **In flight** | My overlay · Flight data · Battle · My battles · Test bench |
 
-My overlay, Flight data and Test bench are Windows only (hidden on macOS and Linux). The top bar also has the search box (Ctrl K), **Launch War
+My overlay is Windows only; Flight data and Test bench work on Windows and Linux (all three are hidden on macOS). The top bar also has the search box (Ctrl K), **Launch War
 Thunder**, **Feedback**, the Ko-fi heart, the light / dark theme switch and **Settings** (the gear).
 
 ## Every page

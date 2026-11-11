@@ -1,5 +1,5 @@
 
-**Where:** In flight → **Flight data**. **Windows only.**
+**Where:** In flight → **Flight data**. **Windows and Linux.**
 
 What the game reports while you fly, as live curves; a recorder that writes CSV logs for Excel; a flight report, an export
 for Tacview, and a cockpit window for a second screen. It works in aircraft and helicopters, and in tanks and ships.
@@ -39,7 +39,7 @@ The pitch comes from the climb angle plus the angle of attack.
 
 ## Cockpit window
 
-**Cockpit window** opens your aircraft's instruments in a window of their own, for a second screen: speed, altitude,
+**Cockpit window** (Windows only) opens your aircraft's instruments in a window of their own, for a second screen: speed, altitude,
 climb rate and G as dials, plus Mach, angle of attack, heading, throttle, fuel, gear and flaps, updated four times a second.
 Its **HUD** button fills it with the [Fighter HUD](Fighter-HUD) instead. It shows what the game reports about your own
 aircraft, nothing else.
@@ -47,7 +47,8 @@ aircraft, nothing else.
 ## How it works underneath
 
 The same local data as the overlay: the game's `127.0.0.1:8111` page (`/state`, `/indicators`, and the map marker),
-read on your PC at the rate set in My overlay → Behaviour → Timing. Values the game doesn't send directly (turn time,
+read on your PC at the rate set in My overlay → Behaviour → Timing (on Linux, without My overlay: once a second, five times
+a second during a Test bench run). Values the game doesn't send directly (turn time,
 rate and radius, horizontal speed, acceleration, specific excess power, total thrust, thrust/weight, fuel use, fuel time and
 range left) are worked out from the ones it does. Pitch, bank and heading come from `/indicators`: `N/A` while it's blank.
 WTFTD flips the game's pitch so that it reads positive nose up.
@@ -56,7 +57,8 @@ The [Test bench](Test-bench) opens its runs here, with their report and Tacview 
 
 ## Limits
 
-- Windows only.
+- Windows and Linux, hidden on macOS. On Linux it was checked against a stand-in for the game's page, not yet with the
+  game played there; the cockpit window stays Windows only.
 - Thrust/weight reads a little high when loaded (the game doesn't tell the weapons' mass); turn time assumes a level turn.
 - The roll isn't exported to Tacview (the game's sign isn't checked), and the export was never opened in Tacview itself. A
   helicopter is exported as a fixed-wing aircraft.

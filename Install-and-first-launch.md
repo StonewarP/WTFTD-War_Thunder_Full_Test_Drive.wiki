@@ -91,7 +91,7 @@ start opens its page in your browser.
 
 On Linux WTFTD finds the game installed by Steam (also the Flatpak or Snap Steam, and every Steam library) or by
 Gaijin's launcher in `~/WarThunder`; elsewhere, set its folder in [Settings](Settings). **Launch War Thunder** goes
-through Steam, or runs the launcher of a standalone install.
+through Steam, or runs the launcher of a standalone install; it shows *Game running* while the game's `aces` process runs.
 
 ## Run from source
 

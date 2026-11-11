@@ -1,5 +1,5 @@
 
-**Where:** In flight → **Test bench**, or the button in an aircraft's or helicopter's panel. **Windows only.**
+**Where:** In flight → **Test bench**, or the button in an aircraft's or helicopter's panel. **Windows and Linux.**
 
 Hard numbers on an aircraft or helicopter, measured in the game instead of read from the stat card. You fly a guided
 test; WTFTD reads the results from the game and keeps only the valid stretches. It sends nothing to the game: you do the
@@ -55,4 +55,4 @@ aircraft's values - and records them. When you leave, it checks every stretch of
 - The stall speed is where level flight at idle gives way, not the wing's stall: the game's instructor can hold the nose up.
 - A custom vehicle or a run with cheats or modifications is marked *Not comparable with stock* and stays out of Compare.
 - After a crash, the map respawns you at its own height, not the test's.
-- Windows only.
+- Windows and Linux, hidden on macOS. On Linux a whole run was checked against a stand-in for the game's page only.
