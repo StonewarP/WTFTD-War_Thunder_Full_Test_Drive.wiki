@@ -17,7 +17,7 @@ lists what is still open.
 
 ## Install in 3 steps
 
-1. **Download** `WTFTD-<version>.exe` (Windows 10/11), `WTFTD-<version>.zip` (macOS, Apple silicon) or
+1. **Download** `WTFTD-<version>-windows.exe` (Windows 10/11), `WTFTD-<version>-macos.zip` (macOS, Apple silicon) or
    `WTFTD-<version>-linux.tar.gz` (Linux, x86-64) from the
    [Releases page](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/releases).
 2. **Open it** (on Linux, unpack it and run `./WTFTD`). Nothing to install: the app opens in its own window and finds your game by itself (Steam or standalone).

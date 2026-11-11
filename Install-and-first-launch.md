@@ -13,8 +13,8 @@
 Get the latest version from the
 [Releases page](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/releases):
 
-- Windows: `WTFTD-<version>.exe`. Double-click it: there is nothing to install.
-- macOS: `WTFTD-<version>.zip`. Unzip it, move `WTFTD.app` to *Applications* and open it.
+- Windows: `WTFTD-<version>-windows.exe`. Double-click it: there is nothing to install.
+- macOS: `WTFTD-<version>-macos.zip`. Unzip it, move `WTFTD.app` to *Applications* and open it.
 - Linux: `WTFTD-<version>-linux.tar.gz`. Unpack it where you like and run `./WTFTD` (from a terminal: its messages
   show there). It's one file that carries its own Python.
   Checked on Ubuntu 24.04 with Chromium; Ubuntu's own Chromium (a Snap) wasn't tried: if no window opens, start
@@ -29,11 +29,11 @@ All the apps are built by GitHub Actions from the released source code, and each
 your download:
 
 ```powershell
-Get-FileHash WTFTD-<version>.exe
+Get-FileHash WTFTD-<version>-windows.exe
 ```
 
 ```bash
-shasum -a 256 WTFTD-<version>.zip
+shasum -a 256 WTFTD-<version>-macos.zip
 ```
 
 ```bash
