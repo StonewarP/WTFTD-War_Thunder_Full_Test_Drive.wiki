@@ -39,7 +39,7 @@ The pitch comes from the climb angle plus the angle of attack.
 
 ## Cockpit window
 
-**Cockpit window** (Windows only) opens your aircraft's instruments in a window of their own, for a second screen: speed, altitude,
+**Cockpit window** opens your aircraft's instruments in a window of their own, for a second screen: speed, altitude,
 climb rate and G as dials, plus Mach, angle of attack, heading, throttle, fuel, gear and flaps, updated four times a second.
 Its **HUD** button fills it with the [Fighter HUD](Fighter-HUD) instead. It shows what the game reports about your own
 aircraft, nothing else.
@@ -58,7 +58,7 @@ The [Test bench](Test-bench) opens its runs here, with their report and Tacview 
 ## Limits
 
 - Windows and Linux, hidden on macOS. On Linux it was checked against a stand-in for the game's page, not yet with the
-  game played there; the cockpit window stays Windows only.
+  game played there.
 - Thrust/weight reads a little high when loaded (the game doesn't tell the weapons' mass); turn time assumes a level turn.
 - The roll isn't exported to Tacview (the game's sign isn't checked), and the export was never opened in Tacview itself. A
   helicopter is exported as a fixed-wing aircraft.

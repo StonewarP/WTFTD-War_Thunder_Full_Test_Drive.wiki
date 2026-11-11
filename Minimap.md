@@ -1,5 +1,5 @@
 
-**Where:** In flight → My overlay → **Minimap**. **Windows only. Off until you turn it on.**
+**Where:** In flight → My overlay → **Minimap**. **Windows and Linux. Off until you turn it on.**
 
 The game's own map in the overlay: bigger than the game's and zoomable around you, with your aircraft, its trail, what
 never moves (airfields, capture zones, bases) and the distance and heading to your nearest airfield. Allies only if you
@@ -39,7 +39,8 @@ mark has a dark edge.
 WTFTD reads the game's local map data on your PC - `/map_info.json`, `/map_obj.json` and `/map.img` on `127.0.0.1:8111` -
 4 times a second. It keeps your aircraft and the objects that never move (airfields, capture zones, bombing and
 defending points), and, only if you turned them on, allied aircraft and allied AI units. Your aircraft glides smoothly
-between readings. Windows draws the minimap (GDI+): it turns the map and reads it as the game sends it, JPEG or PNG.
+between readings. Windows draws the minimap with GDI+, Linux with cairo: it turns the map and reads it as the game sends
+it, JPEG (on Linux through gdk-pixbuf) or PNG.
 
 **The game's map data also lists the enemies it has spotted: WTFTD drops them as soon as it reads them.** Gaijin's staff
 consider enemy markers on an overlay built from this data to be an ESP overlay; WTFTD never shows them. See
@@ -56,4 +57,5 @@ consider enemy markers on an overlay built from this data to be an ESP overlay; 
   says how to report it.
 - **Barely flown yet, and not in Simulator battles**: if the minimap showed your position where the game's own map doesn't,
   turn it off there.
-- Windows only.
+- Windows and Linux, hidden on macOS; on Linux as [My overlay](My-overlay-and-alarms#limits): X11 or XWayland and a
+  compositor, not flown over the game yet.

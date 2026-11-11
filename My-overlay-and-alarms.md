@@ -1,5 +1,5 @@
 
-**Where:** In flight → **My overlay**. **Windows only. Off until you turn it on.**
+**Where:** In flight → **My overlay**. **Windows and Linux. Off until you turn it on.**
 
 While you play, a small click-through window over the game shows the lines you write - speed against the limit,
 altitude, fuel, any value the game sends - and WTFTD beeps before your aircraft breaks. It works in aircraft and
@@ -105,7 +105,7 @@ See [Fighter HUD](Fighter-HUD) and [Minimap](Minimap).
 
 ### Sounds
 
-- **Sounds**: **Volume**, **Sound output** (Windows default or another), *Beep only when the game is in front*, *No beeps with the engines stopped*.
+- **Sounds**: **Volume**, **Sound output** (the system's default or another: Windows' outputs, or on Linux those PulseAudio or PipeWire lists), *Beep only when the game is in front*, *No beeps with the engines stopped*.
 - *Gear and flaps % even when retracted* (the alarms still only follow them out).
 
 An overlay saved before 0.27 moves over once: each line gets the alarm it turned red with, as it was set in the old
@@ -122,8 +122,8 @@ during their alarm.
   and stops a [Flight data](Flight-data) recording; `REC` shows while it records), **Key to hold for the aircraft's
   sheet** (its speed limits, gear, flaps, G and AoA limits at this mass, WEP time, take-off rockets, mass, in place of
   the lines), **Key for the next overlay** (goes through your overlays, the one for all aircraft first, until the next
-  spawn). Click the field, then press a key, a mouse button (middle or side) or a joystick button; Esc removes it. Keys
-  work with the game in front.
+  spawn). Click the field, then press a key, a mouse button (middle or side; on Linux the middle one only) or a joystick
+  button; Esc removes it. Keys work with the game in front.
 - **Timing**: *Read the game every* and *Curves and logs every* (ms).
 
 ![The Behaviour tab: display, keys and timing](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-behaviour-tab.png)
@@ -140,7 +140,9 @@ see; **Delete this overlay** removes it. The right one loads by itself when the 
 
 WTFTD reads the game's local page on your PC, `127.0.0.1:8111` - `/state` (speeds, engines, fuel…) and `/indicators`
 (instruments) - several times a second, and draws a separate, click-through window over the game. Nothing is injected
-into the game, and nothing touches it.
+into the game, and nothing touches it. On Linux those windows are X11 windows drawn with cairo, see-through thanks to
+the desktop's compositor; the sounds go through PulseAudio or PipeWire (else ALSA), the keys come from X and the
+joystick buttons from `/dev/input/js*`.
 
 To know the limits, it must know the aircraft: first from the mission WTFTD generated, then from the game's `/indicators`,
 and, when that one is blank, from the aircraft's fuel capacity, engines and the model the game saved in `global.blk`
@@ -156,7 +158,10 @@ Your stats in a line count only the battle log lines that name you.
 
 ## Limits
 
-- Windows only.
+- Windows and Linux, hidden on macOS. On Linux it needs X11 (XWayland on a Wayland session) and a compositor, and was
+  only checked in a virtual machine, never over the game: on a Wayland session the desktop may keep a full-screen game
+  above it (My overlay says so: play in a borderless window then). The keys work while an X window (the game's) has the
+  keyboard.
 - Mostly flown on jets in test flights: helicopters, propeller aircraft, real battles and other game languages are less
   tested. Tanks and ships aren't checked in game yet. See the
   [in-game checklist](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/docs/ingame-checklist.md).

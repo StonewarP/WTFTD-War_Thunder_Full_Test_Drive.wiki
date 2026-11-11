@@ -48,7 +48,7 @@ folder (**Open UserMissions** in My missions shows it). See [Install and first l
 | *This vehicle isn't in your game data* | Your data is older or newer than the share's: **Settings → Update game data**. |
 | No map background in the editor | No Oodle runtime was found: set one in Settings, or play the scenario once with WTFTD open to capture its map. |
 | A unit or your start spawns underground | Older air maps have no heightmap: raise its height in the editor, or open the map in 3D once. |
-| The overlay doesn't show | It's Windows only and off until you turn it on (In flight → My overlay → **Turn on the overlay and alarms**). It hides in the hangar and when the game isn't in front. |
+| The overlay doesn't show | It's off until you turn it on (In flight → My overlay → **Turn on the overlay and alarms**), on Windows and Linux. It hides in the hangar and when the game isn't in front. On Linux, My overlay says what may keep it off the screen: no X display, no compositor, or a Wayland session where a full-screen game stays above it (play in a borderless window). |
 | The overlay says `AIRCRAFT UNKNOWN` | WTFTD couldn't recognise the aircraft and stays silent rather than guess. Restarting the game made the game's instruments page answer again when it was blank. |
 | My battles is empty | Turn on **Autosave Replays** in the game's options; check the game folder in Settings. |
 | A challenge's result doesn't come | WTFTD must be open during the mission. |

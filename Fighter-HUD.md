@@ -1,5 +1,5 @@
 
-**Where:** In flight → My overlay → **HUD**. **Windows only. Off until you turn it on.**
+**Where:** In flight → My overlay → **HUD**. **Windows and Linux. Off until you turn it on.**
 
 A fighter's head-up display over the game, drawn from your own aircraft's numbers: heading, a pitch ladder that turns
 with the bank, the flight path marker, speed and altitude, vertical speed, G, Mach, angle of attack, throttle and fuel.
@@ -54,4 +54,5 @@ It uses your own aircraft only: no target, no threat, no other aircraft.
 - **Barely flown yet**: the
   [in-game checklist](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/docs/ingame-checklist.md)
   lists what to check (signs of bank and pitch, the Russian and Chinese styles, frame rate).
-- Windows only.
+- Windows and Linux, hidden on macOS; on Linux as [My overlay](My-overlay-and-alarms#limits): X11 or XWayland and a
+  compositor, not flown over the game yet.
