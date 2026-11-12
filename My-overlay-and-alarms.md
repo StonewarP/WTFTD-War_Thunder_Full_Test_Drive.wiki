@@ -116,7 +116,10 @@ during their alarm.
 ### Behaviour
 
 - **Show the window in flight** (off: beeps only).
-- **Hide the overlay after a crash** (the beeps always stop).
+- **Keep the overlay once shot down or crashed** (off: it hides until the next spawn; the beeps always stop).
+  In a battle the overlay shows from your spawn to your death, stopped on an airfield or paused included; leaving
+  or switching your aircraft (modes with respawns) and the battle's end hide it too. Never while you choose a
+  vehicle, before your spawn.
 - **Hide the overlay while the aircraft is unknown**.
 - **Keys**: **Show / hide key**, **Key to hold to hide the overlay**, **Key to mute the alarms**, **Record key** (starts
   and stops a [Flight data](Flight-data) recording; `REC` shows while it records), **Key to hold for the aircraft's
