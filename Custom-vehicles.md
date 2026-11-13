@@ -22,7 +22,7 @@ War Thunder only opens a user mission if you own its vehicle. Custom vehicles ge
 ## How it works
 
 - The mission uses `unit_class:t="userVehicles/<host>"`, where `<host>` is a vehicle you own. The game then loads
-  `content/pkg_local/gameData/…/userVehicles/<host>.blk`, a file WTFTD writes: it `include`s the real vehicle and applies
+  `content/pkg_local/gamedata/…/userVehicles/<host>.blk`, a file WTFTD writes: it `include`s the real vehicle and applies
   your **modifications**, **pylon-by-pylon loadout** and **your own weapons** with `@override:` lines.
 - Aircraft (default method) get a new file in `content/pkg_user` (`flightModels/wtftd_<id>.blk`), a copy of the real
   aircraft with your changes.
