@@ -37,7 +37,7 @@ decimals, `{turn_pct:bar}` draws a % as a gauge of ten blocks (`█████�
   turn time, reference turn time (the game's card: the aircraft's best turn, with WEP while a throttle is past 100 %;
   given for most aircraft), turn % of the reference, turn rate, turn radius.
 - **Engine and fuel**: throttle, RPM, thrust, power, oil temp, fuel, fuel capacity, fuel %, total thrust, thrust/weight,
-  mass (no weapons), fuel use, fuel time left, range left.
+  mass (with a line's weapons carried), fuel use, fuel time left, range left.
 - **My stats**: kills per death, win rate, battles, kills, deaths (from [My battles](My-battles)), and kills, deaths and
   kills per death of the battle under way.
 
@@ -45,7 +45,10 @@ Each line has: **Shows** (*Always*, *Gear down*, *Flaps out*, *Airbrake out*, *D
 *While recording*), **Size**, **Colour**, **Show** (a line showing a value with a limit or a reference: speed, Mach,
 gear, flaps, G, angle of attack, turn, fuel. *Value* against the limit, *640 / 700 km/h*; its *%*, *91 %*; a *Gauge*,
 `█████████░`, its **Blocks** (1 to 40) and **Step** (% each block is worth; changing the blocks keeps it full at 100 %
-until a step is set); or the value with one of them. It rewrites what follows the line's name), its alarms, and **Options**: *Hide when a value is N/A* and **Show only if** a
+until a step is set); or the value with one of them. It rewrites what follows the line's name), **Weapons, kg** (a line
+showing the G limit, the G load, the mass or thrust/weight: the weapons it counts in the aircraft's mass, which the game
+doesn't send; its alarms and Try follow it, so one line per loadout, or an overlay per aircraft, each keeps its own), its
+alarms, and **Options**: *Hide when a value is N/A* and **Show only if** a
 condition.
 
 **Its alarms** show under it, up to six, each added from **Add an alarm**. Each one folds into a single line that
@@ -169,7 +172,8 @@ Your stats in a line count only the battle log lines that name you.
   tested. Tanks and ships aren't checked in game yet. See the
   [in-game checklist](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/docs/ingame-checklist.md).
 - Variable-sweep wings show the swept-back limit: the game doesn't send the wing position.
-- Thrust/weight reads a little high when loaded, and the G limit too: the game doesn't tell the weapons' mass. The G
+- Thrust/weight reads a little high when loaded, and the G limit too, unless the line's **Weapons, kg** is set: the game
+  doesn't tell the weapons' mass, nor what is left once some are fired or dropped. The G
   limit is the wings' load at the mass flown, as the flight model gives it; the angle of attack is the game's own,
   against the wing's critical angle: both are estimates, not checked in game yet.
 - WEP left is counted from the spawn while a throttle is past 100 % (the game sends no such reading); take-off rockets
