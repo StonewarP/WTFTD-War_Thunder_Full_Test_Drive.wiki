@@ -46,6 +46,9 @@ An edited variant can be **saved** under a name (**Save…**), then chosen again
 **Rename**d or deleted (with Undo). Saved variants live in **My maps**, where **Choose** makes one the mission's map and
 **Open** opens it. They can be [shared](Setups-and-sharing#share-and-import).
 
+**Import** also takes a War Thunder user mission, as players share them (a `.zip`, or its `.blk`): see
+[Import a game mission](Setups-and-sharing#import-a-game-mission).
+
 ## How it works underneath
 
 The scenarios and their maps come from the game database WTFTD built from the game files. The tactical map pictures are

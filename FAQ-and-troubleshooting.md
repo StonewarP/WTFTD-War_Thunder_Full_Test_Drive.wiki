@@ -25,7 +25,7 @@ The game data rebuilds itself after each patch (checked every 3 hours and at sta
 game data**. Then create your mission again.
 
 **Does WTFTD change my game settings?**
-Only one line of `config.blk`, and only if you turn on **Use sound mods** ([Skins and sounds](Skins-and-sounds)).
+Only one line of `config.blk`, and only if you turn on **Use sound mods** ([Mods](Mods)).
 
 **Does WTFTD collect anything?**
 No: no account, no telemetry. It sends nothing.

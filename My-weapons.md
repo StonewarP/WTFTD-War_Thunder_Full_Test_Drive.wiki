@@ -32,10 +32,20 @@ Vehicle panel → **Loadout** → turn on the custom loadout → click a pylon o
 A weapon you **Edit** later flies as it is now on every pylon that holds it: create the mission again. In game it keeps
 the weapon's own name.
 
+## Weapons of your vehicle packages
+
+The weapons a [vehicle package](Mods#vehicles-of-their-own-mods) brought (the J-50's PL-15 and PL-10, the F-22 free
+flight's missiles and guns, the CL-1201's bomb) are listed under **From your vehicle packages**, one title per
+package: their category, guidance and mass, **View in 3D** (their own model), and **Modify**, which makes your own
+version of one as of a game weapon. The pylon picker offers them to any aircraft in a group of their own. Their
+containers and bays (the J-50's), and the tanks' and ships' weapons, stay out. Removing the package takes them away:
+WTFTD leaves the pylons that carried them empty.
+
 ## How it works underneath
 
 WTFTD writes a new file per weapon under `content/pkg_user/gameData/Weapons/wtftd/…`, which `include`s the game's own and
-overrides your values. It never changes the game's file, so only your custom vehicles use it. Each pylon fires one weapon
+overrides your values (a package's weapon: the package's file). It never changes the game's file, so only your custom
+vehicles use it. Each pylon fires one weapon
 at a time, as the game's presets do. A nuclear charge uses the game's own nuclear values (yield, blast falling off with the
 square of the distance, the nuclear explosion effect).
 

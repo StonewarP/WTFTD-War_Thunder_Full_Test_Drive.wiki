@@ -9,7 +9,7 @@ See a vehicle's or a weapon's model with its textures and paint, and a level as 
 - **Drag** to turn, **wheel** to zoom.
 - A weapon has its **Position** - *Stowed*, *Deployed* or *In its container* when the game has them - and its **Parts**
   (body, engine / booster, fins, caps), which can be left out one by one.
-- A vehicle can show one of your skins ([Skins and sounds](Skins-and-sounds)).
+- A vehicle can show one of your skins, and a mod's vehicle shows too, from its own packs ([Mods](Mods)).
 - The model shows at once, and its textures join it (*Textures n/total*).
 
 ![The 3D view of the F-14B](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/3d-view.png)
@@ -24,12 +24,14 @@ relief and the ground take a few seconds, the objects of a big level about a min
 ## How it works underneath
 
 The 3D views read your own game on your PC: models from its `.grp` packs, textures from its `.dxp.bin` packs, materials
-from `dynModelDesc.bin` and `riDesc.bin`, levels from `levels/<map>.bin`, assets from `aces.vromfs.bin`. The local server
+from `dynModelDesc.bin` and `riDesc.bin` (a mod's model carries its own), levels from `levels/<map>.bin`, assets from `aces.vromfs.bin`. The local server
 only finds them; the page decodes them with its own decoder (`web/lzdecode.js`, a port of an MIT-licensed decoder) instead
 of the Oodle runtime. The app lists the game's models and textures in the background when it starts, so the first view has
 nothing to wait for.
 
-**Nothing is stored, nothing can be exported, and no model or texture is in this project.** They aren't endorsed by Gaijin.
+**Nothing of the game's files is stored, nothing can be exported, and no model or texture is in this project.** They
+aren't endorsed by Gaijin. The one thing kept is a picture of each mod's vehicle and skin, drawn once for the lists, in
+WTFTD's cache on your PC.
 
 ## Limits
 

@@ -15,7 +15,7 @@
 - [Custom sights](Custom-sights)
 - [My hangar](My-hangar)
 - [What changed](What-changed)
-- [Skins and sounds](Skins-and-sounds)
+- [Mods](Mods)
 
 **Maps and missions**
 - [Maps](Maps)

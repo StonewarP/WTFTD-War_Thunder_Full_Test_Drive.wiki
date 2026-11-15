@@ -52,7 +52,7 @@ Click a vehicle to open its panel (drag its edge to resize it). The top of the p
   cube (**View in 3D**, see [3D views](3D-views)), **Open on the wiki**, and **Close**;
 - its rank, type, battle ratings and stats;
 - **Economy**, **Research path**, **Breaking limits** (aircraft and helicopters), **Measured** results from the
-  [Test bench](Test-bench), its skins ([Skins and sounds](Skins-and-sounds)), and a line when it changed in the latest
+  [Test bench](Test-bench), its skins ([Mods](Mods)), and a line when it changed in the latest
   game patch ([What changed](What-changed)).
 
 Below come the setup steps (Loadout, Ammunition, Modifications, Cheats, Fuel, Advanced) described in

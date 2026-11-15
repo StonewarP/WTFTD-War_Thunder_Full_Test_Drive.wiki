@@ -28,7 +28,8 @@ None of this is endorsed by Gaijin.
 - With [custom vehicles](Custom-vehicles) on: **new files only**, under `content/pkg_local` and `content/pkg_user` - never a
   path that replaces a game file. Each one is listed in `user/cdk_manifest.json`, and **Settings → Remove custom vehicle
   files** deletes them. Do it before playing online if you want a clean install.
-- Only when you ask: `UserSkins` and `sound/mod`, for the [skins and sound mods](Skins-and-sounds) you install, each file
+- Only when you ask: `UserSkins`, `sound/mod`, and `content/pkg_local`, `content/pkg_user` and `UserMissions` for the
+  [mods](Mods) you install (skins, sound mods, vehicles of their own), each file
   listed in `user/mods_manifest.json`.
 - **The only game setting WTFTD ever changes** is one line of `config.blk` - `enable_mod:b=yes` in its `sound` block - and
   only when you turn on **Use sound mods**. A backup stays in `user/config.blk.bak`, it's refused while the game runs, and
@@ -54,7 +55,7 @@ endorsed by Gaijin: use it at your own risk.
 - **What it sends: nothing.** No account, no telemetry, no analytics. The **Feedback** button only opens GitHub's form in
   your browser: you read it and send it with your own account.
 - **Skin and sound archives are untrusted**: an archive with anything suspicious is refused whole
-  ([Skins and sounds](Skins-and-sounds#how-it-works-underneath)).
+  ([Mods](Mods#how-it-works-underneath)).
 - **Shares**: an imported code or `.wtftd` file is checked value by value. Keep WTFTD up to date and import shares only from
   people you trust.
 - **The apps** are built by GitHub Actions from the released source code; each release lists their SHA-256. They aren't

@@ -11,7 +11,11 @@ Your vehicle + map pairs, ready to create again, and the mission files WTFTD cre
   map)*), or imported from a friend's share. **Choose** puts the pair back in the bottom bar, to change it first;
   **Create mission** writes it straight away; **Share** sends it ([Setups and sharing](Setups-and-sharing)); the bin deletes it.
 - **Created in the game**: the mission files in your `UserMissions` folder. **Load** opens a mission's vehicle and setup
-  again; **Share** sends it; the bin deletes the file. **Open UserMissions** shows the folder.
+  again; **Share** sends it; the bin deletes the file and its texts. **Open UserMissions** shows the folder.
+  The test missions of the [vehicle packages](Mods#vehicles-of-their-own-mods) you installed are listed too, with
+  their title as the game shows it and their package: the bin takes that one mission out of the game, the vehicle
+  stays (deleting the package takes all of them).
+  To delete several, tick them (or *All*) and click **Delete (n)**, then again to confirm.
 
 ## How to use it
 

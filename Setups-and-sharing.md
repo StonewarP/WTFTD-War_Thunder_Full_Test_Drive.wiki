@@ -33,6 +33,37 @@ single-player, so each of you plays it on your own PC.
 
 Share codes are also what a bug report needs: the **Feedback** button adds your setup's code for you.
 
+## Import a game mission
+
+**Import** also takes a War Thunder user mission, as players share them: its `.zip` (or its `.blk`), with **Open a
+file…** or dropped on the window. WTFTD reads and checks each mission in it, runs nothing of it, and gives three entries:
+
+- in **My missions**, the mission as its creator made it: its map, its vehicle, its settings;
+- in **My maps**, its map, marked *imported*: its targets, zones, rules and texts, to play with any other vehicle (only
+  the player's vehicle changes);
+- in **My vehicles**, the vehicle its creator gave the player, with its preset and ammo, to take onto any other map.
+
+A vehicle you don't own drives through [custom vehicles](Custom-vehicles). The mission's texts (`.csv`) go into the
+game with it. Imported again, a mission replaces its entries. Its map opens in the map editor like the others: its
+targets can be moved, removed or added to, then saved as a variant of your own.
+
+Good to know:
+
+- Imported again, a mission replaces its entries; another mission under the same file name is kept apart.
+- When the mission gives unlimited ammo, its vehicle in My vehicles gets the game's normal load (a mission may set
+  only a few shells, refilled by its own rules).
+- A mission on a map the game doesn't have (a terrain of its own, shipped beside it) is refused: WTFTD can't
+  install a terrain.
+- What a mission imports of your UserMissions folder (a template, as the T-14's test drive imports
+  `UserMissions/template/testflight_template.blk`) is kept with it, from the archive or from the game, and goes into the
+  game beside each mission made of it (`UserMissions/<mission>.imports/`, deleted with that mission). So the mission
+  still loads once that file is gone from UserMissions. A mission imported before WTFTD kept these, whose file is gone,
+  is refused with the file's name: import it again, or install its vehicle package again. Templates in an archive
+  (files without a player of their own) are not imported as missions.
+- An imported map or mission can't be shared: a friend's WTFTD hasn't got the mission. Send them its `.zip`.
+- Once none of its entries is left in My maps or My missions, the copy WTFTD kept goes too.
+- An archive must stay under about 1.5 MB.
+
 ![The Share window of a vehicle](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/share.png)
 
 ## How it works underneath

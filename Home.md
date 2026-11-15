@@ -35,10 +35,10 @@ The top menu has five entries, each with its own sub-tabs:
 
 | Menu | Sub-tabs |
 |---|---|
-| **Vehicles** | Vehicles · My vehicles · My hangar · What changed · Skins and sounds |
+| **Vehicles** | Vehicles · My vehicles · My hangar · What changed · Mods |
 | **Maps** | Maps · My maps |
-| **Weapons** | Weapons · My weapons |
 | **My missions** | My missions · Challenges |
+| **Weapons** | Weapons · My weapons |
 | **In flight** | My overlay · Flight data · Battle · My battles · Test bench |
 
 My overlay, Flight data and Test bench work on Windows and Linux (hidden on macOS). The top bar also has the search box (Ctrl K), **Launch War
@@ -61,7 +61,7 @@ Thunder**, **Feedback**, the Ko-fi heart, the light / dark theme switch and **Se
 - [Custom sights](Custom-sights)
 - [My hangar](My-hangar)
 - [What changed](What-changed)
-- [Skins and sounds](Skins-and-sounds)
+- [Mods](Mods) (skins, sounds, vehicles of their own)
 
 **Maps and missions**
 - [Maps](Maps)
