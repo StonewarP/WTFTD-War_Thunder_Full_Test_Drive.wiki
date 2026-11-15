@@ -1,12 +1,44 @@
 
-**Where:** Vehicles → **Mods** (tabs **Skins**, **Sounds** and **Vehicles**; *Skins and sounds* until 0.30.2), and the skins block in each vehicle's panel.
+**Where:** Vehicles → **Mods** (tabs **WT Live**, **Skins**, **Sounds**, **Vehicles** and **Hangars**; *Skins and sounds* until 0.30.2), and the skins block in each vehicle's panel.
 
 **Several at once:** **Install .zip files**, in any tab, takes several archives at once, and you can drop them
 on the Mods view: vehicle packages, skins and sound mods mixed. WTFTD tells each one's kind from its files and
 installs them one after the other; a skin it can't place asks which vehicle it's for, then the next one goes on.
 
-Install, list and remove skins and sound mods from files you pick. WTFTD keeps a list of what it installs and only ever
-removes that. It doesn't browse or download mods: they come from third parties.
+Install, list and remove mods from files you pick, or straight from WT Live. WTFTD keeps a list of what it installs
+and only ever removes that. Mods come from third parties, not from Gaijin.
+
+## WT Live
+
+The mods players share on [WT Live](https://live.warthunder.com/), inside WTFTD: no browser, no account.
+
+1. Pick a kind: **Vehicles**, **Skins**, **Sounds**, **Missions**, **Sights** or **Hangars**. Sort by newest, most
+   downloaded or best rated, or search by tags as WT Live does (`tiger`, `f_14`: each word becomes a `#tag`).
+   The next posts come as you scroll down.
+2. Each post is a card: its picture, author, date, likes, downloads and the size of its file. Click it to see all
+   its pictures and what its author wrote (as plain text). A click on a picture shows it full size (the arrows, or the
+   arrow keys, for the others); **Open on WT Live** shows the post itself in your browser, with its comments.
+3. **Install** downloads its file and puts it where it belongs, with the same checks as a `.zip` you pick:
+   - a vehicle package, a skin or a sound mod: as in the tabs below (a skin WTFTD can't place asks for its vehicle);
+   - missions: into My missions and My maps, as [Import](Setups-and-sharing#import-a-game-mission) does;
+   - sights: into WTFTD's sight library, to pick in a ground vehicle's panel;
+   - a hangar: its files into the game (see [Hangars](#hangars)).
+
+   The card then says *Installed* (on this PC). Large sound mods take a while: the button shows how much has come.
+
+WTFTD asks WT Live for its public list when you open the tab, and downloads a file only when you click Install, from
+WT Live's own servers only. Nothing is sent but the filters you pick.
+
+## Hangars
+
+A custom hangar (most of WT Live's *Locations*) is a terrain and a hangar file. **Install** (from WT Live, or
+**Install .zip files** in this tab) puts its terrain and textures under `content/pkg_local` and its hangar file at the
+top of the game folder, never over one of the game's files.
+
+The game uses a hangar named by one line of `config.blk`, and **WTFTD doesn't change that file for it**: the install
+message and the Hangars tab show the line (`hangarBlk:t="..."`, from the hangar's README or its post) with **Copy
+the line**. Add it to `config.blk` yourself with the game closed. Some hangars also ask for *Use custom localization*
+in the game's options. Take the line out before **Delete**, which takes the files back with the game closed.
 
 ## Skins
 
