@@ -33,6 +33,17 @@ only where better is really known.
 - A vehicle opens its panel, a weapon its row in the Weapons tab, a map its map.
 - The sub-tab counts what you haven't seen, and a vehicle's panel says when it changed in the latest patch.
 
+## Share it
+
+**Copy for Reddit** and **Copy for Discord** (in the bar, right of the filters) put what's on show on the clipboard as
+text to paste in a post or a message: the patch's versions, then each group with its count, a line per vehicle, weapon or
+map with its values before → after (battle ratings mode by mode). New and removed vehicles come as one line of names; when
+two vehicles share a name, their nation follows it. The filters apply: filter by nation, type or *My favorites...* first
+to share only that. The text ends with a link to WTFTD.
+
+It's Markdown lists, not tables: Discord shows no tables. A Discord message holds 2000 characters, so *Copy for Discord*
+keeps the first lines that fit and says how many are left out; Reddit's holds the whole of most patches.
+
 ## Your game beside the datamine, and the dev server
 
 WTFTD can keep two databases: your installed game's and the community datamine's. With your game as the data source,
