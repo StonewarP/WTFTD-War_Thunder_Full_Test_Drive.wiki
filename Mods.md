@@ -1,5 +1,5 @@
 
-**Where:** Vehicles → **Mods** (tabs **WT Live**, **Skins**, **Sounds**, **Vehicles** and **Hangars**; *Skins and sounds* until 0.30.2), and the skins block in each vehicle's panel.
+**Where:** Vehicles → **Mods** (tabs **WT Live**, **Skins**, **Sounds**, **Vehicles**, **Sights** and **Hangars**; *Skins and sounds* until 0.30.2), and the skins block in each vehicle's panel.
 
 **Several at once:** **Install .zip files**, in any tab, takes several archives at once, and you can drop them
 on the Mods view: vehicle packages, skins and sound mods mixed. WTFTD tells each one's kind from its files and
@@ -28,6 +28,19 @@ The mods players share on [WT Live](https://live.warthunder.com/), inside WTFTD:
 
 WTFTD asks WT Live for its public list when you open the tab, and downloads a file only when you click Install, from
 WT Live's own servers only. Nothing is sent but the filters you pick.
+
+## Sights
+
+Tank sights in one list: WTFTD's library and the game's UserSights folder (`Documents/My Games/WarThunder/Saves/<your
+id>/production/UserSights`).
+
+- **Install .zip or .blk files** adds sights to the library: a pack's `.zip` (often a folder per vehicle) or single
+  `.blk` files. Sights from WT Live land there too.
+- The game's own folder holds yours, marked *Added by hand*: WTFTD lists them and never deletes them. **Open the
+  folder** opens it.
+- **Delete** takes a sight out of the library.
+
+Pick one in a ground vehicle's panel (**Sight**): each mission then puts it in the game for that vehicle.
 
 ## Hangars
 
@@ -107,6 +120,14 @@ missions give it (the T-14: 20 3BM42, 10 of its gun's shell, 5 ATGM, 10 HE-VT), 
 as many as its file says it carries, and every mission you make with it loads that. In game it then has its full stock
 and the shell choice. Two things stay out of reach: the game doesn't refill it in a rearm zone, and its shells have no
 icons, both read from the vehicle's shop data, which a mod's vehicle hasn't got.
+
+**A package made for an older game gets stand-ins.** A package may name game files the game has renamed or removed
+since it was made: its damage model (`MetaPartsBlk`), weapons, presets. The game reads every vehicle's damage model as
+it starts and stops on one it hasn't got (FATAL ERROR "BLK not found"); the others fail only when used. At install
+WTFTD lists each missing file and offers what stands in for it, the closest first (same folder, most words of the
+name, same number of engines). The damage model's must get one; the others may stay as they are. A package
+installed before is marked *Stops the game* or *missing files* in the Vehicles tab: **Repair** gives the same
+choice, with the game closed. The damage in battle may differ a little from what the mod's author made.
 
 **A vehicle the game won't draw is told.** A 3D model made with an older modding kit (the Ratte's) is replaced by an
 empty one in game, so the vehicle drives but stays invisible. The install message says so and the package is marked
