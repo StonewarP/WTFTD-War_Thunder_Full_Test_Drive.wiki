@@ -85,6 +85,8 @@ history are never touched by it, and its comparison isn't kept in the history.
 - The weapons' file values (drag, seeker, fuses, thrust...) are kept from WTFTD 0.25.3 on: the first patch they show for
   is the one after your data was rebuilt with it.
 - Going back to an older version after changing the data source is marked as such (*went back*), not shown as a patch.
+- An update that moved nothing the page compares is listed all the same, marked *no change compared*: it changed what
+  WTFTD doesn't compare, such as names, smoke screens, gun depression or sensor settings.
 - When WTFTD itself was updated between two versions, a value it now reads differently can show too; the page says so.
 - Checked on real data built one version after the other; a live game update is still on the
   [in-game checklist](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/docs/ingame-checklist.md).
