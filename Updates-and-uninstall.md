@@ -21,11 +21,30 @@ download).
 
 ## WTFTD updates
 
-When a new version is released, a **New …** button shows at the top of the app. Download the new version from the
-[Releases page](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/releases) and replace the old one: your
-settings, library and missions are kept (they live in `%LOCALAPPDATA%\WTFTD`, not next to the exe). Only the latest release
-is kept on the Releases page and supported. What changed in each version: the
-[changelog](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/CHANGELOG.md).
+When a new version is released, a **New …** button shows at the top of the app, and a message says so once.
+**Update now** does the rest:
+
+1. WTFTD downloads the new version for your system from this project's
+   [Releases page](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/releases), and from nowhere else (GitHub's
+   own file servers; any other redirect stops it).
+2. It checks the file against the SHA-256 the release lists. If they differ, nothing changes.
+3. It puts the new version in place of the old one, under the same name and in the same folder: your shortcuts, the
+   taskbar pin and Steam's launch line keep working.
+4. Its window closes and the new version's opens a few seconds later. The old copy is removed once it has closed.
+
+Your settings, library and missions are kept (they live in `%LOCALAPPDATA%\WTFTD`, not next to the app). **What's new**
+opens the release page with its notes. Only the latest release is kept on the Releases page and supported. What changed
+in each version: the [changelog](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/CHANGELOG.md).
+
+The button opens the release page instead, to download and replace the app yourself:
+
+- running from source: `git pull`;
+- on macOS, `WTFTD.app` opened straight from Downloads (macOS runs a temporary copy): move it to Applications first;
+- an app in a folder WTFTD can't write in (`Program Files`, `/opt`...): the update says so;
+- the versions before the one-click update: the first update to it is a download by hand.
+
+The check catches a damaged download, not a release published by someone who took over the GitHub account: the same trust
+as downloading it yourself. The apps aren't code-signed yet.
 
 Some versions rebuild the game data once at their first launch, when they read new values from the game files.
 
