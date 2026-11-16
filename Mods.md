@@ -127,7 +127,10 @@ it starts and stops on one it hasn't got (FATAL ERROR "BLK not found"); the othe
 WTFTD lists each missing file and offers what stands in for it, the closest first (same folder, most words of the
 name, same number of engines). The damage model's must get one; the others may stay as they are. A package
 installed before is marked *Stops the game* or *missing files* in the Vehicles tab: **Repair** gives the same
-choice, with the game closed. The damage in battle may differ a little from what the mod's author made.
+choice, with the game closed. A package given stand-ins keeps a **Stand-ins (n)** button: the dialog shows what was
+picked and changes it any time (WTFTD keeps the package's files as they came and makes them again). An optional file
+gets a stand-in picked for you only when it shares at least half the words of its name; otherwise it's left as it is.
+The damage in battle may differ a little from what the mod's author made.
 
 **A vehicle the game won't draw is told.** A 3D model made with an older modding kit (the Ratte's) is replaced by an
 empty one in game, so the vehicle drives but stays invisible. The install message says so and the package is marked
