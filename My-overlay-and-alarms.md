@@ -26,18 +26,42 @@ it, and resize it by the grip in its corner. Sample values show here; in flight 
 
 ### Lines
 
-Write what you like. Values go between braces: click one to add it to the line you're editing. `{mach:3}` sets the
-decimals, `{turn_pct:bar}` draws a % as a gauge of ten blocks (`██████░░░░`, full from 100 %; `{turn_pct:bar20/5}`: 20 blocks of 5 % each), and any field the game sends works under its own name, like `{RPM 2}`. The values are grouped:
+Write what you like. Values go between braces: type `{` in a line, or click its **{ } Value** button, and a list of
+every value opens under the line, each with its `{name}` and unit. What you type after the brace (or in the button's
+search field) narrows it down by the start of a word, in your language or in the `{name}`: `{te` lists the
+temperatures. ↑↓ and Enter add the value where you were typing, Esc closes the list, and a value's US unit buttons
+(`ft`, `kt`, `mph`, `°F`...) add it in that unit, `{alt:ft}`. `{mach:3}` sets the
+decimals, `{turn_pct:bar}` draws a % as a gauge of ten blocks (`██████░░░░`, full from 100 %; `{turn_pct:bar20/5}`: 20 blocks of 5 % each), and any field the game sends works under its own name, like `{RPM 2}`.
+
+**US units**, value by value: `{alt:ft}`, `{ias:kt}` or `{ias:mph}`, `{vy:fpm}` (ft/min), `{accel:fts2}` (ft/s²),
+`{fuel:lb}`, `{thrust:lbf}`, `{oil:f}` (°F), `{range:nm}` or `{range:mi}`; with decimals too, `{alt:ft:1}`. The unit you
+write after the value is yours to type (`{ias:kt} kt`), so a line can mix them; a value that can't be in that unit says
+N/A. Alarms, Flight data and the logs stay in metric.
+
+**Several engines**: throttle, RPM, thrust, power, oil and water temperature, manifold pressure, mixture, radiator,
+propeller pitch and efficiency show every engine, `2700 / 2650`, one engine as before. An alarm on one of them goes off as
+soon as one engine passes its threshold. Flight data and the logs keep engine 1 (and the total thrust); `{RPM 2}` still
+reads that engine alone.
+
+The values are grouped:
 
 - **Vehicle**: *Vehicle name* (what you're in, in your language; a custom vehicle shows its real vehicle's name).
-- **Speed**: IAS, TAS, Mach, max speed, max Mach, *km/h left*, airframe %, swept wing note.
-- **Gear, flaps, airbrake**: gear %, gear max speed, gear limit %, flaps %, flaps max speed, flaps limit %, airbrake %.
-- **Flight**: altitude, climb rate, AoA, critical AoA (and negative), AoA % of critical, AoS, G, max G, G limit (and
-  negative), G load % of limit, roll rate, heading, pitch, bank, horizontal speed, acceleration, specific excess power,
-  turn time, reference turn time (the game's card: the aircraft's best turn, with WEP while a throttle is past 100 %;
-  given for most aircraft), turn % of the reference, turn rate, turn radius.
-- **Engine and fuel**: throttle, RPM, thrust, power, oil temp, fuel, fuel capacity, fuel %, total thrust, thrust/weight,
-  mass (with a line's weapons carried), fuel use, fuel time left, range left.
+- **Speed**: IAS, TAS, Mach, max speed, max Mach, *km/h left*, airframe %, swept wing note, specific energy (J/kg:
+  height and speed together), excess power (W) and drag (kgf), worked out from the thrust, the mass and the acceleration.
+- **Gear, flaps, airbrake**: gear %, gear max speed, gear limit %, flaps %, flaps max speed, flaps limit %, airbrake %,
+  wing sweep % and its lever % (variable-sweep wings).
+- **Flight**: altitude, radar altitude (above the ground), climb rate, glide range (to sea level at the slope you're
+  descending), AoA, critical AoA (and negative), AoA % of critical, AoS, G, max G, G limit (and negative), G load % of
+  limit, roll rate, full roll time, heading, pitch, bank, horizontal speed, acceleration, specific excess power, turn
+  time, reference turn time (the game's card: the aircraft's best turn, with WEP while a throttle is past 100 %; given
+  for most aircraft), turn % of the reference, turn rate (deg/s and rad/s), turn radius, aileron, elevator and rudder %.
+- **Engine and fuel**: throttle, RPM, RPM % of critical (the RPM that damages the engine, from the flight model; the
+  engine nearest it), thrust, nozzle angle (deg, 0 aft, 90 down: Harrier), power, manifold pressure, mixture, propeller pitch (deg and the lever's %), propeller
+  efficiency, supercharger stage, oil temp and how fast it moves (°C/s, over 10 s), water temp and how fast it moves,
+  cylinder head temp and how fast it moves (from the cockpit's gauge: an F4U has one, a Fw 190 A not), radiator, oil radiator, fuel, fuel
+  capacity, fuel %, total thrust, thrust/weight, mass (with a line's weapons carried), mass without fuel, fuel use, fuel
+  per hp and per hour (BSFC, kg/hp/h) and per kgf of thrust (TSFC, kg/kgf/h), fuel time left, range left. What an
+  aircraft doesn't have (water temp on a jet, mixture on most of them) says N/A.
 - **My stats**: kills per death, win rate, battles, kills, deaths (from [My battles](My-battles)), and kills, deaths and
   kills per death of the battle under way.
 
@@ -46,10 +70,10 @@ Each line has: **Shows** (*Always*, *Gear down*, *Flaps out*, *Airbrake out*, *D
 gear, flaps, G, angle of attack, turn, fuel. *Value* against the limit, *640 / 700 km/h*; its *%*, *91 %*; a *Gauge*,
 `█████████░`, its **Blocks** (1 to 40) and **Step** (% each block is worth; changing the blocks keeps it full at 100 %
 until a step is set); or the value with one of them. It rewrites what follows the line's name), **Weapons, kg** (a line
-showing the G limit, the G load, the mass or thrust/weight: the weapons it counts in the aircraft's mass, which the game
+showing the G limit, the G load, the mass, thrust/weight, excess power or drag: the weapons it counts in the aircraft's mass, which the game
 doesn't send; its alarms and Try follow it, so one line per loadout, or an overlay per aircraft, each keeps its own), its
-alarms, and **Options**: *Hide when a value is N/A* and **Show only if** a
-condition.
+alarms, and **Options**: *Hide when a value is N/A*, its **Alignment** (left, or the block's right edge) and **Show
+only if** a condition.
 
 **Its alarms** show under it, up to six, each added from **Add an alarm**. Each one folds into a single line that
 says what it does (*red 85 % · beep 93 % · continuous 100 %*), with **Test** (its sound), **Try**, **Edit** and its bin;
@@ -84,7 +108,7 @@ keep the sample values. In flight, the value moves in your flight, on your aircr
 showing your flight; an alarm of the flight that comes on wins over the trial. **Stop** ends it, and so does leaving
 the page; a trial left alone a minute stops by itself.
 
-![The Lines tab: each line, when it shows, its alert, size and colour](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-lines-tab.png)
+![The Lines tab: each line, its { } Value button, when it shows, size and colour; typing {te lists the temperatures under the line](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-lines-tab.png)
 
 ### Blocks
 
@@ -92,7 +116,26 @@ Up to four **text blocks** at different places of the screen, each at its own si
 **Frame** and a **Background** (its colour and opacity, truly see-through). A block **Shows** its lines, or the last
 lines (**Lines shown**) of **the game chat** or **the battle log**, as the game sends them.
 
-![The Text blocks tab](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-blocks-tab.png)
+**Align as a table** (off by default) lines a block's lines up in columns, in the overlay and in the preview: each line
+is cut into its name (the text before its first value), each value and the text after it, and the n-th piece of every
+line sits under the others. **Names** start (*Left*) or end (*Right*) at the same place, and so do **Values**; the text
+between or after values (` / `, a unit) starts right after its column. The spaces that padded a name become one, the gap
+before the values. A title, the chat, the battle log, a line without a value and a line without a name (`{vehicle}`
+alone) are written as they are, out of the table; with **Columns** above 1, each column lines up on its own. A line out
+of the table, or any line of a block without it, starts on the left, or ends on the block's right edge with
+**Alignment: Right** in the line's options (the width of the table's columns doesn't change for it).
+
+```
+Names left, values right    Names right, values left
+
+IAS   640 / 1540 km/h        IAS 640  / 1540 km/h
+MACH 0.75 / 2.10            MACH 0.75 / 2.10
+G     3.1                      G 3.1
+```
+
+![A block as a table, names left and values right, a {vehicle} line on its right edge: on the picture of your screen and in the zoom](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-table.png)
+
+![The Text blocks tab: place, title, what it shows, size, columns, Align as a table with Names and Values, frame and background](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/my-overlay-blocks-tab.png)
 
 ### Look
 
@@ -171,7 +214,9 @@ Your stats in a line count only the battle log lines that name you.
 - Mostly flown on jets in test flights: helicopters, propeller aircraft, real battles and other game languages are less
   tested. Tanks and ships aren't checked in game yet. See the
   [in-game checklist](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/docs/ingame-checklist.md).
-- Variable-sweep wings show the swept-back limit: the game doesn't send the wing position.
+- Variable-sweep wings: the airframe's limit follows the wings as the game sends their sweep, between the flight model's
+  limits (MiG-23ML: 892 km/h wings forward, 1,312 at half sweep, 1,470 swept back); while the game doesn't send it, the
+  swept-back limit shows, noted *(swept limit)*. Their G limit isn't shown: the flight model gives one per sweep.
 - Thrust/weight reads a little high when loaded, and the G limit too, unless the line's **Weapons, kg** is set: the game
   doesn't tell the weapons' mass, nor what is left once some are fired or dropped. The G
   limit is the wings' load at the mass flown, as the flight model gives it; the angle of attack is the game's own,
@@ -179,7 +224,9 @@ Your stats in a line count only the battle log lines that name you.
 - WEP left is counted from the spawn while a throttle is past 100 % (the game sends no such reading); take-off rockets
   show on the aircraft's sheet only, the game doesn't say when they burn.
 - Gear and flaps past their breaking speed count as torn off, and their alarm stays quiet until the next spawn.
-- Fuel use is an average over a short time; turn time assumes a level turn. The reference turn time is the game's card,
+- Fuel use is an average over a short time, and so are BSFC and TSFC; turn time assumes a level turn. Drag and excess
+  power follow the acceleration over 2 s, so they move about; they count the aircraft empty plus its fuel, plus the
+  line's **Weapons, kg**. Glide range is at the slope of the moment, down to sea level, not the aircraft's best glide. The reference turn time is the game's card,
   a sustained turn at about 1,000 m: a hard turn bleeding speed can go past 100 %, and several modern jets share the same
   figure (18.8 s, 18.3 s with WEP).
 - With **Unbreakable airframe**, the overlay says so and doesn't beep.
