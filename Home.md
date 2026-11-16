@@ -41,8 +41,25 @@ The top menu has five entries, each with its own sub-tabs:
 | **Weapons** | Weapons · My weapons |
 | **In flight** | My overlay · Flight data · Battle · My battles · Test bench |
 
-My overlay, Flight data and Test bench work on Windows and Linux (hidden on macOS). The top bar also has the search box (Ctrl K), **Launch War
-Thunder**, **Feedback**, the Ko-fi heart, the light / dark theme switch and **Settings** (the gear).
+My overlay, Flight data and Test bench work on Windows and Linux (hidden on macOS).
+
+![The top bar: menus, search, the game and data pills, Feedback, Support, theme, Settings and My battles](images/home-top-bar.png)
+
+The top bar also has:
+
+- **Search**: filters the vehicles by name or ID; **Ctrl K** goes to the Vehicles page and puts the cursor in it.
+- **The game pill**: green while War Thunder runs, red when it's closed (*Game running* / *Game closed*); a click on it
+  launches the game (**Launch War Thunder**). *Game not found* opens Settings to set the game folder.
+- **The data pill** (`v2.61.0.20`): the version of the game data WTFTD uses and where it comes from. A click opens its
+  menu: the data in use (*Your installed game* or *Community datamine*), **Keep the datamine's data too** (or *your
+  installed game's*: built apart in a few minutes, then one click switches between them) and **Data settings**.
+- **Feedback**: opens GitHub's bug form filled in with your versions and setup (see below).
+- **Support WTFTD** (the heart): the Ko-fi page.
+- **Switch light / dark theme** (the sun).
+- **Settings** (the gear): see [Settings](Settings).
+- **My battles** (your name, once a replay of yours is read): opens [My battles](My-battles).
+
+![The data pill's menu: the data in use, keep the other source's data too, data settings](images/home-data-menu.png)
 
 ## Every page
 

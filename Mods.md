@@ -1,95 +1,105 @@
-
-**Where:** Vehicles → **Mods** (tabs **WT Live**, **Skins**, **Sounds**, **Vehicles**, **Sights** and **Hangars**; *Skins and sounds* until 0.30.2), and the skins block in each vehicle's panel.
-
-**Several at once:** **Install .zip files**, in any tab, takes several archives at once, and you can drop them
-on the Mods view: vehicle packages, skins and sound mods mixed. WTFTD tells each one's kind from its files and
-installs them one after the other; a skin it can't place asks which vehicle it's for, then the next one goes on.
+**Where:** Vehicles → **Mods** (tabs **WT Live**, **Skins**, **Sounds**, **Vehicles**, **Sights** and **Hangars**;
+*Skins and sounds* until 0.30.2), and the **Skins** block in each vehicle's panel.
 
 Install, list and remove mods from files you pick, or straight from WT Live. WTFTD keeps a list of what it installs
-and only ever removes that. Mods come from third parties, not from Gaijin.
+and only ever removes that. Mods come from third parties, not from Gaijin. The tab's name counts the skins, sound mods,
+vehicle packages and hangars there.
+
+**Several at once:** **Install .zip files**, in the Skins, Sounds and Vehicles tabs, takes several archives at once, and
+you can drop them on the Mods view: vehicle packages, skins and sound mods mixed. WTFTD tells each one's kind from its
+files (a `content/` or `UserMissions/` folder: a vehicle package; sound banks: a sound mod; else skins) and installs them
+one after the other; a skin it can't place asks which vehicle it's for, then the next one goes on. Hangars and sights
+have their own button in their tab.
+
+**Delete**, on anything WTFTD installed, asks for a second click (**Click again to confirm**). A vehicle package, a
+sound mod or a hangar waits for the game to be closed: it may be using their files.
 
 ## WT Live
 
+![WT Live in Mods: the most downloaded vehicles, each with its Install button (authors' names blurred here)](images/mods-wt-live.png)
+
 The mods players share on [WT Live](https://live.warthunder.com/), inside WTFTD: no browser, no account.
 
-1. Pick a kind: **Vehicles**, **Skins**, **Sounds**, **Missions**, **Sights** or **Hangars**. Sort by newest, most
-   downloaded or best rated, or search by tags as WT Live does (`tiger`, `f_14`: each word becomes a `#tag`).
-   The next posts come as you scroll down.
-2. Each post is a card: its picture, author, date, likes, downloads and the size of its file. Click it to see all
-   its pictures and what its author wrote (as plain text). A click on a picture shows it full size (the arrows, or the
-   arrow keys, for the others); **Open on WT Live** shows the post itself in your browser, with its comments.
-3. **Install** downloads its file and puts it where it belongs, with the same checks as a `.zip` you pick:
+1. Pick a kind: **Vehicles**, **Skins**, **Sounds**, **Missions**, **Sights** or **Hangars**. Sort by **Newest**, **Most
+   downloaded** or **Best rated**, or search by tags as WT Live does (**Search by tags: tiger, f_14...**, then Enter:
+   each word becomes a `#tag`). The next posts come as you scroll down; if a page fails, **Show more** tries again.
+2. Each post is a card: its picture, title, author, date, likes, downloads and the size of its file. Only posts whose
+   file is a `.zip` on WT Live are shown.
+3. A click on a card opens the post: all its pictures and what its author wrote (as plain text), with the author, date,
+   downloads, file name and size above. A click on a picture shows it full size (**Previous** / **Next**, or the arrow
+   keys, for the others). **Open on WT Live** shows the post itself in your browser, with its comments.
+4. **Install** (on the card or in the post) downloads its file and puts it where it belongs, with the same checks as a
+   `.zip` you pick:
    - a vehicle package, a skin or a sound mod: as in the tabs below (a skin WTFTD can't place asks for its vehicle);
    - missions: into My missions and My maps, as [Import](Setups-and-sharing#import-a-game-mission) does;
    - sights: into WTFTD's sight library, to pick in a ground vehicle's panel;
    - a hangar: its files into the game (see [Hangars](#hangars)).
 
-   The card then says *Installed* (on this PC). Large sound mods take a while: the button shows how much has come.
+   The button shows how much has come (large sound mods take a while). The card then says **Installed** (on this PC)
+   while what it installed is still there; the post's button says **Install again**.
+
+![A WT Live post opened: its pictures, its text, Open on WT Live and Install (author's name blurred here)](images/mods-wt-live-post.png)
 
 WTFTD asks WT Live for its public list when you open the tab, and downloads a file only when you click Install, from
 WT Live's own servers only. Nothing is sent but the filters you pick.
 
-## Sights
-
-Tank sights in one list: WTFTD's library and the game's UserSights folder (`Documents/My Games/WarThunder/Saves/<your
-id>/production/UserSights`).
-
-- **Install .zip or .blk files** adds sights to the library: a pack's `.zip` (often a folder per vehicle) or single
-  `.blk` files. Sights from WT Live land there too.
-- The game's own folder holds yours, marked *Added by hand*: WTFTD lists them and never deletes them. **Open the
-  folder** opens it.
-- **Delete** takes a sight out of the library.
-
-Pick one in a ground vehicle's panel (**Sight**): each mission then puts it in the game for that vehicle.
-
-## Hangars
-
-A custom hangar (most of WT Live's *Locations*) is a terrain and a hangar file. **Install** (from WT Live, or
-**Install .zip files** in this tab) puts its terrain and textures under `content/pkg_local` and its hangar file at the
-top of the game folder, never over one of the game's files.
-
-The game uses a hangar named by one line of `config.blk`, and **WTFTD doesn't change that file for it**: the install
-message and the Hangars tab show the line (`hangarBlk:t="..."`, from the hangar's README or its post) with **Copy
-the line**. Add it to `config.blk` yourself with the game closed. Some hangars also ask for *Use custom localization*
-in the game's options. Take the line out before **Delete**, which takes the files back with the game closed.
-
 ## Skins
 
-1. **Install from a .zip** or **Install from a folder** you trust.
-2. WTFTD works out which vehicle the skin is for from its files, and asks when it can't tell (*Which vehicle is it for?*):
-   the game itself goes by the name of the skin's `.blk` file. A skin with a `.blk` for each of several vehicles (the F-4
-   MECHA2077's twelve Phantoms) is for all of them: it shows in each one's panel.
+![Mods, Skins: one skin installed by WTFTD, one added by hand, one whose vehicle is unknown](images/skins.png)
+
+1. **Install .zip files** or **Install from a folder** you trust.
+2. WTFTD works out which vehicle the skin is for from its files, and asks when it can't tell (**Which vehicle is it
+   for?**: type the **Vehicle name** and pick it, then **Install**; **Cancel** installs nothing). The game itself goes
+   by the name of the skin's `.blk` file. A skin with a `.blk` for each of several vehicles (the F-4 MECHA2077's twelve
+   Phantoms) is for all of them: it shows in each one's panel.
 3. The skin lands in the game's `UserSkins` folder. In the game, pick it in the vehicle's customization.
 
-Skins are listed by vehicle, here and in each vehicle's panel. **View in 3D** shows the skin on the vehicle from its `.tga`
-or `.dds` ([3D views](3D-views)). What you installed by hand shows as *Added by hand* and is never touched. **Open the
-folder** shows `UserSkins`.
+![Which vehicle is it for?: the skin's folder and the vehicle typed](images/mods-skin-vehicle.png)
+
+Each skin shows its vehicle (*Vehicle unknown* when WTFTD can't tell), its number of files and its size.
+
+- **View in 3D** shows the skin on the vehicle from its `.tga` or `.dds` ([3D views](3D-views)).
+- The folder button opens the skin's folder; **Open the folder** opens `UserSkins`.
+- **Delete** takes back a skin WTFTD installed. What you installed by hand shows as **Added by hand** and is never
+  touched.
 
 Each skin gets a picture of its own in the list, by itself: WTFTD draws the vehicle wearing it with the 3D view, once,
 in the background (as it starts and after an install), and draws it again when the skin's files change. A skin none of
 whose textures can be drawn keeps the vehicle's picture.
 
-![Mods: the skins installed, by vehicle](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/skins.png)
+A vehicle's panel lists its skins in a **Skins** block, with **View in 3D** and the folder button.
+
+![The Skins block of a vehicle's panel](images/mods-panel-skins.png)
 
 ## Sound mods
 
-1. **Install from a .zip** holding a sound bank (`.bank`). It lands in the game's `sound/mod` folder, with the game
+![Mods, Sounds: the switch, one sound mod installed by WTFTD, one bank added by hand](images/mods-sounds.png)
+
+1. **Install .zip files** holding a sound bank (`.bank`). It lands in the game's `sound/mod` folder, with the game
    running too: it's heard from the game's next start. Removing one waits for the game closed (it may use the banks).
 2. Turn on **Use sound mods** (off by default). They load at the next game start.
 
+The line under the switch says where it stands: off, on (WTFTD's line), on by a line of your own, or the game running.
+The switch waits for a sound mod to be there and the game closed; it stays locked when the line is your own or
+`config.blk` has no `sound` block. **Open the folder** opens `sound/mod`.
+What you put there by hand shows as **Added by hand** and has no **Delete**.
+
 **Use sound mods** adds one line to the game's `config.blk`, `enable_mod:b=yes` in its `sound` block - the game's own way -
-and no other byte. A copy of the file stays in `user/config.blk.bak`, and turning the switch off puts the file back. It
-is refused while the game runs, because the game may write `config.blk` back as it exits: close it first. If the line is
-already there, written by you, WTFTD leaves it alone.
+and no other byte. A copy of the file is kept in `user/config.blk.bak`; turning the switch off takes the line out again
+(or puts back your own `enable_mod:b=no`), the rest of the file staying as the game saved it. It is refused while the
+game runs, because the game may write `config.blk` back as it exits: close it first. If the line is already there,
+written by you, WTFTD leaves it alone.
 
 **This is the one setting of the game WTFTD ever changes**, and only when you turn this switch on.
 
 ## Vehicles of their own (mods)
 
+![Mods, Vehicles: four packages, one with stand-ins picked, one invisible in game, one that stops the game](images/mods-vehicles.png)
+
 A custom-vehicle package, as players share them: a `.zip` holding `content/` (the vehicle's files, its 3D model under
 `res/`) and `UserMissions/` (its test mission), meant to be copied into the game folder.
 
-1. **Install from a .zip** in the **Vehicles** tab. WTFTD copies it where its README says (with the game running
+1. **Install .zip files** in the **Vehicles** tab. WTFTD copies it where its README says (with the game running
    too: restart it to use the vehicle, the game reads new vehicles and texts as it starts):
    `content/pkg_local` (or `pkg_user`) and `UserMissions`, nothing else.
 2. Its vehicles join WTFTD's: find them in Vehicles with the search, labelled *Mod*, with their breaking limits read
@@ -102,6 +112,9 @@ A custom-vehicle package, as players share them: a `.zip` holding `content/` (th
    [My weapons](My-weapons#weapons-of-your-vehicle-packages) under the package's name.
 5. **Delete** takes back every file it installed, with the game closed (it may be using them). Its weapons go with
    it: the message says which of My weapons and saved loadouts carry them, and those pylons stay empty from then on.
+
+Each package shows its vehicles, its folder's name, *Test missions: …*, its number of files and its size, and what's
+wrong with it, if anything: **Invisible in game**, **Stops the game** or **n missing file(s)** (hover for the details).
 
 WTFTD reads a package as the game does: a vehicle file may include one of the game's and change it (the CL-1201 is
 the game's B-52H with its own model), sit in a folder of its own (the Ratte: missions name it
@@ -124,29 +137,68 @@ icons, both read from the vehicle's shop data, which a mod's vehicle hasn't got.
 **A package made for an older game gets stand-ins.** A package may name game files the game has renamed or removed
 since it was made: its damage model (`MetaPartsBlk`), weapons, presets. The game reads every vehicle's damage model as
 it starts and stops on one it hasn't got (FATAL ERROR "BLK not found"); the others fail only when used. At install
-WTFTD lists each missing file and offers what stands in for it, the closest first (same folder, most words of the
-name, same number of engines). The damage model's must get one; the others may stay as they are. A package
-installed before is marked *Stops the game* or *missing files* in the Vehicles tab: **Repair** gives the same
-choice, with the game closed. A package given stand-ins keeps a **Stand-ins (n)** button: the dialog shows what was
-picked and changes it any time (WTFTD keeps the package's files as they came and makes them again). An optional file
-gets a stand-in picked for you only when it shares at least half the words of its name; otherwise it's left as it is.
-The damage in battle may differ a little from what the mod's author made.
+WTFTD opens **Files the game no longer has**: each missing file, marked **Stops the game** or **Fails when used**, and a
+list of what can stand in for it, the closest first (*closest*: same folder, most words of the name, same number of
+engines). The damage model's must get one; the others may stay as they are (**Leave it as it is**). **Use these**
+installs with the stand-ins picked, **Cancel** installs nothing.
+
+![Files the game no longer has: a damage model and a missile, each with its closest stand-in](images/mods-stand-ins.png)
+
+A package installed before is marked **Stops the game** or **n missing file(s)** in the Vehicles tab: **Repair** gives
+the same choice, with the game closed. A package given stand-ins keeps a **Stand-ins (n)** button: the dialog shows what
+was picked and changes it any time (WTFTD keeps the package's files as they came and makes them again). An optional
+file gets a stand-in picked for you only when it shares at least half the words of its name; otherwise it's left as it
+is. The damage in battle may differ a little from what the mod's author made.
 
 **A vehicle the game won't draw is told.** A 3D model made with an older modding kit (the Ratte's) is replaced by an
 empty one in game, so the vehicle drives but stays invisible. The install message says so and the package is marked
-*Invisible in game* in the Vehicles tab (WTFTD's own 3D view still shows it). Only the mod's author can fix it, by
+**Invisible in game** in the Vehicles tab (WTFTD's own 3D view still shows it). Only the mod's author can fix it, by
 exporting the model again with the current kit.
 
 Refused: files outside those two folders, a `.bin` outside `res/`, and a file already there.
+
+## Sights
+
+![Mods, Sights: three sights of WTFTD's library and one of the game's own folder](images/mods-sights.png)
+
+Tank sights in one list: WTFTD's library and the game's UserSights folder (`Documents/My Games/WarThunder/Saves/<your
+id>/production/UserSights`).
+
+- **Install .zip or .blk files** adds sights to the library: a pack's `.zip` (often a folder per vehicle) or single
+  `.blk` files. Sights from WT Live land there too.
+- Each sight says where it is: *WTFTD's library*, or the game folder's vehicle or *All tanks*.
+- The game's own folder holds yours, marked **Added by hand**: WTFTD lists them and never deletes them. **Open the
+  folder** opens it.
+- **Delete** takes a sight out of the library.
+
+Pick one in a ground vehicle's panel (**Sight**): each mission then puts it in the game for that vehicle
+([Custom sights](Custom-sights)).
+
+## Hangars
+
+![Mods, Hangars: two custom hangars, each with the line config.blk needs and Copy the line](images/mods-hangars.png)
+
+A custom hangar (most of WT Live's *Locations*) is a terrain and a hangar file. **Install** (from WT Live, or
+**Install .zip files** in this tab) puts its terrain and textures under `content/pkg_local` and its hangar file at the
+top of the game folder, never over one of the game's files.
+
+The game uses a hangar named by one line of `config.blk`, and **WTFTD doesn't change that file for it**: the install
+message and the Hangars tab show the line (`hangarBlk:t="..."`, from the hangar's README or its post) with **Copy
+the line**. Add it to `config.blk` yourself with the game closed. Some hangars also ask for *Use custom localization*
+in the game's options. Take the line out before **Delete**, which takes the files back with the game closed.
+
+![The message after a hangar's install: the line to put in config.blk, and Copy the line](images/mods-hangar-installed.png)
 
 ## How it works underneath
 
 Archives are treated as untrusted. Nothing from a `.zip` is written until all of it has passed: paths that leave their
 folder, absolute paths, links, password-protected files and file types outside a short list (no executables, no scripts)
-refuse the whole archive, as do too many files, too large a total and compression past 300 to 1. Files are written under
-`UserSkins`, `sound/mod`, and for a vehicle package `content/pkg_local`, `content/pkg_user` and `UserMissions`, and
-nothing gets replaced. Every installed file is listed in `user/mods_manifest.json`.
-Uninstall has a part for this: *Skins and sound mods installed by WTFTD*, which also puts `config.blk` back.
+refuse the whole archive, as do too many files (3,000), too large a total (4 GB) and an archive that unpacks to more
+than 256 MB at over 100 times its packed size. Files are written under `UserSkins`, `sound/mod`, for a vehicle package
+`content/pkg_local`, `content/pkg_user` and `UserMissions`, and for a hangar `content/pkg_local` or `pkg_user` and its
+hangar file at the game folder's top; nothing gets replaced. Every installed file is listed in
+`user/mods_manifest.json`. Sights go into `user/sights`. Uninstall has a part for this: *Mods installed by WTFTD*, which
+also puts `config.blk` back.
 
 ## Limits
 

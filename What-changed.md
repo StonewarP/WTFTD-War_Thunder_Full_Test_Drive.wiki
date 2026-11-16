@@ -1,8 +1,12 @@
-
 **Where:** Vehicles → **What changed**, and the update banner's **See what changed (n)**.
 
 A real comparison between two game versions. The official patch notes list the key changes; this page shows everything
 that moved in the numbers.
+
+The page fills in at the **next** game update after you install WTFTD: until then it says *Nothing to compare yet*,
+and only offers to compare your game with the datamine ([below](#your-game-beside-the-datamine-and-the-dev-server)).
+
+![What changed before the first game update: Nothing to compare yet](images/what-changed-empty.png)
 
 ## What it shows
 
@@ -13,29 +17,49 @@ it concerns:
 - **Battle ratings**: one row per vehicle with AB, RB and SB side by side, before, after and by how much (`11.0 → 11.3
   +0.3`, up in orange, down in blue). A mode that didn't move shows its BR greyed, a new rank shows under the name, and
   the tab says how many vehicles went up and down (▲ / ▼);
-- **Performance**, **Costs** (research, purchase, repair, rewards), **Ammunition**, **Loadouts and weapons** (with sensors,
-  avionics, abilities);
+- **Performance**, **Costs** (research, purchase, repair, rewards), **Ammunition** (a shell's row names the vehicles
+  that carry it), **Loadouts and weapons** (with sensors, avionics, abilities);
 - **Missiles, bombs, rockets, torpedoes**: the Weapons tab's columns, the IRCCM type, and every other value of the
   weapon's file: drag (`dragCx`, `CxK`), seeker field of view, fuse delay and arming distance, thrust, burn time and mass
   after burn of each stage, and the rest of its numbers and switches. The best known have a name; the others show where
   they are in the file (`gateWidth · guidance › opticalSeeker`), and hovering one shows its full path;
 - **Maps and scenarios**.
 
-One row per vehicle, weapon or shell, its changes listed together: **before → after**, in colour (*Better* / *Worse*)
-only where better is really known.
+![The battle ratings of the 2.59.0.100 → 2.61.0.9 update](images/what-changed-battle-ratings.png)
+
+One row per vehicle, weapon or shell, its changes listed together: **before → after**, in colour (*Better* in blue /
+*Worse* in orange) only where better is really known.
+
+| Performance | Missiles, bombs, rockets, torpedoes |
+|---|---|
+| ![Performance changes, better in blue, worse in orange](images/what-changed-performance.png) | ![Weapon file values before and after](images/what-changed-weapons.png) |
 
 ## How to use it
 
+The bar above the tabs:
+
+- **Game version**: the patch to show, as *from → to · date*. An entry is marked *went back* when the data went back to
+  an older version, *dev client* when it was built from a dev server client, *no change compared* when the update moved
+  nothing the page compares.
+- **Vehicle, weapon or map**: filters by name.
+- **All nations** and **All vehicle types**: one nation, one vehicle type (Ground, Aircraft, Helicopters, Boats, Ships).
+- **All** / **AB** / **RB** / **SB** (*Values of this game mode*): with a mode picked, the values that have one per game
+  mode (battle ratings, repair costs, Silver Lions rewards) show that mode's only.
+- **My favorites, saved and owned vehicles**: only the vehicles you starred, saved in My vehicles or marked as owned
+  ([My hangar](My-hangar)).
+- **Copy for Reddit** and **Copy for Discord**: see [Share it](#share-it).
+
+Then:
+
 - Pick a group by its tab: the tab you picked is kept for next time. The tabs and the table's headers stay at the top
-  while you scroll.
-- Filter by name (**Vehicle, weapon or map**), nation, vehicle type, game mode (*Values of this game mode*), and *My
-  favorites, saved and owned vehicles*.
+  while you scroll. A long list shows 200 rows at a time: **Show n more** adds the next ones.
 - A vehicle opens its panel, a weapon its row in the Weapons tab, a map its map.
-- The sub-tab counts what you haven't seen, and a vehicle's panel says when it changed in the latest patch.
+- The sub-tab counts what you haven't seen, and a vehicle's panel says when it changed in the latest patch
+  (*Changed in* version: *n* value(s)); that line opens this page filtered to the vehicle.
 
 ## Share it
 
-**Copy for Reddit** and **Copy for Discord** (in the bar, right of the filters) put what's on show on the clipboard as
+**Copy for Reddit** and **Copy for Discord** (in the bar, after the filters) put what's on show on the clipboard as
 text to paste in a post or a message: the patch's versions, then each group with its count, a line per vehicle, weapon or
 map with its values before → after (battle ratings mode by mode). New and removed vehicles come as one line of names; when
 two vehicles share a name, their nation follows it. The filters apply: filter by nation, type or *My favorites...* first
@@ -47,10 +71,10 @@ keeps the first lines that fit and says how many are left out; Reddit's holds th
 ## Your game beside the datamine, and the dev server
 
 WTFTD can keep two databases: your installed game's and the community datamine's. With your game as the data source,
-**Compare with the datamine** downloads the datamine (about 1 GB the first time, Git as for the datamine source) and builds
-its newest version apart, in a few minutes; with the datamine as the source, **Read my game too** reads your game's files
-apart. The pair then shows in **Game version**, always your game on the left, with the same tabs. **Update** follows its
-source when it moves, **Remove** frees the space.
+**Compare with the datamine** (at the top of the page) downloads the datamine (about 1 GB the first time, Git as for the
+datamine source) and builds its newest version apart, in a few minutes, its progress on the page; with the datamine as
+the source, **Read my game too** reads your game's files apart. The pair then shows in **Game version**, always your game
+on the left, with the same tabs. **Update** follows its source when it moves, **Remove** frees the space.
 
 With both kept, the **Data** button at the top switches between them at once (see [Settings](Settings)).
 

@@ -1,25 +1,44 @@
-
-**Where:** the cube button of a vehicle (**View in 3D**), **View in 3D** on a weapon in the Weapons tab or on a skin, and
-the **2D / 3D** switch of the [Scenario editor](Scenario-editor). **Prototype.**
+**Where:** the cube button of a vehicle's panel (**View in 3D**), **View in 3D** on a weapon in the Weapons tab and in
+My weapons, on a skin (the vehicle panel's skins, Mods → Skins), and the **2D / 3D** switch of the
+[Scenario editor](Scenario-editor). **Prototype.**
 
 See a vehicle's or a weapon's model with its textures and paint, and a level as a 3D map - read from your own game files.
 
 ## Vehicles and weapons
 
-- **Drag** to turn, **wheel** to zoom.
-- A weapon has its **Position** - *Stowed*, *Deployed* or *In its container* when the game has them - and its **Parts**
-  (body, engine / booster, fins, caps), which can be left out one by one.
-- A vehicle can show one of your skins, and a mod's vehicle shows too, from its own packs ([Mods](Mods)).
-- The model shows at once, and its textures join it (*Textures n/total*).
+The window has the name at the top left and, at the top right, what it's doing: *Reading the model from your game...*,
+then the model's size (*n triangles*). The model shows at once and its textures join it, counted meanwhile
+(*Textures n/total*). A model the app can't read
+says *This model can't be read from your game files.*
 
-![The 3D view of the F-14B](https://raw.githubusercontent.com/wiki/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/images/3d-view.png)
+- The model turns slowly on its own until you touch it. **Drag** to turn, **wheel** to zoom (the hint at the bottom
+  says so).
+- A vehicle can show one of your skins (from its panel or Mods → Skins): the top line then says *skin:* and its name,
+  or that the skin can't be drawn here and the normal paint shows. A mod's vehicle shows too, from its own packs
+  ([Mods](Mods)).
+
+![The 3D view of the F-14B](images/3d-view.png)
+
+A weapon has two more controls under the model, when the game has what they need:
+
+- **Position**: *Stowed*, *Deployed* or *In its container*, when the game has a model for each (fins folded or open,
+  a missile in its tube...). The view keeps its angle when you switch.
+- **Parts**: the weapon's parts (*Body*, *Engine* / booster, *Fins*, *Caps*...), each a button: click one to leave it
+  out, again to bring it back.
+
+| Position | Parts |
+|---|---|
+| ![The Spike ER deployed, its Position switch](images/3d-views-weapon-position.png) | ![The Matra Super 530F, its Parts buttons](images/3d-views-weapon-parts.png) |
 
 ## The real map in 3D
 
-In the scenario editor, the 2D / 3D switch shows the relief of the whole level, air maps included, the ground in its real
-colours, water, buildings, bridges, walls, trees with their leaves, your units as their real models, assets, and the zones
-as volumes. Add, select, move and turn units as on the flat map; **right drag** turns the view, the **wheel** zooms. The
-relief and the ground take a few seconds, the objects of a big level about a minute, and you can work meanwhile.
+In the scenario editor, the **2D / 3D** switch shows the relief of the whole level, air maps included, the ground in its
+real colours, water, buildings, bridges, walls, trees with their leaves, your units as their real models, assets, and the
+zones as volumes. Add, select, move and turn units as on the flat map; **right drag** turns the view, the **wheel**
+zooms. The relief and the ground take a few seconds, the objects of a big level about a minute (*Objects n/total* shows
+meanwhile), and you can work meanwhile.
+
+![The Fulda Gap test drive in 3D in the scenario editor](images/3d-views-map.png)
 
 ## How it works underneath
 
