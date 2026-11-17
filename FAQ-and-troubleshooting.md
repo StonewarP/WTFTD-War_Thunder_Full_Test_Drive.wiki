@@ -54,7 +54,7 @@ Missions: `UserMissions` in the game folder (**Open UserMissions** in My mission
 | The mission isn't in *User missions* | Check that it was created (*Mission created* message) and that **Open UserMissions** opens the folder of the game you start. |
 | The mission loads another vehicle | One custom vehicle per type at a time: the last mission you create defines it. Create your mission again. |
 | *This vehicle isn't in your game data* | Your data is older or newer than the share's: **Settings → Update game data**. |
-| No map background in the editor | No Oodle runtime was found (*None found* in Settings): set one in Settings, or play the scenario once with WTFTD open to capture its map. |
+| No map background in the editor | The level's map isn't in your game files: play the scenario once with WTFTD open to capture its map. |
 | A unit or your start spawns underground | Older air maps have no heightmap: raise its height in the editor, or open the map in 3D once. |
 | The overlay doesn't show | It's off until you turn it on (In flight → My overlay → **Turn on the overlay and alarms**), on Windows and Linux. It hides in the hangar and when the game isn't in front. On Linux, My overlay says what may keep it off the screen: no X display, no compositor, or a Wayland session where a full-screen game stays above it (play in a borderless window). |
 | The overlay says `AIRCRAFT UNKNOWN` | WTFTD couldn't recognise the aircraft and stays silent rather than guess. Restarting the game made the game's instruments page answer again when it was blank. |

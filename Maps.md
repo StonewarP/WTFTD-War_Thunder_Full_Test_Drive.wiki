@@ -104,12 +104,10 @@ Saved variants are listed in Maps → **My maps** (the menu's counter says how m
 ## How it works underneath
 
 The scenarios and their maps come from the game database WTFTD built from the game files. The tactical map pictures are
-read from the game's texture packs (`content/base/res/*.dxp.bin`), which are Oodle-compressed: WTFTD uses the official
-Oodle runtime (`oo2core_<n>_win64.dll` on Windows, `liboo2core*.dylib` on macOS, `liboo2corelinux64.so.<n>` on Linux,
-version 6+) that many other games ship
-(Battlefield, Call of Duty, Cyberpunk…). It finds one in your Steam / Epic / game folders, or you set it in
-[Settings](Settings). Without one, a scenario's map is captured from the game's local page (`localhost:8111`) the first
-time you play it with WTFTD open. Maps show as a small copy, each decoded once.
+read from the game's texture packs (`content/base/res/*.dxp.bin`), which are Oodle-compressed: WTFTD decodes them with
+its own decoder (`wtftd/lzdecode.py`, the Python twin of the 3D views' one), no Oodle runtime needed, on Windows, macOS
+and Linux. A level whose map isn't in your game files is captured from the game's local page (`localhost:8111`) the
+first time you play it with WTFTD open. Maps show as a small copy, each decoded once (up to about 10 s for the biggest).
 
 The map's settings go into the mission WTFTD creates: the time of day and weather into the mission's settings; **Don't
 shoot back** and **Shoot** change the enemy units' fire orders when the mission starts.
@@ -119,8 +117,6 @@ Saved variants are kept in `user/variants.json`.
 ## Limits
 
 - *Map not installed*: the game doesn't have that level's files on this PC.
-- On macOS and Linux few games ship an Oodle runtime (the Windows games run by Proton carry the Windows one, which Linux
-  can't load), so map backgrounds usually come from the capture described above.
 - Bare maps are beta. Ground, air and naval starts were checked in game.
 - A few scenarios pick their spawn or enemies from your vehicle's nation (Mozdok heli / UCAV, Denmark hydrobase): the
   editor shows their default branch.

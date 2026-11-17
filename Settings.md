@@ -5,7 +5,7 @@ without **Save**.
 
 ## Language and theme
 
-![Settings, top: Language, Theme, War Thunder folder, the Steam launch line and the Oodle runtime](images/settings.png)
+![Settings, top: Language, Theme, War Thunder folder and the Steam launch line](images/settings.png)
 
 - **Language**: the app's language: English, Français, Deutsch, Русский, Polski, Español, Português (Brasil),
   Italiano, Čeština, 简体中文, 日本語. Saving another one reloads the page in it. Vehicle, weapon and map names follow the
@@ -23,13 +23,6 @@ without **Save**.
   launch options for War Thunder (Properties, General, Launch options). **Copy** puts it in the clipboard. Steam then
   starts the game and WTFTD with it (or brings the running one forward), and still counts your play time. Empty the field
   in Steam to stop. See [Install and first launch](Install-and-first-launch#the-app-window).
-
-## Oodle runtime
-
-- **Oodle runtime (map backgrounds)**: the game's tactical maps are Oodle-compressed. WTFTD reads them with an
-  `oo2core_<n>_win64.dll` (Windows), `liboo2core*.dylib` (macOS) or `liboo2corelinux64.so.<n>` (Linux) found in your other
-  games (Steam / Epic folders). Leave it empty for automatic: *Found: …* or *None found* shows the result. A file you set
-  must have one of those names. See [Maps](Maps#how-it-works-underneath).
 
 ## Game data
 
