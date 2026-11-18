@@ -38,7 +38,10 @@ use. *Over capacity* warns when the total is above what the gun holds: the game 
 *Belts are matched to gun groups in order (best effort).* Each gun (or group of identical guns, `5 guns`) gets:
 
 - the **belt** list, with the game's belt icons drawn as the hangar draws them; *Default* is the gun's default belt;
-- the penetration of the chosen belt by distance, fragments included.
+- the penetration of the chosen belt by distance, fragments included;
+- **Replace with** (aircraft and helicopters, with [custom vehicles](Custom-vehicles) on): the aircraft's own gun by
+  default, or any aircraft gun of the game in its place (an MG 151/20 by an NS-23). Both guns of a pair change, and the
+  new one fires its own default belt (*The new gun fires its own default belt.*).
 
 **Flares / chaff split**: for countermeasure launchers that take both, choose how many **Flare** and **Chaff** with the
 two boxes or the slider; the sum is the launcher's capacity, like the game's countermeasure slider. Counts move by the
@@ -75,5 +78,10 @@ they follow game updates.
   one to its real load (8 Aster-30 per SAMP/T launcher).
 - A gun replaced by another weapon in [Modifications](Modifications) drops the shells picked here: they were the old
   gun's.
+- **Replace with** on aircraft only offers itself for guns listed on the aircraft itself with more than one belt (the
+  ones this step shows): a modern jet's gun declared by its weapon slots (Rafale, Eurofighter), or a gun with a single
+  belt, keeps its own. Not checked in game yet.
+- A gun with only one belt in the game's files has nothing to choose: the Rafale's 30 mm, for one, fires a single
+  SAP-HEI round with no tracer, in the game as here.
 - Penetration was compared with the official wiki's tables, never with the game itself; ship, boat and helicopter guns
   were never compared with anything.

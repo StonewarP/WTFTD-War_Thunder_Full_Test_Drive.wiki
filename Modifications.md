@@ -51,7 +51,7 @@ One group per gun of the vehicle, named after it (`×5` for five identical guns)
 - **Turret traverse** and **Gun elevation speed** (°/s);
 - **Ammo capacity** (rounds);
 - **Reload** (s) for ground vehicles, **Time between shots** (s) for the others;
-- **Replace with** (not on aircraft): another weapon of a ground vehicle or a ship in place of this gun - any of their
+- **Replace with** (aircraft: in [Ammunition](Ammunition)): another weapon of a ground vehicle or a ship in place of this gun - any of their
   guns, missile and rocket launchers. The shells picked in [Ammunition](Ammunition) were the old gun's, so the mission
   drops them;
 - **Shell to edit** picks one of the gun's shells (`● n` shows how many of its values you changed), then its values:

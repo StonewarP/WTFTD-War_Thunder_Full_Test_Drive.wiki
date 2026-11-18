@@ -80,6 +80,10 @@ saved as a variant of your own. On the Mods tab, a dropped `.zip` goes to [Mods]
 Good to know:
 
 - Imported again, a mission replaces its entries; another mission under the same file name is kept apart.
+- A mission without a player vehicle of its own (a PvE mission where each player brings their own) gets a start of
+  WTFTD's: in the first zone named for a spawn, else beside the first unit of the player's side. Only its map comes in,
+  in My maps (*{name} has no player vehicle of its own: pick yours, then Create mission.*); the map editor moves the
+  start. Not checked in game yet.
 - When the mission gives unlimited ammo, its vehicle in My vehicles gets the game's normal load (a mission may set
   only a few shells, refilled by its own rules).
 - A mission on a map the game doesn't have (a terrain of its own, shipped beside it) is refused: WTFTD can't

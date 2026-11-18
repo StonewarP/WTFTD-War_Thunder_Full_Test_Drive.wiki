@@ -103,6 +103,7 @@ Select a unit to set:
   - **Escorts me** (allies): *Follows you around and engages enemies on its way*;
   - **Route**: follows points you draw ([below](#routes)).
 - **Wave** and **After the last wave** (enemies, [below](#waves-of-enemies)).
+- **AI shooting**: how this unit shoots ([below](#how-ai-units-shoot)).
 - **Altitude (above sea level)** (aircraft, with **Speed (km/h)** for added ones), or **Height (m)** (ground units added
   or moved), with the ground's height under it and **Put on the ground**.
 - **Vehicle**:
@@ -176,6 +177,19 @@ when the one before is destroyed, with a *Wave {n}* message on screen. **After t
 **First wave again**. The *Targets come back* cheat leaves waves alone, since a wave only ends when it is destroyed. The
 map shows each unit's wave number on its marker.
 
+## How AI units shoot
+
+**AI shooting** sets how an AI unit fires, with the values the game's own missions use. With nothing selected it is
+**AI shooting (whole map)**: every AI unit of the map, allies and the templates' units too; selected, a unit gets its
+own, which wins over the map's. Each value left empty keeps the game's own:
+
+- **Accuracy (0-1)** and **Fire rate (0-1)**: the game's missions mostly make units weaker this way (accuracy 0.1);
+- **Changes target every (s)** (the game's missions: 5 s);
+- **Time to find its aim (s)** (the game's missions: 10 s);
+- **Fires only at what it sees**: **Game's**, **Yes** or **No**.
+
+The settings are given at the mission's start, and again to a wave when it comes in.
+
 ## Assets
 
 ![An asset: side, heading and the asset list searched for "camp"](images/scenario-editor-assets.png)
@@ -221,7 +235,8 @@ and into a saved variant ([My maps](Maps#my-maps)).
 
 - Checked in game: your start (air and ground, no jump, after a crash too), moved zones, template units given another
   vehicle, *Attacks* on template units, *Hunts me* for added and template aircraft, AI loadouts.
-- **Not checked in game yet**: **routes**, **waves**, **assets**, the non-playable units and objects (S-300, carriers,
+- **Not checked in game yet**: **routes**, **waves**, **assets**, **AI shooting** (template units the game's scripts
+  bring in later may not keep it), the non-playable units and objects (S-300, carriers,
   trains, AA guns, infantry…).
 - Assets: about 40 of the 500 have nothing to show on the 3D map and keep their marker; their trees have no leaves; a very
   large one (an airfield holds up to 5,000 objects) may slow the view. Their side, enemy by default, may make them targets in
