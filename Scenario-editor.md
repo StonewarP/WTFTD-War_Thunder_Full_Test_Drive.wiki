@@ -188,7 +188,8 @@ own, which wins over the map's. Each value left empty keeps the game's own:
 - **Time to find its aim (s)** (the game's missions: 10 s);
 - **Fires only at what it sees**: **Game's**, **Yes** or **No**.
 
-The settings are given at the mission's start, and again to a wave when it comes in.
+The settings are given at the mission's start, and again to a wave when it comes in. A unit fires only at what it can
+see: one behind a rise (a firing range's berm) stays silent, whatever its settings.
 
 ## Assets
 
@@ -234,9 +235,10 @@ and into a saved variant ([My maps](Maps#my-maps)).
 ## Limits and what's checked in game
 
 - Checked in game: your start (air and ground, no jump, after a crash too), moved zones, template units given another
-  vehicle, *Attacks* on template units, *Hunts me* for added and template aircraft, AI loadouts.
-- **Not checked in game yet**: **routes**, **waves**, **assets**, **AI shooting** (template units the game's scripts
-  bring in later may not keep it), the non-playable units and objects (S-300, carriers,
+  vehicle, *Attacks* on template units, *Hunts me* for added and template aircraft, AI loadouts, **AI shooting**'s
+  accuracy (the map's and a unit's: at 0 they miss, at 1 they hit).
+- **Not checked in game yet**: **routes**, **waves**, **assets**, **AI shooting**'s other values (and template units the
+  game's scripts bring in later may not keep it), the non-playable units and objects (S-300, carriers,
   trains, AA guns, infantry…).
 - Assets: about 40 of the 500 have nothing to show on the 3D map and keep their marker; their trees have no leaves; a very
   large one (an airfield holds up to 5,000 objects) may slow the view. Their side, enemy by default, may make them targets in

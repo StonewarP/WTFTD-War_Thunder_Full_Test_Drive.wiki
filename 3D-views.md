@@ -30,6 +30,24 @@ A weapon has two more controls under the model, when the game has what they need
 |---|---|
 | ![The Spike ER deployed, its Position switch](images/3d-views-weapon-position.png) | ![The Matra Super 530F, its Parts buttons](images/3d-views-weapon-parts.png) |
 
+## Radars and warners
+
+A vehicle with a radar, a radar warning receiver or a missile warner shows what they cover round its model, and a bar
+under it lists them, a line each: what it is (radar, search or tracking radar, IRST, passive receiver (ESM), radar
+warning receiver, missile warning), then its name and range, its colours, and a radar's scan zones.
+
+- **The name** is a button: click it to show or hide what it covers. The first radar and the warners show at once.
+- A radar draws two volumes from the aircraft's nose (from the middle of a tank or a ship): pale blue, how far its
+  antenna turns (*Antenna travel*); green, the zone one of its search modes sweeps (*Scan zone*), picked from the
+  buttons at the end of its line by its size (*120° × 6°*: width by height; a radar with one shows it as text). The
+  widest shows first.
+- A missile warner draws its sensors in orange round the vehicle: the Rafale's SPECTRA has two of 180° that see all
+  round, the F-111A's AN/AAR-32 one of 140° × 90° that only watches behind.
+- A radar warning receiver draws its sectors in violet, a little wider than the missile warner's: two halves for most
+  western ones, ten slices plus the top and the bottom for the MiG-29's SPO-15.
+- *Ranges not to scale*: a radar's 60 km would hide a 15 m aircraft, so the volumes all have one length. Only the angles
+  are the game's.
+
 ## The real map in 3D
 
 In the scenario editor, the **2D / 3D** switch shows the relief of the whole level, air maps included, the ground in its
@@ -45,7 +63,9 @@ meanwhile), and you can work meanwhile.
 The 3D views read your own game on your PC: models from its `.grp` packs, textures from its `.dxp.bin` packs, materials
 from `dynModelDesc.bin` and `riDesc.bin` (a mod's model carries its own), levels from `levels/<map>.bin`, assets from `aces.vromfs.bin`. The local server
 only finds them; the page decodes them with its own decoder (`web/lzdecode.js`, a port of an MIT-licensed decoder) instead
-of the Oodle runtime. The app lists the game's models and textures in the background when it starts, so the first view has
+of the Oodle runtime. What a radar or a warner covers comes from the game's sensor files
+(`gamedata/sensors`), read with the rest of the data: each search mode's width and bars, the antenna's limits, each
+warner's sectors. The app lists the game's models and textures in the background when it starts, so the first view has
 nothing to wait for.
 
 **Nothing of the game's files is stored, nothing can be exported, and no model or texture is in this project.** They
@@ -57,6 +77,8 @@ WTFTD's cache on your PC.
 - They need the game on this PC, whichever data source you chose, and Python 3.14+ (the packaged apps have it).
 - The paint is an approximation: the game's shaders are private.
 - Tracks and wheels stay at rest, and weapons don't show on pylons.
+- A radar's volumes start at the aircraft's nose, or a ground vehicle's middle, not at the radar itself: an Apache's
+  mast radar shows at its nose. A radar and an IRST in one file share one antenna travel.
 - On the map, the ground stays soft up close (the game's detail layers and grass aren't drawn), and some levels' colours
   look mottled without them.
 - About 40 of the 500 assets have nothing to show on the 3D map and keep their marker; an asset's trees have no leaves; a

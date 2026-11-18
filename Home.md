@@ -69,6 +69,7 @@ The top bar also has:
 
 **Vehicles and setups**
 - [Vehicles and research trees](Vehicles-and-research-trees)
+- [Best vehicles](Best-vehicles)
 - [Setups and sharing](Setups-and-sharing)
 - [Loadouts and pylons](Loadouts-and-pylons)
 - [Ammunition](Ammunition)

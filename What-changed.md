@@ -23,7 +23,13 @@ it concerns:
   weapon's file: drag (`dragCx`, `CxK`), seeker field of view, fuse delay and arming distance, thrust, burn time and mass
   after burn of each stage, and the rest of its numbers and switches. The best known have a name; the others show where
   they are in the file (`gateWidth · guidance › opticalSeeker`), and hovering one shows its full path;
-- **Maps and scenarios**.
+- **Maps and scenarios**;
+- **All game files**: every value that moved in the game files WTFTD reads (vehicles, flight models, weapons, maps,
+  missions, economy, translations), from the next game update on. One row per file, its values under the file's own
+  names (`Mass › MaxFuelMass0  5620 → 7570`); a file that is a vehicle's links to it. A new or removed file is one line, a
+  language table gives its texts by id (the English one, or a translation that moved alone), any other text file its
+  lines. This tab is where a change the other tabs don't compare shows: 2.61.0.24's automatic flap limits on the Su-27
+  family (`flapsLimByIas`), a cockpit light, an unlock. A major update gives some 80,000 values in about 3,000 files.
 
 ![The battle ratings of the 2.59.0.100 → 2.61.0.9 update](images/what-changed-battle-ratings.png)
 
@@ -95,7 +101,10 @@ and the page doesn't offer to download what your game already is. Going back to 
 ## How it works underneath
 
 Each time the game data is rebuilt for a new game version, WTFTD compares the old database with the new one on your PC and
-keeps the result, because old versions can't be rebuilt later. For the weapons it also keeps every value of their files
+keeps the result, because old versions can't be rebuilt later. Just before, while it unpacks the new game files beside
+the old ones, it compares them file by file for **All game files**; with the datamine as the source, it copies aside the
+files the datamine's update replaces and compares those. Each patch's file changes are kept in `user/patches/<versions>.json`
+(a few MB for a major update), loaded only when the patch is opened. For the weapons it also keeps every value of their files
 in `data/weapon_values.json` (about 3 MB; how they look and sound left out), to compare them at the next patch. The last 30 patches are kept in `user/patches.json`, so a
 rebuild or removing the cache leaves them; Uninstall's *Your settings and library* removes them.
 
@@ -109,8 +118,12 @@ history are never touched by it, and its comparison isn't kept in the history.
 - The weapons' file values (drag, seeker, fuses, thrust...) are kept from WTFTD 0.25.3 on: the first patch they show for
   is the one after your data was rebuilt with it.
 - Going back to an older version after changing the data source is marked as such (*went back*), not shown as a patch.
-- An update that moved nothing the page compares is listed all the same, marked *no change compared*: it changed what
-  WTFTD doesn't compare, such as names, smoke screens, gun depression or sensor settings.
+- An update that moved nothing the other tabs compare is listed all the same, marked *no change compared*: what it changed
+  shows in **All game files**.
+- **All game files** covers the files WTFTD unpacks (vehicles, weapons, sensors, damage models, maps, missions, economy
+  and unlocks, translations), not the interface's scripts, sounds, models or textures. A fix in the game's code or made on
+  Gaijin's servers changes no file, so a line of the official notes can have nothing here. The values keep the files' own
+  names, untranslated. *Copy for Reddit / Discord* leaves this tab out.
 - When WTFTD itself was updated between two versions, a value it now reads differently can show too; the page says so.
 - Checked on real data built one version after the other; a live game update is still on the
   [in-game checklist](https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/blob/main/docs/ingame-checklist.md).
