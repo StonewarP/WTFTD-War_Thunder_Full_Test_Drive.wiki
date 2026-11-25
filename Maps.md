@@ -71,6 +71,8 @@ targets, enemies, time and weather.*
 - **Time of day**: **As scenario**, **Day**, **Morning**, **Noon**, **Evening**, **Dusk**, **Dawn**, **Night**.
 - **Weather**: **As scenario**, **Clear**, **Good**, **Hazy**, **Thin clouds**, **Cloudy**, **Cloudy & windy**,
   **Overcast**, **Poor**, **Rain**, **Thunderstorm**, **Fog**.
+- **Ticket loss** (ground battle maps only): **As the game**, **Slow**, **Very slow**, **None**. See
+  [Ground battle maps](Ground-battle-maps).
 
 Where and how you start (ground or air, altitude, speed, heading) is set on the map itself: **Edit on the map → You**
 ([Scenario editor](Scenario-editor#your-start-you)).

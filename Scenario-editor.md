@@ -97,7 +97,10 @@ Select a unit to set:
 - **Count** (1 to 12): vehicles in the unit.
 - **Fire**: **As scenario** (the scenario's own units), **Attacks**, **Returns fire** or **Never shoots**.
 - **Movement**:
-  - **As scenario** (the scenario's units) or **Free (AI)** (added units): left to the game's AI;
+  - **As scenario** (the scenario's units) or **Free (AI)** (added units): left to the game's AI. On a
+    [ground battle map](Ground-battle-maps) an added tank drives to the nearest capture zone at its top speed (or the
+    **Speed** you set), finding its way round buildings and slowing down to stop in the zone, then on to the nearest zone
+    its side doesn't hold, and stays once its side holds all three. Elsewhere it stays where it is: give it a **Route**;
   - **Stays still** (not aircraft): frozen in place;
   - **Hunts me** (enemies): comes after you;
   - **Escorts me** (allies): *Follows you around and engages enemies on its way*;
@@ -227,7 +230,11 @@ level about a minute (*Reading the map's objects...*, then *Objects {n}/{total}*
 The editor reads the scenario's own mission from the game database and follows its scripts across its whole import chain,
 to show units where they really appear. Your changes are written into the mission WTFTD creates: units, their orders
 (attack, hunt, escort, routes) and mission triggers that keep them (hunting orders repeated every 10 seconds, template
-units made to attack every 3 seconds, each wave brought 5 seconds after the one before is destroyed). The game's templates
+units made to attack every 3 seconds, each wave brought 5 seconds after the one before is destroyed). A **Free (AI)**
+tank on a ground battle map gets a route to its nearest zone and, for each zone, a trigger that looks every 5 seconds
+whether it is there and its side holds it, then gives it the route to the next zone its side doesn't hold
+(`unitSetRoute`). Tanks you add collide with you and don't drive through walls when stuck (`ignoreCollisions`,
+`ignoresObstaclesAfterTime`, `movementTraceRI`). The game's templates
 keep their own scripts; units of a template the scenario imports directly are declared by the mission itself when you
 change one. Heights come from the level's heightmap (`levels/<map>.bin`). Your edits go with the mission's map (whatever the vehicle),
 and into a saved variant ([My maps](Maps#my-maps)).
@@ -236,7 +243,8 @@ and into a saved variant ([My maps](Maps#my-maps)).
 
 - Checked in game: your start (air and ground, no jump, after a crash too), moved zones, template units given another
   vehicle, *Attacks* on template units, *Hunts me* for added and template aircraft, AI loadouts, **AI shooting**'s
-  accuracy (the map's and a unit's: at 0 they miss, at 1 they hit).
+  accuracy (the map's and a unit's: at 0 they miss, at 1 they hit), **Free (AI)** tanks on a ground battle map (to their
+  zone, on to the next one, round the walls, solid).
 - **Not checked in game yet**: **routes**, **waves**, **assets**, **AI shooting**'s other values (and template units the
   game's scripts bring in later may not keep it), the non-playable units and objects (S-300, carriers,
   trains, AA guns, infantry…).
