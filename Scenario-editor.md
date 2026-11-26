@@ -22,6 +22,9 @@ place the game's own set pieces, and set your start. On the flat tactical map, o
   - **Zones**: shows the scenario's zones ([below](#zones)).
   - **2D / 3D**: the flat map or the real level in 3D ([below](#the-real-map-in-3d-prototype)).
   - **Scenery**: shows or hides the scenario's scenery and objects (grey markers).
+  - **Placeholders** (with their number, only on a map that has some): shows or hides the places a multiplayer mission
+    keeps for its players (each brings their own vehicle; the game marks them `dummy_plane`) and the game's other dummy
+    objects. Hidden by default and not editable: nothing appears there in a solo mission.
   - **Paste** (after a copy): the copied units follow the pointer until a click drops them (Esc cancels).
   - **Reset**: takes every change out (Cancel still brings them back).
 - **Side panel**: the selected unit's settings (or, with nothing selected, a hint and [Vehicles by BR](#vehicles-by-br)),
