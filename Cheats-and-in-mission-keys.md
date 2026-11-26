@@ -17,7 +17,7 @@ Each cheat is a switch with what it does under its name. Some only show for some
 | **No reload** | Instant rearm, and near-instant reload on every gun. Gun reload needs custom vehicles; without them only the rearm is instant. |
 | **Unlimited fuel** | Fuel never runs out (it overrides the Fuel step). |
 | **No collisions** | Your vehicle ignores collisions (experimental). |
-| **Targets come back** | Destroyed targets of the scenario and the ones added in the map editor are repaired and brought back every 20 s. Enemy waves aren't: a wave only ends when its units are destroyed. |
+| **Targets come back** | Destroyed targets of the scenario are repaired and brought back every 20 s, where they are. Enemy tanks added in the map editor come back at their start 20 s after being destroyed (their own **When destroyed** setting wins). Enemy waves aren't: a wave only ends when its units are destroyed. |
 | **In-mission keys** | Switch options while you play, see below. |
 
 Without custom vehicles, the cheats that need them say *(Needs custom vehicles.)*, and **No reload** says only the rearm

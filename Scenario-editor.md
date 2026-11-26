@@ -109,6 +109,9 @@ Select a unit to set:
   - **Escorts me** (allies): *Follows you around and engages enemies on its way*;
   - **Route**: follows points you draw ([below](#routes)).
 - **Wave** and **After the last wave** (enemies, [below](#waves-of-enemies)).
+- **When destroyed** (added tanks, enemies and allies, not in a wave): **Stays destroyed** or **Comes back at its start**,
+  with **After (s)**, the delay (20 s by default). It reappears where it started and drives its route again (to the
+  zones on a ground battle map, or the one you drew). Works on several tanks selected at once.
 - **AI shooting**: how this unit shoots ([below](#how-ai-units-shoot)).
 - **Altitude (above sea level)** (aircraft, with **Speed (km/h)** for added ones), or **Height (m)** (ground units added
   or moved), with the ground's height under it and **Put on the ground**.
@@ -236,8 +239,10 @@ to show units where they really appear. Your changes are written into the missio
 units made to attack every 3 seconds, each wave brought 5 seconds after the one before is destroyed). A **Free (AI)**
 tank on a ground battle map gets a route to its nearest zone and, for each zone, a trigger that looks every 5 seconds
 whether it is there and its side holds it, then gives it the route to the next zone its side doesn't hold
-(`unitSetRoute`). Tanks you add collide with you and don't drive through walls when stuck (`ignoreCollisions`,
-`ignoresObstaclesAfterTime`, `movementTraceRI`). The game's templates
+(`unitSetRoute`). Tanks you add collide with you, see walls and crush what they can (`ignoreCollisions`,
+`ignoresObstaclesAfterTime`, `movementTraceRI`, `destroyRIByCollision`), sent again every 3 seconds because the battle
+undoes them. A tank coming back is brought by `unitRespawn` into a zone at its start, and its route is given back 1 s
+later with `unitSetRoute` (the game doesn't drive a respawned unit's route again). The game's templates
 keep their own scripts; units of a template the scenario imports directly are declared by the mission itself when you
 change one. Heights come from the level's heightmap (`levels/<map>.bin`). Your edits go with the mission's map (whatever the vehicle),
 and into a saved variant ([My maps](Maps#my-maps)).

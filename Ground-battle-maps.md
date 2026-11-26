@@ -17,7 +17,8 @@ zones**, with tickets.
 3. **Edit on the map** shows the capture zones (*Zone A*, *Zone B*, *Zone C*), the other side's spawn (*Enemy spawn*)
    and the *Battle area*. Add enemies or allies there as on any map ([Scenario editor](Scenario-editor)).
 4. Tanks you add on **Free (AI)** drive to the nearest zone and take it, then go on to the nearest zone their side
-   doesn't hold, and stay once their side holds all three ([Scenario editor](Scenario-editor)).
+   doesn't hold, and stay once their side holds all three. With tanks on both sides they also fight each other. Set
+   **When destroyed** to *Comes back at its start* to have them come back after a delay ([Scenario editor](Scenario-editor)).
 5. **Choose** the variant (or **Save…** your edited one, see [My maps](Maps#my-maps)) and **Create mission**.
 
 ![A ground battle map's window: Poland, side A and B, layout 2, for ground vehicles, helicopters and aircraft, with a saved variant](images/ground-battle-map-window.png)
@@ -29,14 +30,16 @@ ground battle map has one more, **Ticket loss**: how fast a side loses its ticke
 
 - **As the game**: the game's own rate, about a quarter of the tickets a minute.
 - **Slow** and **Very slow**: a half and a quarter of it.
-- **None**: no tickets at all, no ticket bar; the zones are still taken.
+- **None**: both sides' tickets are topped up every 5 seconds, so the battle doesn't end on tickets.
 
 ## In game
 
 - Each zone shows its letter on screen, its outline on the map and its circle on the ground. It starts neutral, turns
   to the side holding it (yours blue, the enemy's red) and is announced when taken.
 - Your side and the enemy's each have a ticket bar. The side holding fewer zones loses tickets; at 0 it loses the battle.
-- When one side holds all three zones, the battle ends about 30 seconds later, even with **Ticket loss** on **None**.
+  With **As the game**, that's about 2 minutes after one side holds more zones than the other, whatever the number of
+  tickets.
+- When one side holds all three zones, the battle ends about 30 seconds later.
 
 ## How it works underneath
 
@@ -46,16 +49,21 @@ the chosen side's spawn, facing the zones; the mission holds only you and the un
 In a tank, the mission marks the three zones as capture zones the way the game's tank Domination does
 (`missionMarkAsCaptureZone`, neutral, no airfield announcement, the game's `capture_zone_circle` on the ground) and turns on
 the game's capture and tickets (`gt_mp_capture`, `gt_mp_tickets`), as its own solo tank mission does. **Ticket loss**
-sets the zones' penalty (`ctaCaptureZoneDominationPenalty`, 28 in the game's rules); **None** turns tickets off.
+sets the zones' penalty (`ctaCaptureZoneDominationPenalty`, 28 in the game's rules); **None** gives both sides +5 % every
+5 seconds (`gameMPChangeScore`, as the game's own missions give tickets back). Free (AI) tanks of both sides are told
+to attack each other every 10 seconds (`unitAttackTarget`), as the game's solo missions order their AI tanks: on their
+own they leave other AI alone.
 
 ## Limits
 
 - No AI of its own: the battle holds only the units you add.
 - Capture zones and tickets only in a tank: in an aircraft or a helicopter the zones would only cost you tickets.
-- **Slow** and **Very slow**: the bar did drop more slowly in game, but even with the penalty at 0 it kept dropping, so
-  their effect is unsure. **None** is the sure way to keep playing.
+- **Slow** and **Very slow** barely change when the battle ends (in game, 117 seconds with Very slow instead of 130):
+  use **None** to keep playing.
 - The number of tickets can't be set: the game takes a share of them a minute, so more tickets don't make a longer
   battle.
 - Checked in game (Abandoned Factory, side A): the zones, their circles and announcement, capture by you and by AI tanks,
-  the ticket bar, **None**, the end 30 seconds after all three zones are taken.
+  the ticket bar, **None** keeping the battle going, AI tanks fighting each other and coming back, the end 30 seconds
+  after all three zones are taken.
+- Wheeled vehicles on **Free (AI)** were seen going in circles from the start on the Falklands (issue #30): under study.
 - **Not checked in game yet**: the other maps and layouts, side B, and an aircraft and a helicopter on the same map.
