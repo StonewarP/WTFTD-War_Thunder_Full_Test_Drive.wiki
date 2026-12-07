@@ -137,8 +137,7 @@ Gaijin's launcher in `~/WarThunder`; elsewhere, set its folder in [Settings](Set
 
 ## Run from source
 
-Needs Python 3.10+ and no extra package (standard library only). Reading the installed game instead of the datamine,
-and the [3D views](3D-views), need Python 3.14+.
+Needs Python 3.14+ and no extra package (standard library only).
 
 ```bash
 git clone https://github.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive.git
