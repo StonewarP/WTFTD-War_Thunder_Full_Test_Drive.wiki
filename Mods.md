@@ -78,11 +78,13 @@ The game finds a skin by the vehicle's name. Your vehicle is a [custom vehicle](
 vehicle you own (the M2A4 for tanks), so WTFTD adds to the skin's folder a copy of its `.blk` named after the host
 (`us_m2a4.blk`, marked as WTFTD's). **Remove custom vehicle files** in [Settings](Settings#custom-vehicles) takes it
 away; a file of that name that isn't WTFTD's is never touched. An aircraft or a helicopter made with **New custom
-aircraft** (the default) is named `wtftd_<id>`: the copy of the `.blk` takes that name.
+aircraft** (the default) is named `wtftd_<id>`: the copy of the `.blk` takes that name. So is an AI aircraft you give
+weapons of its own (`wtftd_<id>_ai1`...): its skin gets the same copy.
 
 The game reads the skins when it starts and when it comes back to the hangar after a mission. So the first time you
 put a skin on your own vehicle, it may not show yet: come back to the hangar and start the mission again. Checked in
-game on the T-90A (yours and an AI's) and the F-15A (yours, after one pass through the hangar, and an AI's).
+game on the T-90A (yours and an AI's) and the F-15A (yours, an AI's, and an armed AI's, after one pass through the
+hangar).
 
 ![The Skins block of a vehicle's panel](images/mods-panel-skins.png)
 
