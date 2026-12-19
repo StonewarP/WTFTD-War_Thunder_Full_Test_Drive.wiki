@@ -60,6 +60,12 @@ the mission with *No host vehicle set for …*.
 - Missions and custom vehicles are local: they can't be played together online (custom battles and co-op use Gaijin's
   servers and the official vehicle files).
 - With the *Host vehicle* method, aircraft were seen loading as the real host aircraft instead: keep the default.
+- **A tank gets none of its modifications in the mission** (checked in game on the T-90A, 0.36.1): the game loads the
+  copy as its host and fits nothing, whatever the mission asks. With **All modifications unlocked**, WTFTD writes the
+  tank's thermal sight into the copy as its own equipment, so it's there. Still missing: a laser rangefinder that is a
+  modification (you get the crew's slower ranging), the other modifications' gains (engine, traverse...), and the shell
+  icons at the bottom of the HUD, which the game reads from the host. Not tested yet: a host you own with its laser
+  rangefinder unlocked may bring its own.
 - Turning custom vehicles off: the game only opens missions with vehicles you own, aircraft use the official presets, and
   Modifications, custom pylons, saved loadouts, My weapons and the custom-vehicle cheats are gone.
 - On macOS, the game may reset its `content` folder at launch: not checked.
