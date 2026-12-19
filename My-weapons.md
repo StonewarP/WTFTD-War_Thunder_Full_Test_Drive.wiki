@@ -11,6 +11,10 @@ Each weapon shows its name (☢ for a nuclear charge), **Based on** the game's w
 (*Max G 30 → 100 G*, *+2 advanced* for the Advanced tab's values).
 
 - **Edit** opens it in the editor again.
+- The share icon shares it as a code or a `.wtftd` file; **Share all**, at the top, shares the whole list
+  ([Setups and sharing](Setups-and-sharing#share-and-import)).
+- **Import**, at the top, takes the weapons a friend shared: they go at the top of the list. A weapon your game's
+  data doesn't have isn't imported (update the game data in Settings).
 - The bin deletes it at once.
 
 ## Make a weapon

@@ -19,6 +19,8 @@ zones**, with tickets.
 4. Tanks you add on **Free (AI)** drive to the nearest zone and take it, then go on to the nearest zone their side
    doesn't hold, and stay once their side holds all three. With tanks on both sides they also fight each other. Set
    **When destroyed** to *Comes back at its start* to have them come back after a delay ([Scenario editor](Scenario-editor)).
+   **Fill with AI**, in the editor's panel with nothing selected, puts allies and enemies on each side's multiplayer
+   spawns in one click ([Fill with AI](Scenario-editor#fill-with-ai)).
 5. **Choose** the variant (or **Save…** your edited one, see [My maps](Maps#my-maps)) and **Create mission**.
 
 ![A ground battle map's window: Poland, side A and B, layout 2, for ground vehicles, helicopters and aircraft, with a saved variant](images/ground-battle-map-window.png)
@@ -31,6 +33,12 @@ ground battle map has one more, **Ticket loss**: how fast a side loses its ticke
 - **As the game**: the game's own rate, about a quarter of the tickets a minute.
 - **Slow** and **Very slow**: a half and a quarter of it.
 - **None**: both sides' tickets are topped up every 5 seconds, so the battle doesn't end on tickets.
+
+And **AI routes**, the way Free (AI) tanks find to the zones:
+
+- **Drawn round buildings** (the default): WTFTD draws each tank's route from the map's own navigation data, round
+  buildings and walls, slowing down before sharp corners. Each tank stops at a spot of its own in the zone, then goes on.
+- **Game's pathfinder**: the game finds the way as they drive. Wheeled vehicles may go round in circles with it.
 
 ## In game
 
@@ -54,9 +62,14 @@ sets the zones' penalty (`ctaCaptureZoneDominationPenalty`, 28 in the game's rul
 to attack each other every 10 seconds (`unitAttackTarget`), as the game's solo missions order their AI tanks: on their
 own they leave other AI alone.
 
+With **Drawn round buildings**, WTFTD reads the level's navigation mesh (the game's own pathfinder data, in the level
+file), finds each route on it (A* and a funnel, corners moved 4 m off the walls) and gives it to the tank as straight
+waypoints, slower before turns over 30 and 60 degrees. Each tank gets a spot of its own 10 to 26 m from a zone's
+centre, and its next route once per stay in the zone.
+
 ## Limits
 
-- No AI of its own: the battle holds only the units you add.
+- No AI of its own: the battle holds only the units you add, by hand or with **Fill with AI**.
 - Capture zones and tickets only in a tank: in an aircraft or a helicopter the zones would only cost you tickets.
 - **Slow** and **Very slow** barely change when the battle ends (in game, 117 seconds with Very slow instead of 130):
   use **None** to keep playing.
@@ -64,6 +77,8 @@ own they leave other AI alone.
   battle.
 - Checked in game (Abandoned Factory, side A): the zones, their circles and announcement, capture by you and by AI tanks,
   the ticket bar, **None** keeping the battle going, AI tanks fighting each other and coming back, the end 30 seconds
-  after all three zones are taken.
-- Wheeled vehicles on **Free (AI)** were seen going in circles from the start on the Falklands (issue #30): under study.
+  after all three zones are taken, routes round the buildings (Puma, Centauro, BMP-1, Pz.IV, no circling), **Fill with
+  AI** 7 v 8 at 30 m spacing.
+- The navigation data counts a fence as a wall even when it breaks: some routes take a detour.
+- **Game's pathfinder** isn't checked in game since the routes are drawn (with it, wheeled vehicles circled, issue #30).
 - **Not checked in game yet**: the other maps and layouts, side B, and an aircraft and a helicopter on the same map.

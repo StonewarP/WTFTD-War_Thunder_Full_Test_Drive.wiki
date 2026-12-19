@@ -13,7 +13,8 @@ loadout gets a column of its own. In the side panel, click **Loadout** to open t
 
 The loadout grid is laid out like the game's: **rows are the official presets, columns the pylons**, with the weapons'
 game icons. Click a row to use it (the row turns gold, and the step's summary shows its name). Hover a cell to read
-what it carries.
+what it carries, with the [Weapons](Weapons) page's values for each weapon (its guidance, badges and the columns of its
+kind), and the radar cross-section it adds when the game gives one (*+0.05 m² to the RCS*, the F-35's external stores).
 
 Aircraft that only have the game's fixed presets (most low-BR aircraft) show them as a grid laid out like the hangar
 (13 columns, heaviest weapons in the middle). Preset names read like the game's (`SC50 ×4`).

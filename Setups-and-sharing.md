@@ -43,12 +43,12 @@ map's settings (enemies, time, weather) and editor changes belong to the map var
 ## Share and import
 
 1. Click **Share**: the share icon of the vehicle panel, or of a row of My vehicles, My maps, My missions (saved or
-   created) or Challenges.
-2. The **Share** window says what it holds (*Vehicle*, *Map*, *Mission* or *Challenge*, and its name). **Copy code**
+   created), My weapons (or its **Share all**) or Challenges.
+2. The **Share** window says what it holds (*Vehicle*, *Map*, *Mission*, *Weapon* or *Challenge*, and its name). **Copy code**
    copies a short code to send, **Save as file** saves a `.wtftd` file in your Downloads folder.
 3. Your friend clicks **Import** in WTFTD (My vehicles, My maps or My missions) and pastes the code, then **Import**; or
    **Open a file...**; or drops the `.wtftd` file on the window.
-4. It lands in the right tab, which opens: My vehicles, My maps, My missions or Challenges. A message says
+4. It lands in the right tab, which opens: My vehicles, My maps, My missions, My weapons or Challenges. A message says
    *Imported:* with its name and where to find it. They check it, then **Create mission**.
 
 | Share | Import |

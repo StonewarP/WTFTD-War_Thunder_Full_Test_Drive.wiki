@@ -87,6 +87,10 @@ The top of the panel has:
 - a line when it changed in the latest game patch (*Changed in* ...: a click shows it in [What changed](What-changed));
 - its installed skins, each with **View in 3D** and its folder ([Mods](Mods));
 - **Breaking limits** for aircraft and helicopters ([below](#breaking-limits));
+- **Signatures** (the aircraft and helicopters the game gives them to, 137): **Radar**, the multiplier the game applies
+  to its radar cross-section from the **front**, **side** and **rear** (stealth shaping lowers it; the RCS in m² that
+  the game's card shows from rank VI is worked out by the game, not in its files); **IR, engine**, the multiplier on its
+  engines' infrared brightness, and **IR, airframe**, its airframe's own;
 - **Measured**: what the [Test bench](Test-bench) measured for it (aircraft and helicopters, Windows and Linux), with a button to
   the bench.
 

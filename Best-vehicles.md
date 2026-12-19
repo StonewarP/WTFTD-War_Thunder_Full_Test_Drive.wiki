@@ -105,7 +105,10 @@ What a vehicle has or hasn't (missiles, radar, rangefinder, thermal sight, warni
 none when it lacks it: one with it beats one without, and two without it tell nothing. Countermeasures count only
 against IR missiles (Turn fighting, Missiles and radar, Anti-helicopter): a side's flares count as none when the other
 side carries no IR missile (against guns, flares decoy nothing), and aren't compared when neither side carries one. In
-**BVR** they count against the other side's radar missiles only. A
+**BVR** they count against the other side's radar missiles only. In **BVR**, **Radar lock on the other (stealth
+counted)** compares who can lock the other first: its search radar's range times the fourth root of the other's
+radar cross-section multiplier (the game's front value; the F-35's is 0.0069), so a stealthy jet is seen late and sees
+the others early. A
 measured value unknown on either side is left out; when less than 60 % of the style's weight can be compared, the
 duel is *Not enough data* and doesn't count.
 

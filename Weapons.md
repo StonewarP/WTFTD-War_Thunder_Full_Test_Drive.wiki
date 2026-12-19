@@ -31,7 +31,10 @@ Depending on the category: **Motor speed** (Mach for missiles, m/s for rockets a
 turns the order round.
 
 The **Guidance** column holds the guidance type and badges: **IRCCM** (flare rejection, a narrow tracking gate, or both,
-graded and explained on hover), **INS**, **Datalink**, **Loft**, **Fire & forget**, **Wire** and **Instant win**.
+graded and explained on hover), **INS**, **Datalink**, **Loft**, **Fire & forget**, **Wire**, **MITL** (the operator
+steers it through its camera, new in 2.63) and **Instant win**. An imaging infrared seeker (AIM-9X Block 2, ASRAAM,
+IRIS-T, PL-10, Python 5, R-74M2, MICA IR...) gets the top IRCCM grade, *Imaging seeker*: it sees a picture of the
+target, not a hot spot, so flares hardly decoy it.
 
 A click on a row opens its details:
 

@@ -9,7 +9,7 @@ pick them in any order, they meet in the bottom bar ([Your first mission](Your-f
 ## What's in the Maps tab
 
 One tile per map: its tactical map, its name, the kinds of vehicles it has variants for (icons) and how many variants it
-holds. A tile whose variant is in the bottom bar carries a ✓ chip with that variant's kind. The maps come in three
+holds. A tile whose variant is in the bottom bar carries a ✓ chip with that variant's kind. The maps come in four
 sections:
 
 - **Test drive maps**: the game's official Test Drive / Test Flight scenarios (about 80 of them) with their targets -
@@ -17,6 +17,11 @@ sections:
   winter, Halloween, Lunar New Year, anniversary): 36 maps in all.
 - **Ground battle maps** (beta): the game's Domination layouts, see [Ground battle maps](Ground-battle-maps). A map that
   also has a test drive (Fulda, Sinai…) stays under Test drive maps, its Domination layouts in its window.
+- **Air battle maps** (beta): the game's Air RB and air duel layouts, 122 on 59 maps, *Side A* or *Side B* (and
+  *Air RB* or *Air duel* in the variant's tags). You start at that side's spawn. **Edit on the map** shows the other
+  side's spawn and, in Air RB, the bases (**Allied base** / **Enemy base**, their buildings) and the airfields. No AI of
+  their own: **Fill with AI** puts fighters and bombers on each side ([Fill with AI](Scenario-editor#fill-with-ai)).
+  A tank map with an Air RB layout too stays under Ground battle maps.
 - **All the game's other maps** (beta): the game's other maps (79 of them) as a **Bare map** - you alone, no targets -
   for each kind of vehicle the map suits, placed where the game's own missions (battles, training…) put that kind of
   vehicle. Aircraft start in the air. Add units with **Edit on the map**.

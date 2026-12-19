@@ -69,6 +69,16 @@ whose textures can be drawn keeps the vehicle's picture.
 
 A vehicle's panel lists its skins in a **Skins** block, with **View in 3D** and the folder button.
 
+### Skins in your missions
+
+A skin made for your vehicle can be on it in the mission: the vehicle panel's **Advanced** step, **Skin** (*The game's
+camouflage* by default). An AI unit gets one in the editor's unit panel ([Scenario editor](Scenario-editor#units)).
+
+The game finds a skin by the vehicle's name. Your vehicle is a [custom vehicle](Custom-vehicles), loaded as a host
+vehicle you own (the M2A4 for tanks), so WTFTD adds to the skin's folder a copy of its `.blk` named after the host
+(`us_m2a4.blk`, marked as WTFTD's). **Remove custom vehicle files** in [Settings](Settings#custom-vehicles) takes it
+away; a file of that name that isn't WTFTD's is never touched. Checked in game on the T-90A, yours and an AI's.
+
 ![The Skins block of a vehicle's panel](images/mods-panel-skins.png)
 
 ## Sound mods

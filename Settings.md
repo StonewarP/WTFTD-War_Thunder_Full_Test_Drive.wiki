@@ -13,6 +13,10 @@ without **Save**.
   newest texts are still in English in the languages other than French.
 - **Theme**: **Dark**, **Light** or **Same as system** (follows your system's setting as it changes). The sun / moon
   button of the top bar (**Switch light / dark theme**) switches between light and dark at once.
+- **Units**: **Metric (km/h, m, kg)**, **Imperial (mph, ft, lb)** or **Aviation (knots, ft, nm, lb)**: how speeds,
+  heights, distances and weights are shown and typed in, everywhere in the app and the cockpit window (a tank's mass in
+  short tons in imperial). Saved missions and setups stay the same. Armor and penetration stay in mm, a ship's
+  displacement in metric tons, and the in-game overlay picks its units line by line ([My overlay and alarms](My-overlay-and-alarms)).
 
 ## War Thunder folder and Steam
 

@@ -124,6 +124,9 @@ Select a unit to set:
   - **Objects** (added ground units): AA guns, trucks, tanks, buildings, radars and infantry from the game's own units.
 - **Armament**: *Default (the game's)* or the unit's own loadout; **Configure** opens the unit in the vehicle panel
   ([Loadouts and pylons](Loadouts-and-pylons#ai-units-loadouts)); the arrow (**Back to stock**) puts the default back.
+- **Skin** (when you have one for the unit's vehicle): one of your `UserSkins` skins made for it, or **The game's
+  camouflage**. Another vehicle drops it; **Copy** keeps it. Yours is in the vehicle panel's **Advanced** step
+  ([Mods](Mods#skins-in-your-missions)).
 - **Back to its place** (a moved scenario unit), **Copy**, **Duplicate**, **Remove from the mission** (a scenario unit:
   **Put it back** undoes it) or **Delete** (an added unit).
 
@@ -165,6 +168,26 @@ With **My vehicle**, those units **follow your vehicle**: take another one and t
 editor opens and when the mission is created). **Stop following**, or a vehicle picked by hand, ends it. It only picks
 vehicles of the research trees that fire on their own (not a SAM battery's radar or launcher). Template units the
 mission can't carry keep theirs.
+
+## Fill with AI
+
+On a [ground battle map](Ground-battle-maps) or an [air battle map](Maps#whats-in-the-maps-tab), with nothing
+selected, **Fill with AI** fills both sides as in a real battle, on the map's multiplayer spawn points, with vehicles
+near the BR of **Vehicles by BR** above (yours by default), on **Free (AI)**:
+
+- **Allies** and **Enemies**: how many on each side.
+- **Back after (s)**: they come back at their start that long after being destroyed (0: they stay destroyed).
+- Ground: **Spacing (m)**, the least distance between two tanks of a side at the start (0: the game's spawn points as
+  they are, about 15 m apart); **Room round the spawns (m)**, how far from them the spacing may put tanks; **Only where
+  the game's AI drives**: on, the ground of the map's AI routes, 4 m from walls (built-up maps leave little of it); off,
+  any point in reach, which may be in a building, water or on a steep slope.
+- Air: **Bombers a side**, how many of each side's aircraft are bombers or attack aircraft (on their own spawn,
+  higher up); the others are fighters. Fighters attack the other side's planes, bombers and attack aircraft its bases.
+- **Fill** places them: *{a} allies and {e} enemies placed on the multiplayer spawns, near BR {br}*. Filling again
+  replaces them; the units you placed by hand stay.
+
+A side's spawns are taken in turn, every spawn area of that side (Abandoned Factory has two a side, 390 m apart), so
+both sides spread out as in the game.
 
 ## Routes
 
