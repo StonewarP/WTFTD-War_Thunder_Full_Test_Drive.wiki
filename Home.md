@@ -15,6 +15,9 @@ lists what is still open.
 
 ![A tour of WTFTD](https://raw.githubusercontent.com/StonewarP/WTFTD-War_Thunder_Full_Test_Drive/main/docs/demo.gif)
 
+**Video: [WTFTD in 4 minutes on YouTube](https://www.youtube.com/watch?v=XL_hgQVd4qA)** - a mission made in the app, then
+a Rafale with a 1.6 Mt bomb, a hypersonic AIM-54, a Leclerc with no reload, a nuclear AIM-120D and a 10x thrust F-104G.
+
 ## Install in 3 steps
 
 1. **Download** `WTFTD-<version>-windows.exe` (Windows 10/11), `WTFTD-<version>-macos.zip` (macOS, Apple silicon) or
