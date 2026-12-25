@@ -35,8 +35,10 @@ the mission with *No host vehicle set for …*.
 - The mission uses `unit_class:t="userVehicles/<host>"`, where `<host>` is a vehicle you own. The game then loads
   `content/pkg_local/gamedata/…/userVehicles/<host>.blk`, a file WTFTD writes: it `include`s the real vehicle and applies
   your **modifications**, **pylon-by-pylon loadout** and **your own weapons** with `@override:` lines.
-- Aircraft (default method) get a new file in `content/pkg_user` (`flightModels/wtftd_<id>.blk`), a copy of the real
-  aircraft with your changes.
+- Aircraft and helicopters (default method) get a new file in `content/pkg_user` (`flightModels/wtftd_<id>.blk`), a copy of the real
+  one with your changes. The game knows a helicopter by its name, so a helicopter's file also says it is one (`expClass`):
+  without it, it got an aircraft's HUD and keys, and no gunner view (before 0.36.3). Create a helicopter mission made
+  with an older version again. Checked in game on the Z-10.
 - [My weapons](My-weapons) get files of their own under `content/pkg_user/gameData/Weapons/wtftd/`, which `include` the
   game's weapon.
 - AI aircraft with a custom loadout in the [Scenario editor](Scenario-editor) get a custom aircraft of their own.
